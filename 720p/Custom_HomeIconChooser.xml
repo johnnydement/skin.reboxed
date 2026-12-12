@@ -1596,41 +1596,6 @@
 		
 																																																					
 												
-		<!--
-		<control type="panel" id="1">
-			<width>1160</width>
-			<height>500</height>
-			<itemlayout height="50" width="50">
-				<control type="image">
-					<width>45</width>
-					<height>45</height>
-					<include>PanelSmallFill</include>
-				</control>
-				<control type="image">
-					<width>45</width>
-					<height>45</height>
-					<texture>$INFO[ListItem.Art(thumb)]</texture>
-					<bordersize>5</bordersize>
-				</control>
-			</itemlayout>
-			<focusedlayout height="50" width="50">
-				<control type="image">
-					<width>45</width>
-					<height>45</height>
-					<include>PanelSmallFocus</include>
-				</control>
-				<control type="image">
-					<width>45</width>
-					<height>45</height>
-					<texture>$INFO[ListItem.Art(thumb)]</texture>
-					<bordersize>5</bordersize>
-				</control>
-			</focusedlayout>
-			<content>
-				<include>MainMenuIconChooser</include>
-			</content>
-		</control>
-		-->
 	</control>	
 		</controls>
 </window>

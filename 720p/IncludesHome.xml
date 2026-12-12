@@ -505,66 +505,6 @@
 	<include condition="Skin.String(HomeWidget$PARAM[WidgetNr].Type,UserPathWidgetB)+!String.Contains(Skin.String(HomeWidget$PARAM[WidgetNr].Custom.Path),musicdb)+!String.Contains(Skin.String(HomeWidget$PARAM[WidgetNr].Custom.Path),videodb)" content="CustomWidgetPlaylist"><param name="WidgetId" value="$PARAM[WidgetNr]" /></include>
 </include>						
 	
-<include name="HomeMenuBackgroundFanartList">	
-	<control type="group">
-		<animation effect="fade" time="500">VisibleChange</animation>
-		<visible>!Skin.HasSetting(DisableHomeFanart) + String.IsEqual(Container(100).ListItem.Property(SelectedMainMenu),MainMenu$PARAM[MenuNr]) + !Window.IsVisible(favouritesbrowser) + !Control.HasFocus($PARAM[PosterPanelId]) + !Control.HasFocus($PARAM[CoverPanelId]) + Skin.String(HomeWidget$PARAM[MenuNr].Type)</visible>
-		<control type="list" id="$PARAM[FanartListId]">
-			<left>-1280</left>
-			<width>1</width>
-			<height>20</height>
-			<orientation>vertical</orientation>
-			<autoscroll time="10000">true</autoscroll> 
-			<itemgap>0</itemgap>
-			<itemlayout width="1" height="1">
-			</itemlayout>
-			<focusedlayout width="1" height="1">
-			</focusedlayout>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,RandomMovies)">RandomItemsMovies</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,RandomTvShows)">RandomItemsTvShows</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,RandomEpisodes)">RandomItemsEpisodes</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,RandomEpisodesThumbs)">RandomItemsEpisodesThumbs</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,InProgressMovies)">InProgressItemsMovies</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,InProgressTvShows)">InProgressItemsTvShows</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,InProgressEpisodes)">InProgressItemsEpisodes</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,InProgressEpisodesThumbs)">InProgressItemsEpisodesThmbs</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,UnwatchedMovies)">UnwatchedItemsMovies</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,UnwatchedEpisodes)">UnwatchedItemsEpisodes</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,UnwatchedEpisodesThumbs)">UnwatchedItemsEpisodesThumbs</include>			
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,RecentMovies)">RecentItemsMovies</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,TopRatedMovies)">TopRatedItemsMovies</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,MovieSets)">MovieSetsItems</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,RecentTvShows)">RecentItemsTvShows</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,TopRatedTvShows)">TopRatedItemsTvShows</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,RecentEpisodes)">RecentItemsEpisodes</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,RecentEpisodesThumbs)">RecentItemsEpisodesThumbs</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,RandomAlbums)">RandomItemsAlbums</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,RandomSongs)">RandomItemsSongs</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,RandomArtists)">RandomItemsArtists</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,RandomMusicVideos)">RandomItemsMusicVideos</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,RandomMusicVideosThumbs)">RandomItemsMusicVideos</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,RecentAlbums)">RecentItemsAlbums</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,RecentMusicVideos)">RecentItemsMusicVideos</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,RecentMusicVideosThumbs)">RecentItemsMusicVideos</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,RecommendedEpisodes)">RecommendedItemsEpisodesFanart</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,RecommendedEpisodesThumbs)">RecommendedItemsEpisodesFanart</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,MostPlayedAlbums)">MostPlayedAlbums</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,MostPlayedSongs)">MostPlayedSongs</include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,CustomMovies)" content="CustomWidgetPlaylist"><param name="WidgetId" value="$PARAM[MenuNr]" /></include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,CustomTvShows)" content="CustomWidgetVideoTargetPlaylist"><param name="WidgetId" value="$PARAM[MenuNr]" /></include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,CustomEpisodes)" content="CustomWidgetPlaylist"><param name="WidgetId" value="$PARAM[MenuNr]" /></include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,CustomEpisodesThumbs)" content="CustomWidgetPlaylist"><param name="WidgetId" value="$PARAM[MenuNr]" /></include>
-			<include condition="Skin.String(HomeWidget$PARAM[WidgetNr].Type,CustomSongs)" content="CustomWidgetPlaylist"><param name="WidgetId" value="$PARAM[WidgetNr]" /></include>
-			<include condition="Skin.String(HomeWidget$PARAM[WidgetNr].Type,CustomAlbums)" content="CustomWidgetMusicTargetPlaylist"><param name="WidgetId" value="$PARAM[WidgetNr]" /></include>
-			<include condition="Skin.String(HomeWidget$PARAM[WidgetNr].Type,CustomArtists)" content="CustomWidgetMusicTargetPlaylist"><param name="WidgetId" value="$PARAM[WidgetNr]" /></include>
-			<include condition="Skin.String(HomeWidget$PARAM[WidgetNr].Type,CustomMusicVideos)" content="CustomWidgetPlaylist"><param name="WidgetId" value="$PARAM[WidgetNr]" /></include>
-			<include condition="Skin.String(HomeWidget$PARAM[WidgetNr].Type,CustomMusicVideosThumbs)" content="CustomWidgetPlaylist"><param name="WidgetId" value="$PARAM[WidgetNr]" /></include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,UserPathWidgetA)" content="CustomWidgetPlaylist"><param name="WidgetId" include="$PARAM[MenuNr]" /></include>
-			<include condition="Skin.String(HomeWidget$PARAM[MenuNr].Type,UserPathWidgetB)" content="CustomWidgetPlaylist"><param name="WidgetId" include="$PARAM[MenuNr]" /></include>
-		
-		</control>
-	</control>
-</include>	
 <include name="HomeMenuBackground">
 	<control type="group">
 		<visible>!Skin.HasSetting(Fanart) + ![Player.HasVideo() + skin.HasSetting(PlayingVideoOnBackground)] + ![Skin.HasSetting(showNowPlayingOnHome) + [Player.HasAudio | Player.HasVideo]]</visible>
@@ -1029,10 +969,6 @@
 	</include>
 	<include name="CustomWidgetVideoTargetPlaylist">
 		<content target="videos">$INFO[Skin.String(HomeWidget$PARAM[WidgetId].Custom.Path)]</content>
-	</include>
-	<include name="RecommendedItemsEpisodesFanart">
-		<!-- Renewed: native in-progress episodes (service.skin.widgets is gone) -->
-		<content>special://skin/Playlists/InProgressEpisodes.xsp</content>
 	</include>
 
 	<include name="CustomTiles">

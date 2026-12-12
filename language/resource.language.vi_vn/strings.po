@@ -16,10 +16,6 @@ msgstr ""
 "Language: vi\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-msgctxt "#31001"
-msgid "View Options"
-msgstr "Chế độ xem"
-
 msgctxt "#31033"
 msgid "Hide Background Fanart"
 msgstr "Ẩn fanart nền"

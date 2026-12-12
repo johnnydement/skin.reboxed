@@ -16,10 +16,6 @@ msgstr ""
 "Language: is\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgctxt "#31001"
-msgid "View Options"
-msgstr "Stillingar sjónarhorns"
-
 msgctxt "#31033"
 msgid "Hide Background Fanart"
 msgstr "Fela aðdáendamyndir í bakgrunni"

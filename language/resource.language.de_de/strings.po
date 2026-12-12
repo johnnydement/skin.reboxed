@@ -16,10 +16,6 @@ msgstr ""
 "Language: de\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgctxt "#31001"
-msgid "View Options"
-msgstr "Anzeige - Optionen"
-
 msgctxt "#31033"
 msgid "Hide Background Fanart"
 msgstr "Verstecke Hintergrund - Fanart"
@@ -64,10 +60,6 @@ msgctxt "#31700"
 msgid "Films"
 msgstr "Filme"
 
-msgctxt "#31701"
-msgid "All Movies"
-msgstr "Alle Filme"
-
 msgctxt "#31703"
 msgid "Live TV"
 msgstr "Live TV"
@@ -80,17 +72,9 @@ msgctxt "#31705"
 msgid "All Albums"
 msgstr "Alle Alben"
 
-msgctxt "#31706"
-msgid "All TV Shows"
-msgstr "Alle TV-Serien"
-
 msgctxt "#31707"
 msgid "Now Playing"
 msgstr "Jetzt gespielt"
-
-msgctxt "#31708"
-msgid "All Channels"
-msgstr "Alle Sender"
 
 msgctxt "#31709"
 msgid "Recent"
@@ -143,10 +127,6 @@ msgstr "Alle Künstler"
 msgctxt "#31736"
 msgid "Peripherals"
 msgstr "Geräte"
-
-msgctxt "#31737"
-msgid "Music Videos"
-msgstr "Musik Videos"
 
 msgctxt "#31738"
 msgid "Random"

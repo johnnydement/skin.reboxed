@@ -16,10 +16,6 @@ msgstr ""
 "Language: tr\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-msgctxt "#31001"
-msgid "View Options"
-msgstr "Görünüm Seçenekleri"
-
 msgctxt "#31033"
 msgid "Hide Background Fanart"
 msgstr "Arkaplan Fanartını Gizle"

@@ -16,10 +16,6 @@ msgstr ""
 "Language: ru\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
-msgctxt "#31001"
-msgid "View Options"
-msgstr "Настройки просмотра"
-
 msgctxt "#31033"
 msgid "Hide Background Fanart"
 msgstr "Скрыть фоновый фанарт"
@@ -68,10 +64,6 @@ msgctxt "#31700"
 msgid "Films"
 msgstr "Фильмы"
 
-msgctxt "#31701"
-msgid "All Films"
-msgstr "Все фильмы"
-
 msgctxt "#31702"
 msgid "All Recent"
 msgstr "Все последние"
@@ -88,17 +80,9 @@ msgctxt "#31705"
 msgid "All Albums"
 msgstr "Все альбомы"
 
-msgctxt "#31706"
-msgid "All TV Shows"
-msgstr "Все сериалы"
-
 msgctxt "#31707"
 msgid "Now Playing"
 msgstr "Сейчас проигрывается:"
-
-msgctxt "#31708"
-msgid "All Channels"
-msgstr "Все каналы"
 
 msgctxt "#31709"
 msgid "Recent"
@@ -156,10 +140,6 @@ msgctxt "#31722"
 msgid "Unwatched episodes"
 msgstr "Не просмотренные серии"
 
-msgctxt "#31723"
-msgid "Cover"
-msgstr "Обложка"
-
 msgctxt "#31724"
 msgid "Art"
 msgstr "Картинки"
@@ -212,6 +192,3 @@ msgctxt "#31736"
 msgid "Peripherals"
 msgstr "Периферия"
 
-msgctxt "#31737"
-msgid "Music Videos"
-msgstr "Клипы"

@@ -16,10 +16,6 @@ msgstr ""
 "Language: sl\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || n%100==4 ? 2 : 3);\n"
 
-msgctxt "#31001"
-msgid "View Options"
-msgstr "Možnosti pogleda"
-
 msgctxt "#31033"
 msgid "Hide Background Fanart"
 msgstr "Skrij ozadja"

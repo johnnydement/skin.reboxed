@@ -16,10 +16,6 @@ msgstr ""
 "Language: hu\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgctxt "#31001"
-msgid "View Options"
-msgstr "Nézet lehetőségek"
-
 msgctxt "#31033"
 msgid "Hide Background Fanart"
 msgstr "Fanart-háttér elrejtése"
@@ -68,10 +64,6 @@ msgctxt "#31700"
 msgid "Films"
 msgstr "Filmek"
 
-msgctxt "#31701"
-msgid "All Films"
-msgstr "Összes film"
-
 msgctxt "#31702"
 msgid "All Recent"
 msgstr "Összes friss"
@@ -88,17 +80,9 @@ msgctxt "#31705"
 msgid "All Albums"
 msgstr "Összes album"
 
-msgctxt "#31706"
-msgid "All TV Shows"
-msgstr "Összes sorozat"
-
 msgctxt "#31707"
 msgid "Now Playing"
 msgstr "Most játszva"
-
-msgctxt "#31708"
-msgid "All Channels"
-msgstr "Összes csatorna"
 
 msgctxt "#31709"
 msgid "Recent"
@@ -152,10 +136,6 @@ msgctxt "#31722"
 msgid "Unwatched episodes"
 msgstr "Nem látott epizódok"
 
-msgctxt "#31723"
-msgid "Cover"
-msgstr "Borító"
-
 msgctxt "#31724"
 msgid "Art"
 msgstr "Art"
@@ -204,6 +184,3 @@ msgctxt "#31736"
 msgid "Peripherals"
 msgstr "Perifériák"
 
-msgctxt "#31737"
-msgid "Music Videos"
-msgstr "Videóklipek"

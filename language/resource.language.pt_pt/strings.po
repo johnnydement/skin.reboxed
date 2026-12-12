@@ -16,10 +16,6 @@ msgstr ""
 "Language: pt\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgctxt "#31001"
-msgid "View Options"
-msgstr "Ver opções"
-
 msgctxt "#31033"
 msgid "Hide Background Fanart"
 msgstr "Ocultar Fanart de fundo"
@@ -92,6 +88,3 @@ msgctxt "#31736"
 msgid "Peripherals"
 msgstr "Periféricos "
 
-msgctxt "#31737"
-msgid "Music Videos"
-msgstr "Vídeoclipes"

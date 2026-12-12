@@ -16,10 +16,6 @@ msgstr ""
 "Language: gl\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgctxt "#31001"
-msgid "View Options"
-msgstr "Ver opcións"
-
 msgctxt "#31033"
 msgid "Hide Background Fanart"
 msgstr "Agochar o fondo do cartel"
@@ -68,10 +64,6 @@ msgctxt "#31700"
 msgid "Films"
 msgstr "Filmes"
 
-msgctxt "#31701"
-msgid "All Films"
-msgstr "Todos os Filmes"
-
 msgctxt "#31702"
 msgid "All Recent"
 msgstr "Todos os Recentes"
@@ -88,17 +80,9 @@ msgctxt "#31705"
 msgid "All Albums"
 msgstr "Todos os Álbums"
 
-msgctxt "#31706"
-msgid "All TV Shows"
-msgstr "Todas as Series de TV"
-
 msgctxt "#31707"
 msgid "Now Playing"
 msgstr "Reproducindo"
-
-msgctxt "#31708"
-msgid "All Channels"
-msgstr "Todas as Canles"
 
 msgctxt "#31709"
 msgid "Recent"
@@ -156,10 +140,6 @@ msgctxt "#31722"
 msgid "Unwatched episodes"
 msgstr "Episodios non vistos"
 
-msgctxt "#31723"
-msgid "Cover"
-msgstr "Carátula"
-
 msgctxt "#31724"
 msgid "Art"
 msgstr "Arte"
@@ -212,6 +192,3 @@ msgctxt "#31736"
 msgid "Peripherals"
 msgstr "Periféricos"
 
-msgctxt "#31737"
-msgid "Music Videos"
-msgstr "Vídeos Musicais"

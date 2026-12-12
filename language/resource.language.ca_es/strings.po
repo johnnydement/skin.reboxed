@@ -16,10 +16,6 @@ msgstr ""
 "Language: ca\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgctxt "#31001"
-msgid "View Options"
-msgstr "Opcions de la vista"
-
 msgctxt "#31033"
 msgid "Hide Background Fanart"
 msgstr "Amaga el fanart del fons"
@@ -63,10 +59,6 @@ msgstr "Visualització"
 msgctxt "#31736"
 msgid "Peripherals"
 msgstr "Perifèrics"
-
-msgctxt "#31002"
-msgid "Music Files"
-msgstr "Fitxers de música"
 
 msgctxt "#31003"
 msgid "No Plot Available"
@@ -112,17 +104,9 @@ msgctxt "#31013"
 msgid "Apply Theme Color to Background"
 msgstr "Aplica el color del tema al fons"
 
-msgctxt "#31014"
-msgid "Enable TvTunes"
-msgstr "Activa TvTunes"
-
 msgctxt "#31015"
 msgid "Enable Artists Slideshow Addon"
 msgstr "Activa el complement Artist Slideshow"
-
-msgctxt "#31016"
-msgid "Enable Tv Show Next Aired"
-msgstr "Activa Tv Show Next Aired"
 
 msgctxt "#31017"
 msgid "Login"
@@ -131,14 +115,6 @@ msgstr "Inicia la sessió"
 msgctxt "#31018"
 msgid "Wide List"
 msgstr "Llista ampla"
-
-msgctxt "#31019"
-msgid "Tv List"
-msgstr "Llista de TV"
-
-msgctxt "#31020"
-msgid "Radio List"
-msgstr "Llista de ràdio"
 
 msgctxt "#31021"
 msgid "Favourite"
@@ -172,10 +148,6 @@ msgctxt "#31028"
 msgid "Reset Home Menu"
 msgstr "Restableix el menú d'inici"
 
-msgctxt "#31029"
-msgid "No Uppercase"
-msgstr "Sense majúscules"
-
 msgctxt "#31030"
 msgid "Select"
 msgstr "Selecciona"
@@ -208,10 +180,6 @@ msgctxt "#31041"
 msgid "Extrafanart"
 msgstr "Extrafanart"
 
-msgctxt "#31042"
-msgid "Cinema"
-msgstr "Cinema"
-
 msgctxt "#31043"
 msgid "Customize"
 msgstr "Personalitza"
@@ -231,14 +199,6 @@ msgstr "Ordre: descendent"
 msgctxt "#31047"
 msgid "Hide"
 msgstr "Amaga"
-
-msgctxt "#31048"
-msgid "Album Info"
-msgstr "Informació de l'àlbum"
-
-msgctxt "#31049"
-msgid "Get Thumb"
-msgstr "Obtén la miniatura"
 
 msgctxt "#31050"
 msgid "Hide Touch Controls"
@@ -303,10 +263,6 @@ msgstr "Giny del menú"
 msgctxt "#31213"
 msgid "Numerical Rating"
 msgstr "Puntuació numèrica"
-
-msgctxt "#31214"
-msgid "Clear Logo View"
-msgstr "Vista amb logotip"
 
 msgctxt "#31215"
 msgid "Game"
@@ -408,73 +364,25 @@ msgctxt "#31312"
 msgid "User Icon"
 msgstr "Icona de l'usuari"
 
-msgctxt "#31314"
-msgid "IceFilms"
-msgstr "IceFilms"
-
-msgctxt "#31315"
-msgid "1Channel"
-msgstr "1Channel"
-
-msgctxt "#31331"
-msgid "Featured"
-msgstr "Destacats"
-
 msgctxt "#31332"
 msgid "Popular"
 msgstr "Populars"
-
-msgctxt "#31333"
-msgid "Boxoffice"
-msgstr "Taquilla"
-
-msgctxt "#31334"
-msgid "Oscars"
-msgstr "Oscars"
-
-msgctxt "#31335"
-msgid "In Theaters"
-msgstr "Als cinemes"
-
-msgctxt "#31336"
-msgid "Trending"
-msgstr "Tendències"
 
 msgctxt "#31337"
 msgid "Top Rated"
 msgstr "Més ben valorats"
 
-msgctxt "#31338"
-msgid "Anticipated"
-msgstr "Més esperats"
-
 msgctxt "#31339"
 msgid "Airing Today"
 msgstr "S'emet avui"
-
-msgctxt "#31340"
-msgid "New"
-msgstr "Nou"
 
 msgctxt "#31341"
 msgid "On Air"
 msgstr "En emissió"
 
-msgctxt "#31701"
-msgid "All Movies"
-msgstr "Totes les pel·lícules"
-
 msgctxt "#31702"
 msgid "All Recent"
 msgstr "Novetats"
-
-msgctxt "#31706"
-msgid "All TV Shows"
-msgstr "Totes les sèries"
-
-msgctxt "#31708"
-msgid "All Channels"
-msgstr "Tots els canals"
 
 msgctxt "#31709"
 msgid "Recent"
@@ -487,10 +395,6 @@ msgstr "Programacions"
 msgctxt "#31720"
 msgid "ReBOXed"
 msgstr ""
-
-msgctxt "#31723"
-msgid "Cover"
-msgstr "Caràtula"
 
 msgctxt "#31724"
 msgid "Art"
@@ -507,10 +411,6 @@ msgstr "Activa l'animació de zoom a l'inici"
 msgctxt "#31733"
 msgid "Sync"
 msgstr "Sincronitza"
-
-msgctxt "#31737"
-msgid "Music Videos"
-msgstr "Vídeos musicals"
 
 msgctxt "#31738"
 msgid "Random"
@@ -606,10 +506,6 @@ msgctxt "#31918"
 msgid "Text shadow"
 msgstr "Ombra del text"
 
-msgctxt "#31919"
-msgid "Round"
-msgstr "Rodó"
-
 msgctxt "#31920"
 msgid "Left"
 msgstr "Esquerra"
@@ -649,10 +545,6 @@ msgstr "Continua mirant"
 msgctxt "#31929"
 msgid "Ends at"
 msgstr "Acaba a les"
-
-msgctxt "#31930"
-msgid "Now finishing"
-msgstr "Ara acaba"
 
 msgctxt "#31931"
 msgid "Back: keep watching"
@@ -765,14 +657,6 @@ msgstr "Línies diagonals \\"
 msgctxt "#31958"
 msgid "Glitch"
 msgstr "Glitch"
-
-msgctxt "#31959"
-msgid "Look template"
-msgstr "Plantilla d'aspecte"
-
-msgctxt "#31960"
-msgid "Original BOX"
-msgstr "BOX original"
 
 msgctxt "#31961"
 msgid "By actor"

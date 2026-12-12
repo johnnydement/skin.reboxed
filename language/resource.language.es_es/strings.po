@@ -16,10 +16,6 @@ msgstr ""
 "Language: es\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgctxt "#31001"
-msgid "View Options"
-msgstr "Opciones de vista"
-
 msgctxt "#31033"
 msgid "Hide Background Fanart"
 msgstr "Ocultar el Fanart del fondo"
@@ -96,14 +92,6 @@ msgctxt "#31736"
 msgid "Peripherals"
 msgstr "Periféricos"
 
-msgctxt "#31737"
-msgid "Music Videos"
-msgstr "Vídeos Musicales"
-
-msgctxt "#31002"
-msgid "Music Files"
-msgstr "Archivos de música"
-
 msgctxt "#31003"
 msgid "No Plot Available"
 msgstr "Argumento no disponible"
@@ -148,17 +136,9 @@ msgctxt "#31013"
 msgid "Apply Theme Color to Background"
 msgstr "Aplicar el color del tema al fondo"
 
-msgctxt "#31014"
-msgid "Enable TvTunes"
-msgstr "Activar TvTunes"
-
 msgctxt "#31015"
 msgid "Enable Artists Slideshow Addon"
 msgstr "Activar el complemento Artist Slideshow"
-
-msgctxt "#31016"
-msgid "Enable Tv Show Next Aired"
-msgstr "Activar Tv Show Next Aired"
 
 msgctxt "#31017"
 msgid "Login"
@@ -167,14 +147,6 @@ msgstr "Iniciar sesión"
 msgctxt "#31018"
 msgid "Wide List"
 msgstr "Lista ancha"
-
-msgctxt "#31019"
-msgid "Tv List"
-msgstr "Lista de TV"
-
-msgctxt "#31020"
-msgid "Radio List"
-msgstr "Lista de radio"
 
 msgctxt "#31021"
 msgid "Favourite"
@@ -208,10 +180,6 @@ msgctxt "#31028"
 msgid "Reset Home Menu"
 msgstr "Restablecer el menú de inicio"
 
-msgctxt "#31029"
-msgid "No Uppercase"
-msgstr "Sin mayúsculas"
-
 msgctxt "#31030"
 msgid "Select"
 msgstr "Seleccionar"
@@ -244,10 +212,6 @@ msgctxt "#31041"
 msgid "Extrafanart"
 msgstr "Extrafanart"
 
-msgctxt "#31042"
-msgid "Cinema"
-msgstr "Cine"
-
 msgctxt "#31043"
 msgid "Customize"
 msgstr "Personalizar"
@@ -267,14 +231,6 @@ msgstr "Orden: descendente"
 msgctxt "#31047"
 msgid "Hide"
 msgstr "Ocultar"
-
-msgctxt "#31048"
-msgid "Album Info"
-msgstr "Información del álbum"
-
-msgctxt "#31049"
-msgid "Get Thumb"
-msgstr "Obtener la miniatura"
 
 msgctxt "#31050"
 msgid "Hide Touch Controls"
@@ -339,10 +295,6 @@ msgstr "Widget del menú"
 msgctxt "#31213"
 msgid "Numerical Rating"
 msgstr "Puntuación numérica"
-
-msgctxt "#31214"
-msgid "Clear Logo View"
-msgstr "Vista con logotipo"
 
 msgctxt "#31215"
 msgid "Game"
@@ -440,73 +392,25 @@ msgctxt "#31312"
 msgid "User Icon"
 msgstr "Icono del usuario"
 
-msgctxt "#31314"
-msgid "IceFilms"
-msgstr "IceFilms"
-
-msgctxt "#31315"
-msgid "1Channel"
-msgstr "1Channel"
-
-msgctxt "#31331"
-msgid "Featured"
-msgstr "Destacados"
-
 msgctxt "#31332"
 msgid "Popular"
 msgstr "Populares"
-
-msgctxt "#31333"
-msgid "Boxoffice"
-msgstr "Taquilla"
-
-msgctxt "#31334"
-msgid "Oscars"
-msgstr "Óscar"
-
-msgctxt "#31335"
-msgid "In Theaters"
-msgstr "En cines"
-
-msgctxt "#31336"
-msgid "Trending"
-msgstr "Tendencias"
 
 msgctxt "#31337"
 msgid "Top Rated"
 msgstr "Mejor valorados"
 
-msgctxt "#31338"
-msgid "Anticipated"
-msgstr "Más esperados"
-
 msgctxt "#31339"
 msgid "Airing Today"
 msgstr "Se emite hoy"
-
-msgctxt "#31340"
-msgid "New"
-msgstr "Nuevo"
 
 msgctxt "#31341"
 msgid "On Air"
 msgstr "En emisión"
 
-msgctxt "#31701"
-msgid "All Movies"
-msgstr "Todas las películas"
-
 msgctxt "#31702"
 msgid "All Recent"
 msgstr "Novedades"
-
-msgctxt "#31706"
-msgid "All TV Shows"
-msgstr "Todas las series"
-
-msgctxt "#31708"
-msgid "All Channels"
-msgstr "Todos los canales"
 
 msgctxt "#31710"
 msgid "Timers"
@@ -515,10 +419,6 @@ msgstr "Grabaciones programadas"
 msgctxt "#31720"
 msgid "ReBOXed"
 msgstr ""
-
-msgctxt "#31723"
-msgid "Cover"
-msgstr "Carátula"
 
 msgctxt "#31724"
 msgid "Art"
@@ -630,10 +530,6 @@ msgctxt "#31918"
 msgid "Text shadow"
 msgstr "Sombra del texto"
 
-msgctxt "#31919"
-msgid "Round"
-msgstr "Redondo"
-
 msgctxt "#31920"
 msgid "Left"
 msgstr "Izquierda"
@@ -673,10 +569,6 @@ msgstr "Seguir viendo"
 msgctxt "#31929"
 msgid "Ends at"
 msgstr "Termina a las"
-
-msgctxt "#31930"
-msgid "Now finishing"
-msgstr "Terminando ahora"
 
 msgctxt "#31931"
 msgid "Back: keep watching"
@@ -789,14 +681,6 @@ msgstr "Líneas diagonales \\"
 msgctxt "#31958"
 msgid "Glitch"
 msgstr "Glitch"
-
-msgctxt "#31959"
-msgid "Look template"
-msgstr "Plantilla de aspecto"
-
-msgctxt "#31960"
-msgid "Original BOX"
-msgstr "BOX original"
 
 msgctxt "#31961"
 msgid "By actor"

@@ -16,10 +16,6 @@ msgstr ""
 "Language: sv\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgctxt "#31001"
-msgid "View Options"
-msgstr "Visa alternativ"
-
 msgctxt "#31033"
 msgid "Hide Background Fanart"
 msgstr "Dölj bakgrundsfanart"
@@ -92,6 +88,3 @@ msgctxt "#31736"
 msgid "Peripherals"
 msgstr "Kringutrustning"
 
-msgctxt "#31737"
-msgid "Music Videos"
-msgstr "Musikvideor"

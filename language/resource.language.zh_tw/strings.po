@@ -16,10 +16,6 @@ msgstr ""
 "Language: zh_TW\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-msgctxt "#31001"
-msgid "View Options"
-msgstr "檢視選項"
-
 msgctxt "#31033"
 msgid "Hide Background Fanart"
 msgstr "隱藏背景 Fanart"

@@ -103,7 +103,6 @@
 	<include file="VariablesHomeMenu8.xml" condition="Skin.HasSetting(EnableHomeMenu8)" />
 	<include file="VariablesHomeMenu9.xml" condition="Skin.HasSetting(EnableHomeMenu9)" />
 	<include file="VariablesHomeMenu10.xml" condition="Skin.HasSetting(EnableHomeMenu10)" />
-	<include file="IncludesDebugInfo.xml" />
 	<include name="TouchscreenNavigation">
 		<control type="group">
 		<visible>[!Skin.HasSetting(HideGlobalTouchControls) + [System.Platform.IOS | System.Platform.Android]]  |  [!System.Platform.IOS + !System.Platform.Android + System.getbool(input.enablemouse) + !Skin.HasSetting(HideGlobalTouchControls)]</visible>
@@ -341,7 +340,7 @@
 						<align>center</align>
 						<description>Now Playing Game</description>
 						<width>800</width>
-						<label>$LCOALIZE[31215] [COLOR Accent]$INFO[Player.Title][/COLOR]</label>
+						<label>$LOCALIZE[31215] [COLOR Accent]$INFO[Player.Title][/COLOR]</label>
 						<scroll>true</scroll>
 						<font>Panel_Hint</font>
 						<aligny>top</aligny>
@@ -353,7 +352,7 @@
 						<align>center</align>
 						<description>Now Playing Game</description>
 						<width>800</width>
-						<label>$LCOALIZE[31215] [COLOR Accent]$INFO[Player.Title][/COLOR]</label>
+						<label>$LOCALIZE[31215] [COLOR Accent]$INFO[Player.Title][/COLOR]</label>
 						<scroll>false</scroll>
 						<font>Panel_Hint</font>
 						<aligny>top</aligny>
@@ -1920,7 +1919,6 @@
     </include>
     <!-- This Displays the Time and Date on the Top Right -->
 	<include name="BarClock">
-		<!--<include>DebugInfo</include>-->
 		<control type="group">
 			<!-- This Displays the Current Time on the Top Right -->
 			<control type="label">
@@ -3293,14 +3291,6 @@
         <shadowcolor>$VAR[TileLabelShadow]</shadowcolor>
         <align>left</align>
 	</include>
-	<include name="PanelButtonHeaderTitle">
-		<left>150</left>
-		<top>0</top>
-		<height>25</height>
-		<width>125</width>
-		<font>Panel_Button_Title</font>
-		<align>right</align>
-	</include>
  	<include name="PanelButtonIcon">	
 		<left>42</left>
         <top>32</top>
@@ -3331,15 +3321,6 @@
         <aspectratio scalediffuse="false">stretch</aspectratio>
 		<colordiffuse>AccentDiffuse</colordiffuse>
 	</include>
-	<include name="PanelRectButtonTitle">	
-		<left>10</left>
-        <top>120</top>
-        <height>30</height>
-        <width>280</width>
-        <font>Panel_Button_Title</font>
-        <shadowcolor>$VAR[TileLabelShadow]</shadowcolor>
-        <align>left</align>
-	</include>
 	<include name="PanelRectButtonIcon">	
 		<left>112</left>
         <top>22</top>
@@ -3356,14 +3337,6 @@
         </animation>
         <aspectratio scalediffuse="false">stretch</aspectratio>
 		<colordiffuse>AccentDiffuse</colordiffuse>
-	</include>
-	<include name="PanelRectButtonHeaderTitle">
-		<left>0</left>
-		<top>5</top>
-		<height>30</height>
-		<width>300</width>
-		<font>Panel_Button_Title</font>
-		<align>right</align>
 	</include>
 	<include name="ViewMainTitle">	
 		<left>50</left>
@@ -3952,24 +3925,6 @@
 		 </item>
 	</include>
 
-	<include name="MainMenuWidgetChooser">
-		<item id="1">
-			<label>$LOCALIZE[13012]</label>
-			<label2></label2>
-			<icon>DefaultFolderBack.png</icon>
-			<thumb>DefaultFolderBack.png</thumb>
-			<onclick>Dialog.Close(5555)</onclick>
-		 </item>
-		<item id="2">
-			<label>$LOCALIZE[117]</label>
-			<label2></label2>
-			<icon>DefaultDelete.png</icon>
-			<thumb>DefaultDelete.png</thumb>
-			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,)</onclick>
-			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
-		 </item>
-	</include>
 	
 	<include name="CustomItemChooser">
 		<item id="1">

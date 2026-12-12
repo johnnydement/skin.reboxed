@@ -16,10 +16,6 @@ msgstr ""
 "Language: ko\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-msgctxt "#31001"
-msgid "View Options"
-msgstr "보기 옵션"
-
 msgctxt "#31033"
 msgid "Hide Background Fanart"
 msgstr "배경 팬아트 숨김"
@@ -68,10 +64,6 @@ msgctxt "#31700"
 msgid "Films"
 msgstr "영화"
 
-msgctxt "#31701"
-msgid "All Films"
-msgstr "모든 영화"
-
 msgctxt "#31702"
 msgid "All Recent"
 msgstr "최근"
@@ -88,17 +80,9 @@ msgctxt "#31705"
 msgid "All Albums"
 msgstr "모든 앨범"
 
-msgctxt "#31706"
-msgid "All TV Shows"
-msgstr "모든 TV 쇼"
-
 msgctxt "#31707"
 msgid "Now Playing"
 msgstr "지금 재생 중"
-
-msgctxt "#31708"
-msgid "All Channels"
-msgstr "모든 채널"
 
 msgctxt "#31709"
 msgid "Recent"
@@ -148,10 +132,6 @@ msgctxt "#31722"
 msgid "Unwatched episodes"
 msgstr "미시청 에피소드"
 
-msgctxt "#31723"
-msgid "Cover"
-msgstr "커버"
-
 msgctxt "#31724"
 msgid "Art"
 msgstr "아트"
@@ -196,6 +176,3 @@ msgctxt "#31736"
 msgid "Peripherals"
 msgstr "주변장치"
 
-msgctxt "#31737"
-msgid "Music Videos"
-msgstr "뮤직비디오"

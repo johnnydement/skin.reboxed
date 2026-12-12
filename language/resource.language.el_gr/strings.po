@@ -16,10 +16,6 @@ msgstr ""
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgctxt "#31001"
-msgid "View Options"
-msgstr "Επιλογές Προβολής"
-
 msgctxt "#31033"
 msgid "Hide Background Fanart"
 msgstr "Απόκρυψη Fanart Υποβάθρου"
@@ -68,10 +64,6 @@ msgctxt "#31700"
 msgid "Films"
 msgstr "Ταινίες"
 
-msgctxt "#31701"
-msgid "All Films"
-msgstr "Όλες οι Ταινίες"
-
 msgctxt "#31702"
 msgid "All Recent"
 msgstr "Όλα τα Πρόσφατα"
@@ -88,17 +80,9 @@ msgctxt "#31705"
 msgid "All Albums"
 msgstr "Όλα τα Άλμπουμ"
 
-msgctxt "#31706"
-msgid "All TV Shows"
-msgstr "Όλες οι Τηλ. Σειρές"
-
 msgctxt "#31707"
 msgid "Now Playing"
 msgstr "Τώρα Εκτελείται"
-
-msgctxt "#31708"
-msgid "All Channels"
-msgstr "Όλα τα Κανάλια"
 
 msgctxt "#31709"
 msgid "Recent"
@@ -156,10 +140,6 @@ msgctxt "#31722"
 msgid "Unwatched episodes"
 msgstr "Μη προβληθέντα επεισόδια"
 
-msgctxt "#31723"
-msgid "Cover"
-msgstr "Εξώφυλλο"
-
 msgctxt "#31724"
 msgid "Art"
 msgstr "Εικόνες"
@@ -212,6 +192,3 @@ msgctxt "#31736"
 msgid "Peripherals"
 msgstr "Περιφερειακά"
 
-msgctxt "#31737"
-msgid "Music Videos"
-msgstr "Μουσικά Βίντεο"

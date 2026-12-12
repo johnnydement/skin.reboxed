@@ -16,10 +16,6 @@ msgstr ""
 "Language: cs\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 
-msgctxt "#31001"
-msgid "View Options"
-msgstr "Zobrazit možnosti"
-
 msgctxt "#31033"
 msgid "Hide Background Fanart"
 msgstr "Skrýt Fanart na pozadí"
