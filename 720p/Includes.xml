@@ -1364,7 +1364,7 @@
 				<texture background="true">$INFO[ListItem.Art(title)]</texture>
 				<visible>$EXP[isGameLauncher] + String.IsEmpty(ListItem.Plot) + String.IsEmpty(ListItem.Art(snap))</visible>
 			</control>
-			<!-- Renewed: a plain folder of games (no launcher) shows the screenshot named after the whole game file, e.g. "Contra (USA).nes-snap.tbn" -->
+			<!-- Renewed: a plain folder of games (no launcher) shows the screenshot named after the whole game file in its hidden .art folder, e.g. ".art/Contra (USA).nes-snap.tbn" -->
 			<control type="image">
 				<left>825</left>
 				<top>310</top>
@@ -1372,7 +1372,7 @@
 				<height>275</height>
 				<aspectratio>keep</aspectratio>
 				<fadetime>200</fadetime>
-				<texture background="true">$INFO[ListItem.FolderPath,,-snap.tbn]</texture>
+				<texture background="true">$INFO[ListItem.Path].art/$INFO[ListItem.FileName,,-snap.tbn]</texture>
 				<visible>$EXP[isGameFolder] + !ListItem.IsFolder</visible>
 			</control>
 			<!-- This control displays the Plot of Movie or Tv Show in the descriotin field-->
@@ -2098,7 +2098,7 @@
 		<!-- This Displays the Fanart of Home Sections, Music Visualization and List Items-->
 		<control type="group">
             <visible>!Skin.HasSetting(Fanart) + ![Player.HasVideo() + Skin.HasSetting(PlayingVideoOnBackground) + !VideoPlayer.IsFullscreen] </visible>
-			<!-- Renewed: fanart of a game: the launcher add-on's fanart, or in a plain folder of games the "<whole game file>-fanart.tbn" next to the game -->
+			<!-- Renewed: fanart of a game: the launcher add-on's fanart, or in a plain folder of games the ".art/<whole game file>-fanart.tbn" (a hidden folder, so Kodi does not list the images as games) -->
 			<control type="group">
 				<visible>$EXP[isGameLauncher] | $EXP[isGameFolder]</visible>
 				<control type="image">

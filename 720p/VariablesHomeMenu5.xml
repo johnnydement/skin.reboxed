@@ -152,9 +152,11 @@
 	<value condition="Skin.String(HomeWidget5.Type,CustomTiles)">$INFO[ListItem.Art(thumb)]</value>
 	<value condition="Skin.String(HomeWidget5.Type,Weather)">$INFO[ListItem.Art(thumb)]</value>
 	<value condition="Skin.String(HomeWidget5.Type,LastPlayedTv)">$INFO[ListItem.Art(thumb)]</value>
-	<value condition="Skin.String(HomeWidget5.Type,UserPathWidgetB) + String.IsEmpty(ListItem.Art(thumb)) + !ListItem.IsFolder">$INFO[ListItem.FolderPath].tbn</value>
+	<value condition="Skin.String(HomeWidget5.Type,UserPathWidgetB) + !String.IsEmpty(ListItem.Art(boxfront))">$INFO[ListItem.Art(boxfront)]</value>
+	<value condition="Skin.String(HomeWidget5.Type,UserPathWidgetB) + String.IsEmpty(ListItem.Art(thumb)) + !ListItem.IsFolder">$INFO[ListItem.Path].art/$INFO[ListItem.FileName].tbn</value>
 	<value condition="Skin.String(HomeWidget5.Type,UserPathWidgetB)">$INFO[ListItem.Art(thumb)]</value>
-	<value condition="Skin.String(HomeWidget5.Type,UserPathWidgetA) + String.IsEmpty(ListItem.Art(thumb)) + !ListItem.IsFolder">$INFO[ListItem.FolderPath].tbn</value>
+	<value condition="Skin.String(HomeWidget5.Type,UserPathWidgetA) + !String.IsEmpty(ListItem.Art(boxfront))">$INFO[ListItem.Art(boxfront)]</value>
+	<value condition="Skin.String(HomeWidget5.Type,UserPathWidgetA) + String.IsEmpty(ListItem.Art(thumb)) + !ListItem.IsFolder">$INFO[ListItem.Path].art/$INFO[ListItem.FileName].tbn</value>
 	<value condition="Skin.String(HomeWidget5.Type,UserPathWidgetA)">$INFO[ListItem.Art(thumb)]</value>
 	<value>$INFO[ListItem.Icon]</value>
 </variable>
@@ -312,9 +314,11 @@
 	<value condition="Skin.String(HomeWidget5b.Type,CustomTiles)">$INFO[ListItem.Art(thumb)]</value>
 	<value condition="Skin.String(HomeWidget5b.Type,Weather)">$INFO[ListItem.Art(thumb)]</value>
 	<value condition="Skin.String(HomeWidget5b.Type,LastPlayedTv)">$INFO[ListItem.Art(thumb)]</value>
-	<value condition="Skin.String(HomeWidget5b.Type,UserPathWidgetB) + String.IsEmpty(ListItem.Art(thumb)) + !ListItem.IsFolder">$INFO[ListItem.FolderPath].tbn</value>
+	<value condition="Skin.String(HomeWidget5b.Type,UserPathWidgetB) + !String.IsEmpty(ListItem.Art(boxfront))">$INFO[ListItem.Art(boxfront)]</value>
+	<value condition="Skin.String(HomeWidget5b.Type,UserPathWidgetB) + String.IsEmpty(ListItem.Art(thumb)) + !ListItem.IsFolder">$INFO[ListItem.Path].art/$INFO[ListItem.FileName].tbn</value>
 	<value condition="Skin.String(HomeWidget5b.Type,UserPathWidgetB)">$INFO[ListItem.Art(thumb)]</value>
-	<value condition="Skin.String(HomeWidget5b.Type,UserPathWidgetA) + String.IsEmpty(ListItem.Art(thumb)) + !ListItem.IsFolder">$INFO[ListItem.FolderPath].tbn</value>
+	<value condition="Skin.String(HomeWidget5b.Type,UserPathWidgetA) + !String.IsEmpty(ListItem.Art(boxfront))">$INFO[ListItem.Art(boxfront)]</value>
+	<value condition="Skin.String(HomeWidget5b.Type,UserPathWidgetA) + String.IsEmpty(ListItem.Art(thumb)) + !ListItem.IsFolder">$INFO[ListItem.Path].art/$INFO[ListItem.FileName].tbn</value>
 	<value condition="Skin.String(HomeWidget5b.Type,UserPathWidgetA)">$INFO[ListItem.Art(thumb)]</value>
 	<value>$INFO[ListItem.Icon]</value>
 </variable>

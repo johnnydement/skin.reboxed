@@ -833,6 +833,14 @@ msgctxt "#31802"
 msgid "Background trailer volume"
 msgstr ""
 
+msgctxt "#31803"
+msgid "Recently played"
+msgstr ""
+
+msgctxt "#31804"
+msgid "Most played"
+msgstr ""
+
 msgctxt "#31980"
 msgid "Trailer in the background (local, 3 s after choosing an item)"
 msgstr ""

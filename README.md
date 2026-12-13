@@ -36,10 +36,13 @@ looking for them.
   with the first or last item. I spent an entire afternoon on a few pixels. I regret nothing.
 - An optional **front page** (*Portada*), item information on home and an optional **Search** entry in the main menu.
 - Optional **Explore** pages for movies, TV shows and music: one big tile and eight rows each, for when you can't
-  decide what to watch and want to not decide in style.
+  decide what to watch and want to not decide in style. Open a film's information there and the page dims behind
+  it, so you can read the plot instead of eight rows of posters peeking through it.
 - New widget types: top rated, movie sets, TV shows with new episodes.
-- An optional **background trailer**: you stop on a film, three seconds later its local trailer starts playing
-  behind everything. Yes, the thing I complain about on streaming services. Turns out I only hate it when they do it.
+- An optional **background trailer**: you stop on a film or a show, three seconds later its local trailer starts
+  playing behind everything. Yes, the thing I complain about on streaming services. Turns out I only hate it when
+  they do it. It even has its own volume (100, 75, 50 or 25%), so a trailer doesn't shout at you at the volume you
+  chose for a whispered drama; Kodi's volume comes back when it ends.
 
 **Looks**
 
@@ -63,15 +66,22 @@ I don't even play games on my TV. I just couldn't stand an empty panel.
 - Game lists of launcher add-ons (Advanced Kodi Launcher, Advanced Emulator Launcher) get the movie poster views:
   box art, year, description, their fanart as background, and the game's screenshot when there's no description.
 - No launcher? Plain game folders in Kodi's Games window get the same views. Kodi doesn't look for artwork there, so
-  the skin does: put the images next to each game, named after the **whole** file:
-  - `Contra (USA).nes.tbn` for the box art,
-  - `Contra (USA).nes-snap.tbn` for the screenshot,
-  - `Contra (USA).nes-fanart.tbn` for the background.
+  the skin does: put the images in a hidden `.art` folder inside the games folder, named after the **whole** file:
+  - `.art/Contra (USA).nes.tbn` for the box art,
+  - `.art/Contra (USA).nes-snap.tbn` for the screenshot,
+  - `.art/Contra (USA).nes-fanart.tbn` for the background.
+
+  Why hidden? Because Kodi 22 lists every file in a folder, images included, and a skin can't tell it not to. Kodi
+  does skip anything starting with a dot, so the images hide there and the folder shows games and only games. (If
+  you switched on *Show hidden files*, well, you asked for it.)
 
   Yes, with the `.nes` in the middle. Kodi 21 doesn't know `.nes` is an extension, so it won't take it off, and a
   skin can't either. Kodi 22 does know: turn off *Show file extensions* and the names come out clean. The image
   names stay the same, so nothing to rename when you upgrade.
-- Home widgets pointing at a folder of games can show them as posters (*Poster layout*).
+- Home widgets pointing at a folder of games can show them as posters (*Poster layout*), with the same `.art` images.
+- Got Advanced Kodi Launcher? The widget chooser offers its *Favourites*, *Recently played* and *Most played* as
+  ready-made rows (under add-on content), with the launcher's own box art. Any other launcher list works too as a
+  user path: copy its `plugin://` address and the posters come along.
 
 **Everything else**
 
@@ -95,7 +105,12 @@ The full list, with less nonsense, is in [changelog.txt](changelog.txt).
 
 - **Kodi 21 Omega** or **Kodi 22 Piers**.
 - *Optional:* Up Next (`service.upnext`) for the next-episode windows, and local trailers (`movie-trailer.mkv`
-  next to the film) if you want the background trailer.
+  next to the film, or any local file your library has as the trailer) if you want the background trailer.
+  Online trailers (YouTube links) are skipped on purpose.
+- *Trailer tip:* H.264 plays everywhere. AV1, which YouTube downloads love, stutters on many TVs and boxes; I found
+  out with 1,336 of them. If tinyMediaManager fetches your trailers, its *Custom parameters for yt-dlp* setting
+  can ask for H.264:
+  `-f bv*[vcodec^=avc1][height<=720]+ba[acodec^=mp4a]/b[height<=720] -S vcodec:h264,res:720`
 
 ## Installation
 

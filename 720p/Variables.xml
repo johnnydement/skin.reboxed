@@ -547,12 +547,12 @@
 	</variable>	<!-- Renewed: poster of the poster views; game launcher add-ons (AKL, AEL) give a box cover (boxfront) instead -->
 	<variable name="GameFanart">
 		<value condition="!String.IsEmpty(ListItem.Art(fanart))">$INFO[ListItem.Art(fanart)]</value>
-		<value condition="$EXP[isGameFolder] + !ListItem.IsFolder">$INFO[ListItem.FolderPath,,-fanart.tbn]</value>
+		<value condition="$EXP[isGameFolder] + !ListItem.IsFolder">$INFO[ListItem.Path].art/$INFO[ListItem.FileName,,-fanart.tbn]</value>
 	</variable>
 	<variable name="PanelPosterArt">
 		<value condition="!String.IsEmpty(ListItem.Art(poster))">$INFO[ListItem.Art(poster)]</value>
 		<value condition="!String.IsEmpty(ListItem.Art(boxfront))">$INFO[ListItem.Art(boxfront)]</value>
 		<value condition="$EXP[isGameFolder] + !String.IsEqual(ListItem.Label,..) + !String.IsEmpty(ListItem.Art(thumb))">$INFO[ListItem.Art(thumb)]</value>
-		<value condition="$EXP[isGameFolder] + !String.IsEqual(ListItem.Label,..) + !ListItem.IsFolder">$INFO[ListItem.FolderPath].tbn</value>
+		<value condition="$EXP[isGameFolder] + !String.IsEqual(ListItem.Label,..) + !ListItem.IsFolder">$INFO[ListItem.Path].art/$INFO[ListItem.FileName].tbn</value>
 	</variable>
 </includes>

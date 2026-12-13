@@ -12,7 +12,7 @@
 	<expression name="isMusicVideosLibrary">[String.IsEqual(Container.FolderPath,library://video/musicvideos/) | String.IsEqual(Container.FolderPath,library://music/musicvideos/) | String.IsEqual(Container.FolderPath,videodb://musicvideos/)]</expression>
 	<!-- Renewed: game lists of the launcher add-ons (Advanced Kodi Launcher, Advanced Emulator Launcher), below their main menu; they get the poster views -->
 	<expression name="isGameLauncher">[Window.IsActive(Programs) | Window.IsActive(Games)] + [String.StartsWith(Container.FolderPath,plugin://plugin.program.akl/) | String.StartsWith(Container.FolderPath,plugin://plugin.program.AEL/)] + !String.IsEqual(Container.FolderPath,plugin://plugin.program.akl/) + !String.IsEqual(Container.FolderPath,plugin://plugin.program.AEL/)</expression>
-	<!-- Renewed: a plain folder of game files in the Games window (no launcher add-on): the box art is a .tbn named after the whole file, e.g. "Contra (USA).nes.tbn" -->
+	<!-- Renewed: a plain folder of game files in the Games window (no launcher add-on): the box art is a .tbn named after the whole file in the hidden .art folder, e.g. ".art/Contra (USA).nes.tbn" -->
 	<expression name="isGameFolder">Window.IsActive(Games) + Container.Content(games) + !String.StartsWith(Container.FolderPath,plugin://) + !String.StartsWith(Container.FolderPath,addons://)</expression>
   	<expression name="isPrograms">[Window.IsActive(Programs) + String.IsEmpty(Container.FolderName)]</expression>
 	<expression name="isPictures">[Window.IsActive(Pictures) + String.IsEmpty(Container.FolderName)]</expression>

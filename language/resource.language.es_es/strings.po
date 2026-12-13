@@ -846,6 +846,14 @@ msgctxt "#31802"
 msgid "Background trailer volume"
 msgstr "Volumen del tráiler de fondo"
 
+msgctxt "#31803"
+msgid "Recently played"
+msgstr "Jugados recientemente"
+
+msgctxt "#31804"
+msgid "Most played"
+msgstr "Más jugados"
+
 msgctxt "#31980"
 msgid "Trailer in the background (local, 3 s after choosing an item)"
 msgstr "Tráiler de fondo (local, 3 s después de elegir un elemento)"
