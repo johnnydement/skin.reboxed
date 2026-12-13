@@ -6,8 +6,16 @@
     <controls>
 		<control type="group"><visible>!String.IsEqual(Window(home).Property(BoxTrailer),1)</visible><include>NowPlayingControls</include></control>
 		<include>TouchscreenNavigation</include>
-		
-		
+		<!-- Renewed: over the Explore screens the posters behind showed through the panels; a dark layer keeps them readable -->
+		<control type="image">
+			<description>Dark layer over Explore</description>
+			<left>0</left><top>0</top><width>1280</width><height>720</height>
+			<texture colordiffuse="B3FFFFFF">black.png</texture>
+			<visible>Window.IsActive(1151) | Window.IsActive(1152) | Window.IsActive(1153)</visible>
+			<animation type="WindowOpen"><effect type="fade" start="0" end="100" time="300" /></animation>
+			<animation type="WindowClose"><effect type="fade" start="100" end="0" time="300" /></animation>
+		</control>
+
         <control type="group">
             <animation type="WindowClose">
                 <effect type="fade" time="300" />

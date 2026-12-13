@@ -818,6 +818,10 @@ msgctxt "#31801"
 msgid "Restore the automatic name"
 msgstr "Restaura el nom automàtic"
 
+msgctxt "#31802"
+msgid "Background trailer volume"
+msgstr "Volum del tràiler de fons"
+
 msgctxt "#31980"
 msgid "Trailer in the background (local, 3 s after choosing an item)"
 msgstr "Tràiler de fons (local, 3 s després de triar un element)"

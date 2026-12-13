@@ -254,6 +254,10 @@
 	</variable>
 	<!-- Renewed: scrolling of info labels (empty = only while browsing: stops after 30 s idle, so the screen stops redrawing) -->
 	<expression name="TextScrollOn">Skin.String(TextScroll,always) | [String.IsEmpty(Skin.String(TextScroll)) + !System.IdleTime(30)]</expression>
+	<variable name="TrailerVolumeName">
+		<value condition="!String.IsEmpty(Skin.String(TrailerVolume))">$INFO[Skin.String(TrailerVolume)]%</value>
+		<value>100%</value>
+	</variable>
 	<variable name="TextScrollName">
 		<value condition="Skin.String(TextScroll,always)">$LOCALIZE[31993]</value>
 		<value condition="Skin.String(TextScroll,off)">$LOCALIZE[1223]</value>

@@ -17,7 +17,8 @@ The original look is the default; everything new is optional.
 - New widget types: top rated movies and TV shows, movie sets, TV shows with new episodes, game add-ons; tiles without artwork (game ROMs, plain files) show a fitting icon instead of an empty square
 - Game launchers (Advanced Kodi Launcher, Advanced Emulator Launcher): their game lists get the movie poster views with the box art, and the game's screenshot where a movie would show its plot
 - Plain folders of games in the Games window get the same poster views too, and home widgets with your own path can show them as posters: put the box art next to each game, named after the whole file plus .tbn (e.g. "Contra (USA).nes.tbn"); add "-snap.tbn" for the screenshot in the info panel and "-fanart.tbn" for the background ("Contra (USA).nes-snap.tbn", "Contra (USA).nes-fanart.tbn"). Launcher lists get their fanart as background too
-- Optional background trailer (local trailers, 3 s after choosing an item)
+- Optional background trailer (local trailers of movies and TV shows, 3 s after choosing an item), with its own volume (100, 75, 50 or 25%; applied when Kodi's volume is at its maximum and restored afterwards)
+- The info dialog darkens the Explore page behind it, so its text stays readable over the rows
 - Seven font sets: BOX (original), Impact, Cinema, Rounded, Classic, Modern and Unicode (Arial, for other alphabets)
 - Info dialog: original title as a subtitle when it differs, longer year label, scrolling titles; Resume only shows when there is something to resume, Versions and Extras when the movie has them
 - Chapter marks on every progress bar; "Live" badge

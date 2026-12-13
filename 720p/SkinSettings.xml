@@ -282,6 +282,21 @@
 						<onclick>Skin.ToggleSetting(AutoTrailer)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
 						<selected>Skin.HasSetting(AutoTrailer)</selected>
 					</control>
+					<control type="button" id="1098">
+						<description>Background trailer volume: 100 (unchanged), 75, 50, 25</description>
+						<width>810</width>
+						<align>left</align>
+						<label>$LOCALIZE[31802]</label>
+						<label2>$VAR[TrailerVolumeName]</label2>
+						<focusedcolor>Accent</focusedcolor>
+						<font>List_Settings</font>
+						<onclick condition="String.IsEmpty(Skin.String(TrailerVolume))">SetProperty(BoxTrailerVolumeNext,75,home)</onclick>
+						<onclick condition="Skin.String(TrailerVolume,75)">SetProperty(BoxTrailerVolumeNext,50,home)</onclick>
+						<onclick condition="Skin.String(TrailerVolume,50)">SetProperty(BoxTrailerVolumeNext,25,home)</onclick>
+						<onclick condition="Skin.String(TrailerVolume,25)">ClearProperty(BoxTrailerVolumeNext,home)</onclick>
+						<onclick>Skin.SetString(TrailerVolume,$INFO[Window(home).Property(BoxTrailerVolumeNext)])</onclick>
+						<visible>Skin.HasSetting(AutoTrailer)</visible>
+					</control>
 					 <control type="button" id="106">
 						<description>Open Customization Window</description>
                         <width>810</width>

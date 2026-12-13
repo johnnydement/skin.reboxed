@@ -829,6 +829,10 @@ msgctxt "#31801"
 msgid "Restore the automatic name"
 msgstr ""
 
+msgctxt "#31802"
+msgid "Background trailer volume"
+msgstr ""
+
 msgctxt "#31980"
 msgid "Trailer in the background (local, 3 s after choosing an item)"
 msgstr ""

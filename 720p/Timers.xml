@@ -143,9 +143,13 @@
 		<onstart>SetProperty(BoxTrailerFanart,$ESCVAR[BoxTrailerFanartSource],home)</onstart>
 		<onstart>SetProperty(BoxTrailer,1,home)</onstart>
 		<onstart>SetProperty(BoxTrailerLast,$ESCVAR[BoxTrailerSource],home)</onstart>
+		<onstart condition="!String.IsEmpty(Skin.String(TrailerVolume)) + String.IsEqual(Player.Volume,0.0 dB)">SetProperty(BoxTrailerVolume,1,home)</onstart>
+		<onstart condition="!String.IsEmpty(Skin.String(TrailerVolume)) + String.IsEqual(Player.Volume,0.0 dB)">SetVolume($INFO[Skin.String(TrailerVolume)])</onstart>
 		<onstart>PlayMedia($ESCVAR[BoxTrailerSource],1)</onstart>
 		<stop>![Window.IsActive(home) | Window.IsActive(1151) | Window.IsActive(1152) | Window.IsActive(1153)] | [!String.IsEmpty(Window(home).Property(BoxTrailerItem)) + !System.HasActiveModalDialog + !String.IsEqual(Container.ListItem.FileNameAndPath,Window(home).Property(BoxTrailerItem))] | [Integer.IsGreater(Skin.TimerElapsedSecs(boxtrailer),15) + !Player.HasVideo]</stop>
 		<onstop condition="String.IsEqual(Player.Filenameandpath,Window(home).Property(BoxTrailerPath))">PlayerControl(Stop)</onstop>
+		<onstop condition="!String.IsEmpty(Window(home).Property(BoxTrailerVolume))">SetVolume(100)</onstop>
+		<onstop>ClearProperty(BoxTrailerVolume,home)</onstop>
 		<onstop>ClearProperty(BoxTrailer,home)</onstop>
 		<onstop>ClearProperty(BoxTrailerPath,home)</onstop>
 		<onstop>ClearProperty(BoxTrailerItem,home)</onstop>
