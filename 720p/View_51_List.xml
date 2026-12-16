@@ -149,7 +149,7 @@
 						<height>50</height>
 						<font>Panel_Description_Title</font>
 						<label>$LOCALIZE[21821]</label>
-						<visible>!String.IsEmpty(ListItem.Description) | !String.IsEmpty(ListItem.PictureComment)</visible>
+						<visible>!String.IsEmpty(ListItem.PictureComment)</visible>
 					</control>
 					<!-- This control shows the label Information-->
 					<control type="label">
@@ -159,7 +159,7 @@
 						<height>50</height>
 						<font>Panel_Description_Title</font>
 						<label>$LOCALIZE[19033]</label>
-						<visible>String.IsEmpty(ListItem.Description) + String.IsEmpty(ListItem.PictureComment)</visible>
+						<visible>String.IsEmpty(ListItem.PictureComment)</visible>
 					</control>
 					<!-- This control shows the Picture Caption-->
 					<control type="label">

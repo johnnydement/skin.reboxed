@@ -55,7 +55,8 @@
 						<top>13</top>
 						<width>18</width>
 						<height>15</height>
-						<texture>watchedpanel.png</texture>
+						<texture>OverlayWatchedList.png</texture>
+						<aspectratio>keep</aspectratio>
 						<visible>String.IsEqual(ListItem.Overlay,OverlayWatched.png)</visible>
 					</control>
 				</itemlayout>
@@ -79,7 +80,8 @@
 						<top>14</top>
 						<width>18</width>
 						<height>15</height>
-						<texture>watchedpanel.png</texture>
+						<texture>OverlayWatchedList.png</texture>
+						<aspectratio>keep</aspectratio>
 						<colordiffuse>FF000000</colordiffuse>
 						<visible>String.IsEqual(ListItem.Overlay,OverlayWatched.png)</visible>
 					</control>					
@@ -88,7 +90,8 @@
 						<top>13</top>
 						<width>18</width>
 						<height>15</height>
-						<texture>watchedpanel.png</texture>
+						<texture>OverlayWatchedList.png</texture>
+						<aspectratio>keep</aspectratio>
 						<visible>String.IsEqual(ListItem.Overlay,OverlayWatched.png)</visible>
 					</control>
 				</focusedlayout>

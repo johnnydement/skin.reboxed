@@ -22,8 +22,8 @@
 					<height>30</height>
 					<width>800</width>
 					<font>Panel_Title</font>
-					<align>Left</align>
-					<aligny>Top</aligny>
+					<align>left</align>
+					<aligny>top</aligny>
 					<textcolor>Accent</textcolor>
 				</control>
 				<!-- Playlist Name -->

@@ -140,7 +140,8 @@
                         <top>28</top>
                         <width>30</width>
                         <height>20</height>
-                        <texture>PVR-IsRecording.png</texture>
+                        <texture>PVRRecording.png</texture>
+                        <aspectratio>keep</aspectratio>
                         <visible>ListItem.IsRecording</visible>
                     </control>
                     <control type="image">
@@ -148,7 +149,8 @@
                         <top>28</top>
                         <width>20</width>
                         <height>20</height>
-                        <texture>PVR-HasTimer.png</texture>
+                        <texture>PVRTimer.png</texture>
+                        <aspectratio>keep</aspectratio>
                         <visible>ListItem.HasTimer + !ListItem.IsRecording</visible>
                     </control>
                 </itemlayout>
@@ -165,7 +167,8 @@
                         <top>28</top>
                         <width>30</width>
                         <height>20</height>
-                        <texture>PVR-IsRecording.png</texture>
+                        <texture>PVRRecording.png</texture>
+                        <aspectratio>keep</aspectratio>
                         <visible>ListItem.IsRecording</visible>
                     </control>
                     <control type="image">
@@ -173,7 +176,8 @@
                         <top>28</top>
                         <width>20</width>
                         <height>20</height>
-                        <texture>PVR-HasTimer.png</texture>
+                        <texture>PVRTimer.png</texture>
+                        <aspectratio>keep</aspectratio>
                         <visible>ListItem.HasTimer + !ListItem.IsRecording</visible>
                     </control>
                 </focusedlayout>

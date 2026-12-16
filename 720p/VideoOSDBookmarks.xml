@@ -34,8 +34,8 @@
                 <height>30</height>
                 <width>1180</width>
                 <font>Panel_Title</font>
-                <align>Left</align>
-				<aligny>Top</aligny>
+                <align>left</align>
+				<aligny>top</aligny>
                 <label>[COLOR Accent]$LOCALIZE[298][/COLOR] • ($INFO[Container(11).NumItems]) </label>
             </control>
 			<!-- Bookmarks Panel-->

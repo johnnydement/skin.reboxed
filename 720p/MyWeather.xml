@@ -566,7 +566,7 @@
 					<align>left</align>
 					<font>List_Left_Menu</font>
                     <label>$LOCALIZE[8] $LOCALIZE[5]</label>
-                    <onclick>ActivateWindow(weathersettings)</onclick>
+                    <onclick>ActivateWindow(servicesettings,weather)</onclick>
                 </control>
                 <control type="spincontrolex" id="3">
                     <description>Location Select</description>

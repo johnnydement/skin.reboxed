@@ -83,7 +83,7 @@
 	</variable>
 	
 	<variable name="IarlEsrb">
-		<value condition="String.Contains(Container(113).ListItem.Property(esrb),everyone 10+)">other_textures/flagging/esrb/E10.png</value>
+		<value condition="String.Contains(Container(113).ListItem.Property(esrb),everyone 10)">other_textures/flagging/esrb/E10.png</value>
 		<value condition="String.Contains(Container(113).ListItem.Property(esrb),everyone)">other_textures/flagging/esrb/E.png</value>
 		<value condition="String.Contains(Container(113).ListItem.Property(esrb),mature)">other_textures/flagging/esrb/M.png</value>
 		<value condition="String.Contains(Container(113).ListItem.Property(esrb),early)">other_textures/flagging/esrb/EC.png</value>

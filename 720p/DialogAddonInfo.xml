@@ -59,7 +59,6 @@
 			<width>595</width>
 			<font>Panel_Title</font>
 			<aligny>top</aligny>
-				<font>Panel_Description_Title</font>
 				<label>$INFO[ListItem.AddonName]</label>
 			</control>
 			<!--This control shows the item summary -->

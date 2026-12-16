@@ -586,7 +586,14 @@
 		</control>
 	</control>
 	<control type="image" id="56789">
-		<include>Dimensions_Fullscreen<!-- Renewed: right after a background trailer stops, the new item's fanart without the 1 s cross-fade (else the old fanart shows) -->
+		<include>Dimensions_Fullscreen</include>
+		<fadetime>1000</fadetime>
+		<texture>$VAR[SelectedWidgetItem.Fanart]</texture>
+		<colordiffuse>ImageDiffuse</colordiffuse>
+		<aspectratio>scale</aspectratio>
+		<visible>![Player.HasVideo() + skin.HasSetting(PlayingVideoOnBackground)] + !Skin.HasSetting(DisableHomeFanart)</visible>
+	</control>
+	<!-- Renewed: right after a background trailer stops, the new item's fanart without the 1 s cross-fade (else the old fanart shows) -->
 	<control type="image">
 		<include>Dimensions_Fullscreen</include>
 		<fadetime>0</fadetime>
@@ -594,13 +601,6 @@
 		<colordiffuse>ImageDiffuse</colordiffuse>
 		<aspectratio>scale</aspectratio>
 		<visible>!String.IsEmpty(Window(home).Property(BoxTrailerEnded)) + ![Player.HasVideo() + skin.HasSetting(PlayingVideoOnBackground)] + !Skin.HasSetting(DisableHomeFanart)</visible>
-	</control>
-</include>
-		<fadetime>1000</fadetime>
-		<texture>$VAR[SelectedWidgetItem.Fanart]</texture>
-		<colordiffuse>ImageDiffuse</colordiffuse>
-		<aspectratio>scale</aspectratio>
-		<visible>![Player.HasVideo() + skin.HasSetting(PlayingVideoOnBackground)] + !Skin.HasSetting(DisableHomeFanart)</visible>
 	</control>
 </include>
 

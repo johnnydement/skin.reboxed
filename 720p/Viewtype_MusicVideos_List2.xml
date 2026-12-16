@@ -77,7 +77,8 @@
                         <top>13</top>
                         <width>18</width>
                         <height>15</height>
-                        <texture>watchedpanel.png</texture>
+                        <texture>OverlayWatchedList.png</texture>
+                        <aspectratio>keep</aspectratio>
                         <visible>String.IsEqual(ListItem.Overlay,OverlayWatched.png)</visible>
                     </control>
                     <control type="image">
@@ -85,7 +86,8 @@
                         <top>13</top>
                         <width>18</width>
                         <height>15</height>
-                        <texture>watchingpanel.png</texture>
+                        <texture>OverlayWatchingList.png</texture>
+                        <aspectratio>keep</aspectratio>
                         <visible>ListItem.IsResumable + !String.IsEqual(ListItem.Overlay,OverlayWatched.png)</visible>
                     </control>
 				</itemlayout>
@@ -168,7 +170,8 @@
                         <top>13</top>
                         <width>18</width>
                         <height>15</height>
-                        <texture>watchedpanel.png</texture>
+                        <texture>OverlayWatchedList.png</texture>
+                        <aspectratio>keep</aspectratio>
                         <visible>String.IsEqual(ListItem.Overlay,OverlayWatched.png)</visible>
                     </control>
                     <control type="image">
@@ -176,7 +179,8 @@
                         <top>13</top>
                         <width>18</width>
                         <height>15</height>
-                        <texture>watchingpanel.png</texture>
+                        <texture>OverlayWatchingList.png</texture>
+                        <aspectratio>keep</aspectratio>
                         <visible>ListItem.IsResumable + !String.IsEqual(ListItem.Overlay,OverlayWatched.png)</visible>
                     </control>
 				</focusedlayout>

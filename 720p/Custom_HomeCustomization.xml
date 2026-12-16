@@ -140,7 +140,7 @@
 				<aligny>top</aligny>
             </control>
 			<control type="label">
-                <label> $INFO[Container(1000).Page][COLOR Accent]$INFO[Control.GetLabel(1000)][/COLOR]</label>
+                <label> [COLOR Accent]$INFO[Control.GetLabel(1000)][/COLOR]</label>
                 <left>345</left>
                 <top>215</top>
                 <height>30</height>
