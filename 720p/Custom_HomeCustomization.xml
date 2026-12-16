@@ -1707,7 +1707,6 @@
 				<width>50</width>
 				<height>95</height>
 				<onclick>Skin.ToggleSetting(showHomeCustomizationHiddenMenu)</onclick>
-				<onclick>SetFocus(50)</onclick>
 				<texturefocus></texturefocus>
 			</control>
 			<control type="image">

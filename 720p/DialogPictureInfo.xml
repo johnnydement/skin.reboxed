@@ -118,8 +118,6 @@
                 <top>50</top>
                 <width>825</width>
                 <height>720</height>
-                <onleft>10</onleft>
-                <onright>10</onright>
                 <onup>5</onup>
                 <ondown>5</ondown>
                 <visible>Window.IsActive(slideshow)</visible>

@@ -122,7 +122,6 @@
 			<height>50</height>
 			<onclick>Skin.Reset(showViewOptions)</onclick>
 			<onclick>right</onclick>
-			<onright>503</onright>
 			<texturefocus>down_arrow.png</texturefocus>
 			<texturenofocus>down_arrow.png</texturenofocus>
 			<animation type="Conditional" condition="!Skin.HasSetting(showViewOptions)">

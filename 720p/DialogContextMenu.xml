@@ -33,7 +33,6 @@
 			<control type="button" id="1000">
 				<description>Buttons</description>
 				<width>280</width>
-				<onright>115</onright>
 				<textoffsetx>10</textoffsetx>
 				<font>List_Right_Menu</font>
 				<align>right</align>

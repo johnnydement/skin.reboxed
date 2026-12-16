@@ -87,7 +87,6 @@
 				<itemgap>5</itemgap>
 				<onup>9000</onup>
 				<ondown>9000</ondown>
-				<onright>60</onright>
 				<onleft>9000</onleft>
 				<orientation>vertical</orientation>
 				<control type="button" id="7">

@@ -35,7 +35,6 @@
                     <visible>true</visible>
                     <onup>69</onup>
                     <ondown>69</ondown>
-                    <onleft>505</onleft>
                     <onright>69</onright>
                     <orientation>horizontal</orientation>
                     <scrolltime tween="cubic" easing="out">400</scrolltime>

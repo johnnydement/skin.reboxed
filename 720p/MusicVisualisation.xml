@@ -74,7 +74,7 @@
 				</control>
 				<!-- Display Aritst Fanart from extrafanrt folder in Music Libray Path-->
 				<control type="multiimage" id="9870">
-					<animation type="Conditional" condition="!String.IsEmpty(Control.getLabel(8870))">
+					<animation type="Conditional" condition="!String.IsEmpty(Control.getLabel(9870))">
 						<effect type="fade" start="0" end="100" time="550" delay="0" tween="sine" easing="inout" />
 					</animation>
 					<include>Dimensions_Fullscreen</include>
