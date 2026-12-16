@@ -1,0 +1,7 @@
+# Kodi repo review wants LF line endings
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.ttf binary
+*.otf binary
+*.xbt binary
