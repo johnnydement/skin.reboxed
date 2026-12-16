@@ -4,10 +4,10 @@
         <control type="group">
             <visible>Control.IsVisible(590)</visible>
             <description>Music Videos List View (id=590)</description>
-            <animation type="TYPE" condition="Window.IsVisible(2003)" reversible="false">
+            <animation type="TYPE" condition="Window.IsVisible(movieinformation)" reversible="false">
                 <effect type="slide" end="-1500,0" time="200" />
             </animation>
-            <animation type="TYPE" condition="!Window.IsVisible(2003)" reversible="false">
+            <animation type="TYPE" condition="!Window.IsVisible(movieinformation)" reversible="false">
                 <effect type="slide" start="-1500,0" time="200" />
             </animation>
             <animation type="WindowClose">
@@ -47,7 +47,6 @@
 				<onleft>Skin.ToggleSetting(showViewOptions)</onleft>
                 <viewtype label="List+Cover">Music Videos List View</viewtype>
                 <orientation>vertical</orientation>
-                <focusposition>4</focusposition>
                 <pagecontrol>5901</pagecontrol>
                 <visible>$EXP[isMusicVideoList]</visible>
                 <itemlayout height="42">
@@ -228,8 +227,6 @@
 					<aligny>top</aligny>
 					<visible>true</visible>
 					<scroll>true</scroll>
-					<scrollout>false</scrollout>
-					<pauseatend>600</pauseatend>
 					<scrollspeed>50</scrollspeed>
 					<label>$INFO[ListItem.Artist]</label>
 				</control>

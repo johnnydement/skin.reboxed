@@ -4,10 +4,10 @@
         <control type="group">
             <visible>Control.IsVisible(529)</visible>
             <visible>String.Contains(Container.FolderPath, albumartistsonly) + Container.Content(albums)</visible>
-            <animation type="TYPE" condition="Window.IsVisible(2001)" reversible="false">
+            <animation type="TYPE" condition="Window.IsVisible(musicinformation)" reversible="false">
                 <effect type="slide" end="-1500,0" time="200" />
             </animation>
-            <animation type="TYPE" condition="!Window.IsVisible(2001)" reversible="false">
+            <animation type="TYPE" condition="!Window.IsVisible(musicinformation)" reversible="false">
                 <effect type="slide" start="-1500,0" time="200" />
             </animation>
             <animation type="WindowClose">
@@ -108,8 +108,6 @@
                 <height>50</height>
                 <font>Panel_Title_Footer</font>
                 <scroll>true</scroll>
-                <scrollout>false</scrollout>
-                <pauseatend>600</pauseatend>
                 <scrollspeed>50</scrollspeed>
                 <label>$INFO[ListItem.Artist]</label>
                 <visible>Container.Content(albums)</visible>

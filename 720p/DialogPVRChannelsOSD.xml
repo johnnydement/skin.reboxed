@@ -62,7 +62,6 @@
                 <left>20</left>
                 <top>10</top>
                 <font>Panel_Title</font>
-                <align>left</align>
                 <label>$INFO[VideoPlayer.ChannelGroup]</label>
 				<shadowcolor>black</shadowcolor>
                 <visible>!pvr.IsPlayingRadio</visible>
@@ -72,7 +71,6 @@
                 <left>10</left>
                 <top>20</top>
                 <font>Panel_Title</font>
-                <align>left</align>
                 <label>$INFO[MusicPlayer.ChannelGroup]</label>
 				<shadowcolor>black</shadowcolor>
                 <visible>pvr.IsPlayingRadio</visible>
@@ -132,7 +130,6 @@
                         <width>65</width>
 						<height>65</height>
                         <align>center</align>
-						<aligny>center</aligny>
 						<font>Music_Vis_Title4</font>
                         <label>$INFO[ListItem.ChannelNumberLabel]</label>
                     </control>
@@ -213,7 +210,6 @@
                         <width>65</width>
 						<height>65</height>
                         <align>center</align>
-						<aligny>center</aligny>
 						<font>Music_Vis_Title4</font>
                         <label>$INFO[ListItem.ChannelNumberLabel]</label>
 						<selectedcolor>White</selectedcolor>

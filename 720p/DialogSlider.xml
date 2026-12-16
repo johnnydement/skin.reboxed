@@ -29,7 +29,6 @@
 				<top>0</top>
                 <width>600</width>
 				<height>30</height>
-                <align>left</align>
 				<font>Panel_Hint</font>
             </control>
             <control type="slider" id="11">

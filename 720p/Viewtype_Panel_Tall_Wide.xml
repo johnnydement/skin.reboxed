@@ -4,10 +4,10 @@
 		<!-- This Control defines all aspectds of the Movies and Tv Shows Poster View with the exceptin of the display of the Left Arrow and the clock -->
         <control type="group">
             <visible>Control.IsVisible(524)</visible>
-            <animation type="TYPE" condition="Window.IsVisible(2003) | Window.IsVisible(DialogAddonSettings.xml)" reversible="false">
+            <animation type="TYPE" condition="Window.IsVisible(movieinformation) | Window.IsVisible(DialogAddonSettings.xml)" reversible="false">
                 <effect type="slide" end="-1500,0" time="200" />
             </animation>
-            <animation type="TYPE" condition="!Window.IsVisible(2003) + !Window.IsVisible(DialogAddonSettings.xml)" reversible="false">
+            <animation type="TYPE" condition="!Window.IsVisible(movieinformation) + !Window.IsVisible(DialogAddonSettings.xml)" reversible="false">
                 <effect type="slide" start="-1500,0" time="200" />
             </animation>
             <animation type="WindowClose">
@@ -61,11 +61,9 @@
                 <textcolor>White</textcolor>
                 <aligny>top</aligny>
                <scroll>true</scroll>
-                <scrollout>false</scrollout>
-                <pauseatend>600</pauseatend>
                 <scrollspeed>50</scrollspeed>
 				<label>$INFO[ListItem.Label]</label>
-                <visible>Window.IsActive(1) | Container.Content(tvshows)</visible>
+                <visible>Window.IsActive(programs) | Container.Content(tvshows)</visible>
             </control>
 			<control type="label" id="141">
                 <left>50</left>
@@ -76,11 +74,9 @@
                 <textcolor>White</textcolor>
                 <aligny>top</aligny>
                <scroll>true</scroll>
-                <scrollout>false</scrollout>
-                <pauseatend>600</pauseatend>
                 <scrollspeed>50</scrollspeed>
 				<label>$INFO[ListItem.Label] [COLOR Accent]$INFO[ListItem.Year][/COLOR]</label>
-                <visible>Window.IsActive(1) | Container.Content(movies)</visible>
+                <visible>Window.IsActive(programs) | Container.Content(movies)</visible>
             </control>
 			
 			

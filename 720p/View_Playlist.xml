@@ -3,10 +3,10 @@
     <include name="View_Playlist">
         <control type="group">
             <visible>Control.IsVisible(600)</visible>
-            <animation type="TYPE" condition="Window.IsVisible(2001) | Window.IsVisible(2003) | Window.IsVisible(139) | Window.IsVisible(136) | Window.IsVisible(135) | Window.IsVisible(addonsettings)" reversible="false">
+            <animation type="TYPE" condition="Window.IsVisible(musicinformation) | Window.IsVisible(movieinformation) | Window.IsVisible(pictureinfo) | Window.IsVisible(smartplaylisteditor) | Window.IsVisible(songinformation) | Window.IsVisible(addonsettings)" reversible="false">
                 <effect type="slide" end="-1500,0" time="200" />
             </animation>
-            <animation type="TYPE" condition="!Window.IsVisible(2001) + !Window.IsVisible(2003) + !Window.IsVisible(139) + !Window.IsVisible(136) + !Window.IsVisible(135) + !Window.IsVisible(addonsettings)" reversible="false">
+            <animation type="TYPE" condition="!Window.IsVisible(musicinformation) + !Window.IsVisible(movieinformation) + !Window.IsVisible(pictureinfo) + !Window.IsVisible(smartplaylisteditor) + !Window.IsVisible(songinformation) + !Window.IsVisible(addonsettings)" reversible="false">
                 <effect type="slide" start="-1500,0" time="200" />
             </animation>
 				
@@ -366,8 +366,6 @@
                 <width>885</width>
                 <font>Panel_Title</font>
                 <scroll>true</scroll>
-                <scrollout>false</scrollout>
-                <pauseatend>600</pauseatend>
                 <scrollspeed>50</scrollspeed>
                 <aligny>top</aligny>
 				<visible>[String.IsEqual(ListItem.DBType,song)] + $EXP[TextScrollOn]</visible>
@@ -380,8 +378,6 @@
                 <width>885</width>
                 <font>Panel_Title</font>
                 <scroll>false</scroll>
-                <scrollout>false</scrollout>
-                <pauseatend>600</pauseatend>
                 <scrollspeed>50</scrollspeed>
                 <aligny>top</aligny>
 				<visible>[String.IsEqual(ListItem.DBType,song)] + !$EXP[TextScrollOn]</visible>
@@ -395,8 +391,6 @@
                 <width>260</width>
                 <font>Panel_Title</font>
                 <scroll>true</scroll>
-                <scrollout>false</scrollout>
-                <pauseatend>600</pauseatend>
                 <scrollspeed>50</scrollspeed>
                 <aligny>top</aligny>
 				<align>right</align><!-- Renewed: right-aligned to the column so wider fonts fit (was 1145 / 100 / left, scrolled) -->
@@ -410,8 +404,6 @@
                 <width>260</width>
                 <font>Panel_Title</font>
                 <scroll>false</scroll>
-                <scrollout>false</scrollout>
-                <pauseatend>600</pauseatend>
                 <scrollspeed>50</scrollspeed>
                 <aligny>top</aligny>
 				<align>right</align><!-- Renewed: right-aligned to the column so wider fonts fit (was 1145 / 100 / left, scrolled) -->

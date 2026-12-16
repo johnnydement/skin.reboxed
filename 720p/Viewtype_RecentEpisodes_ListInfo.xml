@@ -5,10 +5,10 @@
             <visible>Control.IsVisible(560)</visible>
             <description>Episode List View (id=560)</description>
             <visible>$EXP[isRecentEpisodeList]</visible>
-            <animation type="TYPE" condition="Window.IsVisible(2003)" reversible="false">
+            <animation type="TYPE" condition="Window.IsVisible(movieinformation)" reversible="false">
                 <effect type="slide" end="-1500,0" time="200" />
             </animation>
-            <animation type="TYPE" condition="!Window.IsVisible(2003)" reversible="false">
+            <animation type="TYPE" condition="!Window.IsVisible(movieinformation)" reversible="false">
                 <effect type="slide" start="-1500,0" time="200" />
             </animation>
             <animation type="WindowClose">
@@ -31,7 +31,7 @@
                 <top>290</top>
                 <width>215</width>
                 <height>315</height>
-                <texture background="true">defaultfolder.png</texture>
+                <texture background="true">DefaultFolder.png</texture>
                 <fadetime>200</fadetime>
                 <aspectratio scalediffuse="false">keep</aspectratio>
                 <visible>String.IsEmpty(ListItem.Icon)</visible>
@@ -210,8 +210,6 @@
                 <aligny>top</aligny>
                 <visible>true</visible>
                 <scroll>true</scroll>
-                <scrollout>false</scrollout>
-                <pauseatend>600</pauseatend>
                 <scrollspeed>50</scrollspeed>
                 <label>$INFO[Container.FolderName]</label>
             </control>

@@ -5,10 +5,10 @@
             <visible>Control.IsVisible(540)</visible>
 			<description>Directors View List (id=540)</description>
             <visible>Container.Content(directors)</visible>
-            <animation type="TYPE" condition="Window.IsVisible(2001) | Window.IsVisible(139) | Window.IsVisible(136)" reversible="false">
+            <animation type="TYPE" condition="Window.IsVisible(musicinformation) | Window.IsVisible(pictureinfo) | Window.IsVisible(smartplaylisteditor)" reversible="false">
                 <effect type="slide" end="-1500,0" time="200" />
             </animation>
-            <animation type="TYPE" condition="!Window.IsVisible(2001) + !Window.IsVisible(139) + !Window.IsVisible(136)" reversible="false">
+            <animation type="TYPE" condition="!Window.IsVisible(musicinformation) + !Window.IsVisible(pictureinfo) + !Window.IsVisible(smartplaylisteditor)" reversible="false">
                 <effect type="slide" start="-1500,0" time="200" />
             </animation>
             <animation type="WindowClose">

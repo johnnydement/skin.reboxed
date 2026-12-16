@@ -16,7 +16,6 @@
                 <width>610</width>
                 <label>1021</label>
                 <font>Panel_Info</font>
-                <align>left</align>
 				<aligny>top</aligny>
             </control>
 			<control type="image">
@@ -79,7 +78,6 @@
                     <width>145</width>
 					<height>40</height>
                     <label>1024</label>
-                    <align>center</align>
                     <font>Panel_Hint</font>
 					<include>BtnFocus</include>
 					<include>BtnNoFocus</include>
@@ -90,7 +88,6 @@
                     <width>145</width>
 					<height>40</height>
                     <label>15019</label>
-                    <align>center</align>
 					<font>Panel_Hint</font>
 					<include>BtnFocus</include>
 					<include>BtnNoFocus</include>
@@ -101,7 +98,6 @@
                     <width>145</width>
 					<height>40</height>
                     <label>1210</label>
-                    <align>center</align>
 					<font>Panel_Hint</font>
 					<include>BtnFocus</include>
 					<include>BtnNoFocus</include>
@@ -122,14 +118,11 @@
 				<left>25</left>
 				<top>320</top>
 				<width>610</width>
-				<height>45</height>
 				<align>center</align>
-				<aligny>center</aligny>
 				<font>Panel_Info</font>
 				<include>BtnFocusDark</include>
 				<texturenofocus></texturenofocus>
 				<textcolor>white</textcolor>
-				<focusedcolor>Accent</focusedcolor>
 				<onup>10</onup>
 				<ondown>9001</ondown>
 				<label></label>

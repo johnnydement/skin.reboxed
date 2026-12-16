@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <window id="29">
     <defaultcontrol always="true">52</defaultcontrol>
-    <allowoverlay>no</allowoverlay>
     <coordinates>
-        <system>1</system>
         <left>0</left>
         <top>0</top>
     </coordinates>
@@ -25,7 +23,6 @@
 			<animation effect="slide" start="-55" end="0" time="200" delay="300">Visible</animation>
 			<visible>!Skin.HasSetting(SideMenu)</visible>
 			<control type="button" id="6789">
-				<left>0</left>
 				<top>320</top>
 				<width>45</width>
 				<height>95</height>
@@ -52,7 +49,6 @@
 			<animation effect="slide" start="-55" end="0" time="200" delay="300">Visible</animation>
 			<visible>Skin.HasSetting(SideMenu)</visible>
 			<control type="button" id="9876">
-				<left>0</left>
 				<top>320</top>
 				<width>45</width>
 				<height>95</height>
@@ -151,7 +147,6 @@
 					<top>250</top>
 					<width>1200</width>
 					<font>UserLogin</font>
-					<align>left</align>
 					<aligny>top</aligny>
 				</control>
 				<control type="label">
@@ -160,7 +155,6 @@
 					<top>390</top>
 					<width>1200</width>
 					<font>UserLoginSubtitle</font>
-					<align>left</align>
 					<aligny>top</aligny>
 				</control>
 				<!-- This is the panel displaying the users -->

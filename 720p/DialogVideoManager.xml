@@ -12,7 +12,7 @@
 			<!-- Header -->
 			<control type="label" id="2">
 				<left>50</left><top>20</top><width>1180</width><height>40</height>
-				<font>Panel_Description_Title</font><align>left</align>
+				<font>Panel_Description_Title</font>
 			</control>
 			<!-- Poster of the item being managed -->
 			<control type="group">
@@ -41,8 +41,8 @@
 					<onup>50</onup><ondown>50</ondown><onright>60</onright>
 					<pagecontrol>60</pagecontrol><scrolltime>200</scrolltime>
 					<itemlayout height="45" width="570">
-						<control type="label"><left>15</left><width>380</width><height>45</height><font>List_Right_Menu</font><textcolor>FFFFFFFF</textcolor><selectedcolor>FFFFFFFF</selectedcolor><label>$INFO[ListItem.Label]</label></control>
-						<control type="label"><left>395</left><width>160</width><height>45</height><font>Panel_Info</font><align>right</align><textcolor>Accent</textcolor><label>$INFO[ListItem.Label2]</label></control>
+						<control type="label"><left>15</left><width>380</width><font>List_Right_Menu</font><textcolor>FFFFFFFF</textcolor><selectedcolor>FFFFFFFF</selectedcolor><label>$INFO[ListItem.Label]</label></control>
+						<control type="label"><left>395</left><width>160</width><font>Panel_Info</font><align>right</align><textcolor>Accent</textcolor><label>$INFO[ListItem.Label2]</label></control>
 					</itemlayout>
 					<focusedlayout height="45" width="570">
 						<control type="group">
@@ -55,14 +55,14 @@
 								<param name="diffusecolor" value="AccentDiffuse" />
 							</include>
 						</control>
-						<control type="label"><left>15</left><width>380</width><height>45</height><font>List_Right_Menu</font><textcolor>FFFFFFFF</textcolor><selectedcolor>FFFFFFFF</selectedcolor><label>$INFO[ListItem.Label]</label></control>
-						<control type="label"><left>395</left><width>160</width><height>45</height><font>Panel_Info</font><align>right</align><label>$INFO[ListItem.Label2]</label></control>
+						<control type="label"><left>15</left><width>380</width><font>List_Right_Menu</font><textcolor>FFFFFFFF</textcolor><selectedcolor>FFFFFFFF</selectedcolor><label>$INFO[ListItem.Label]</label></control>
+						<control type="label"><left>395</left><width>160</width><font>Panel_Info</font><align>right</align><label>$INFO[ListItem.Label2]</label></control>
 					</focusedlayout>
 				</control>
 				<control type="scrollbar" id="60">
 				<include content="ScrollNib"><param name="nib" value="bar" /><param name="nibfocus" value="other_textures/radiobutton2fo" /></include>
 					<left>595</left><top>10</top><width>5</width><height>520</height>
-					<onleft>50</onleft><onright>101</onright><orientation>vertical</orientation>
+					<onleft>50</onleft><onright>101</onright>
 				</control>
 			</control>
 			<!-- Actions -->

@@ -10,7 +10,7 @@
         <include>BarClock</include>
 		
 		
-		<control type="group"><visible>![Window.IsVisible(2003) | Window.IsVisible(DialogAddonInfo.xml) | Window.IsVisible(DialogMusicInfo.xml) | Window.IsVisible(favouritesbrowser)]</visible><control type="group"><visible>!String.IsEqual(Window(home).Property(BoxTrailer),1)</visible><include>NowPlayingControls</include></control><include>TouchscreenNavigation</include></control>
+		<control type="group"><visible>![Window.IsVisible(movieinformation) | Window.IsVisible(DialogAddonInfo.xml) | Window.IsVisible(DialogMusicInfo.xml) | Window.IsVisible(favouritesbrowser)]</visible><control type="group"><visible>!String.IsEqual(Window(home).Property(BoxTrailer),1)</visible><include>NowPlayingControls</include></control><include>TouchscreenNavigation</include></control>
 		<control type="group">
 			<visible>Control.IsVisible(570)</visible>
 			<control type="list" id="570">
@@ -37,8 +37,6 @@
 						<width>870</width>
 						<height>30</height>
 						<font>List_Settings</font>
-						<align>left</align>
-						<aligny>center</aligny>
 						<label>[B]$INFO[ListItem.Label][/B]</label>
 					</control>
 					<control type="textbox">
@@ -57,7 +55,6 @@
 						<height>30</height>
 						<font>List_Settings</font>
 						<align>right</align>
-						<aligny>center</aligny>
 						<label>$INFO[ListItem.Label2]</label>
 					</control>
 				</itemlayout>
@@ -81,9 +78,6 @@
 						<height>30</height>
 						<font>List_Settings</font>
 						<textcolor>Accent</textcolor>
-						<selectedcolor>Accent</selectedcolor>
-						<align>left</align>
-						<aligny>center</aligny>
 						<label>[B]$INFO[ListItem.Label][/B]</label>
 					</control>
 					<control type="textbox">
@@ -104,9 +98,7 @@
 						<height>30</height>
 						<font>List_Settings</font>
 						<textcolor>Accent</textcolor>
-						<selectedcolor>Accent</selectedcolor>
 						<align>right</align>
-						<aligny>center</aligny>
 						<label>$INFO[ListItem.Label2]</label>
 					</control>
 				</focusedlayout>
@@ -179,7 +171,6 @@
                 <textwidth>200</textwidth>
                 <align>left</align>
 				<font>List_Left_Menu</font>
-                <pulseonselect>false</pulseonselect>
 	               <label></label>
             </control>
 				<control type="button" id="21">
@@ -227,9 +218,8 @@
 			<control type="group">
 				<top>400</top>		
 				<animation effect="slide" start="-55" end="0" time="200" delay="300">Visible</animation>
-				<visible>!Skin.HasSetting(showViewOptions) + [System.Platform.IOS | System.Platform.Android | System.getbool(input.enablemouse)] + [!Window.IsActive(2003)]</visible>
+				<visible>!Skin.HasSetting(showViewOptions) + [System.Platform.IOS | System.Platform.Android | System.getbool(input.enablemouse)] + [!Window.IsActive(movieinformation)]</visible>
 				<control type="button" id="6789">
-					<left>0</left>
 					<width>50</width>
 					<height>95</height>
 					<onclick>Skin.ToggleSetting(showViewOptions)</onclick>

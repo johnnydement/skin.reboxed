@@ -118,7 +118,6 @@
 			<aligny>top</aligny>
 			<label>$INFO[Container(113).ListItem.Title]</label>
 			<scroll>true</scroll>
-			<scrollout>false</scrollout>
 			<pauseatend>600</pauseatend>
 			<scrollspeed>50</scrollspeed>
 		</control>
@@ -133,7 +132,6 @@
 			<align>right</align>
 			<label>[COLOR Accent]$INFO[Container(113).ListItem.Year][/COLOR]</label>
 			<scroll>true</scroll>
-			<scrollout>false</scrollout>
 			<pauseatend>600</pauseatend>
 			<scrollspeed>50</scrollspeed>
 		</control>
@@ -173,7 +171,6 @@
 			<top>550</top>
 			<width>300</width>
 			<height>50</height>
-			<align>left</align>
 			<font>Panel_Description_Footer</font>
 			<label>$INFO[Container(113).ListItem.Genre,[COLOR Accent]$LOCALIZE[515] [/COLOR]]</label>
 		</control>
@@ -202,7 +199,6 @@
                     <label>518</label>
                     <width>130</width>
 					<textoffsetx>10</textoffsetx>
-                    <align>center</align>
 					<font>Panel_Hint</font>
                 </control>
 				<control type="button" id="3002">
@@ -210,7 +206,6 @@
                     <label>33003</label>
                     <width>130</width>
 					<textoffsetx>10</textoffsetx>
-                    <align>center</align>
 					<font>Panel_Hint</font>
                 </control>
 				<control type="button" id="3003">
@@ -218,7 +213,6 @@
                     <label>15067</label>
                     <width>130</width>
 					<textoffsetx>10</textoffsetx>
-                    <align>center</align>
                     <font>Panel_Hint</font>
                 </control>
 				<control type="button" id="3004">
@@ -226,7 +220,6 @@
                     <label>20410</label>
                     <width>130</width>
 					<textoffsetx>10</textoffsetx>
-                    <align>center</align>
 					<font>Panel_Hint</font>
 					<onclick>PlayMedia($INFO[Container(113).ListItem.Trailer],False,1)</onclick>
                 </control>

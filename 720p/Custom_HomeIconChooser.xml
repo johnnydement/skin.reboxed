@@ -1534,7 +1534,6 @@
 			<top>5</top>
 			<right>190</right>
 			<width>1280</width>
-			<height>45</height>
 			<align>right</align>
 			<font>Panel_Description_Title</font>
 			<label>$INFO[Container(1).ListItem.Label]</label>
@@ -1543,7 +1542,6 @@
 			<top>5</top>
 			<left>1100</left>
 			<width>155</width>
-			<height>45</height>
 			<onleft>1</onleft>
 			<label>$LOCALIZE[31030]</label>
 			<font>Panel_Hint</font>
@@ -1578,7 +1576,7 @@
 				</control>
 	
 			</focusedlayout>
-			<content type="url">special://skin/extras/HomeMenuIcons/</content>
+			<content>special://skin/extras/HomeMenuIcons/</content>
 		</control>
 		<control type="scrollbar" id="3">
 				<include content="ScrollNib"><param name="nib" value="bar" /><param name="nibfocus" value="scroll_nib" /></include>
@@ -1587,11 +1585,7 @@
 			<width>5</width>
 			<height>650</height>
 			<onright>1</onright>
-			<texturesliderbackground></texturesliderbackground>
-			<texturesliderbar></texturesliderbar>
-			<texturesliderbarfocus></texturesliderbarfocus>
 			<showonepage>true</showonepage>
-			<orientation>vertical</orientation>
 		</control>
 		
 																																																					

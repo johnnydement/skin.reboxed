@@ -7,7 +7,7 @@
 		<include>BarClock</include>
 		
 		
-		<control type="group"><visible>![Window.IsVisible(2003) | Window.IsVisible(DialogAddonInfo.xml) | Window.IsVisible(DialogMusicInfo.xml) | Window.IsVisible(favouritesbrowser)]</visible><control type="group"><visible>!String.IsEqual(Window(home).Property(BoxTrailer),1)</visible><include>NowPlayingControls</include></control><include>TouchscreenNavigation</include></control><control type="group">
+		<control type="group"><visible>![Window.IsVisible(movieinformation) | Window.IsVisible(DialogAddonInfo.xml) | Window.IsVisible(DialogMusicInfo.xml) | Window.IsVisible(favouritesbrowser)]</visible><control type="group"><visible>!String.IsEqual(Window(home).Property(BoxTrailer),1)</visible><include>NowPlayingControls</include></control><include>TouchscreenNavigation</include></control><control type="group">
 			<animation type="WindowClose">
 				<effect type="fade" time="300" />
 				<effect type="slide" end="+1500,0" time="300" />
@@ -33,7 +33,6 @@
 					<description>Header Label</description>
 					<left>10</left>
 					<width>560</width>
-					<align>left</align>
 					<font>Panel_Hint</font>
 				</control>
 				<control type="list" id="20">
@@ -56,7 +55,6 @@
 						<control type="label">
 							<left>20</left>
 							<width>440</width>
-							<align>left</align>
 							<info>ListItem.Label</info>
 							<font>Panel_Description</font>
 						</control>
@@ -78,7 +76,6 @@
 						<control type="label">
 							<left>20</left>
 							<width>440</width>
-							<align>left</align>
 							<info>ListItem.Label</info>
 							<font>Panel_Description</font>
 							<textcolor>Accent</textcolor>
@@ -98,7 +95,6 @@
 					<left>20</left>
 					<top>588</top>
 					<width>320</width>
-					<align>left</align>
 				</control>
 				<control type="scrollbar" id="2000">
 				<include content="ScrollNib"><param name="nib" value="bar" /><param name="nibfocus" value="scroll_nib" /></include>
@@ -106,11 +102,7 @@
 					<top>0</top>
 					<width>6</width>
 					<height>315</height>
-					<texturesliderbackground></texturesliderbackground>
-					<texturesliderbar></texturesliderbar>
-					<texturesliderbarfocus></texturesliderbarfocus>
 					<showonepage>true</showonepage>
-					<orientation>vertical</orientation>
 					<animation effect="fade" time="200" tween="linear">Visible</animation>
 				</control>
 			</control>
@@ -127,7 +119,6 @@
 					<description>Header Label</description>
 					<left>10</left>
 					<width>560</width>
-					<align>left</align>
 					<font>Panel_Hint</font>
 				</control>
 				<control type="list" id="21">
@@ -150,7 +141,6 @@
 						<control type="label">
 							<left>20</left>
 							<width>440</width>
-							<align>left</align>
 							<font>Panel_Description</font>
 							<info>ListItem.Label</info>
 						</control>
@@ -172,7 +162,6 @@
 						<control type="label">
 							<left>20</left>
 							<width>440</width>
-							<align>left</align>
 							<info>ListItem.Label</info>
 							<font>Panel_Description</font>
 							<textcolor>Accent</textcolor>
@@ -192,7 +181,6 @@
 					<left>20</left>
 					<top>588</top>
 					<width>320</width>
-					<align>left</align>
 				</control>
 				<control type="scrollbar" id="2100">
 				<include content="ScrollNib"><param name="nib" value="bar" /><param name="nibfocus" value="scroll_nib" /></include>
@@ -200,11 +188,7 @@
 					<top>0</top>
 					<width>6</width>
 					<height>315</height>
-					<texturesliderbackground></texturesliderbackground>
-					<texturesliderbar></texturesliderbar>
-					<texturesliderbarfocus></texturesliderbarfocus>
 					<showonepage>true</showonepage>
-					<orientation>vertical</orientation>
 					<animation effect="fade" time="200" tween="linear">Visible</animation>
 				</control>
 			</control>

@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <window id="136">
     <defaultcontrol always="true">22</defaultcontrol>
-    <allowoverlay>no</allowoverlay>
     <controls>
         <control type="group">
             <left>0</left>
@@ -22,7 +21,6 @@
 					<height>30</height>
 					<width>800</width>
 					<font>Panel_Title</font>
-					<align>left</align>
 					<aligny>top</aligny>
 					<textcolor>Accent</textcolor>
 				</control>
@@ -33,7 +31,6 @@
 					<width>620</width>
 					<height>40</height>
 					<font>List_Settings</font>
-					<aligny>center</aligny>
 					<align>left</align>
 					<textoffsetx>10</textoffsetx>
 					<focusedcolor>White</focusedcolor>
@@ -57,7 +54,6 @@
 						<height>40</height>
 						<label>467</label>
 						<font>List_Settings</font>
-						<aligny>center</aligny>
 						<align>left</align>
 						<textoffsetx>10</textoffsetx>
 						<focusedcolor>White</focusedcolor>
@@ -71,7 +67,6 @@
 						<label>21424</label>
 						<onright>17</onright>
 						<font>List_Settings</font>
-						<aligny>center</aligny>
 						<align>left</align>
 						<textoffsetx>10</textoffsetx>
 						<focusedcolor>White</focusedcolor>
@@ -84,7 +79,6 @@
 						<height>40</height>
 						<label>21427</label>
 						<font>List_Settings</font>
-						<aligny>center</aligny>
 						<align>left</align>
 						<textoffsetx>10</textoffsetx>
 						<focusedcolor>White</focusedcolor>
@@ -97,7 +91,6 @@
 						<height>40</height>
 						<label></label>
 						<font>List_Settings</font>
-						<aligny>center</aligny>
 						<align>left</align>
 						<textoffsetx>10</textoffsetx>
 						<focusedcolor>White</focusedcolor>
@@ -109,7 +102,6 @@
 						<width>320</width>
 						<height>40</height>
 						<label>21429</label>
-						<aligny>center</aligny>
 						<align>left</align>
 						<textoffsetx>10</textoffsetx>
 						<font>List_Settings</font>
@@ -122,7 +114,6 @@
 						<width>320</width>
 						<height>40</height>
 						<label>21458</label>
-						<aligny>center</aligny>
 						<align>left</align>
 						<textoffsetx>10</textoffsetx>
 						<font>List_Settings</font>
@@ -134,7 +125,6 @@
 					<control type="radiobutton" id="24">
 						<width>320</width>
 						<height>40</height>
-						<aligny>center</aligny>
 						<align>left</align>
 						<textoffsetx>10</textoffsetx>
 						<font>List_Settings</font>
@@ -142,9 +132,7 @@
 						<include>BtnNoFocus</include>
 						<include>BtnFocus</include>
 						<textureradioonfocus>other_textures/radiobuttonfo.png</textureradioonfocus>
-						<textureradioonnofocus>other_textures/radiobutton2fo.png</textureradioonnofocus>
 						<textureradioofffocus>other_textures/radiobuttonnf.png</textureradioofffocus>
-						<textureradiooffnofocus>other_textures/radiobutton2nf.png</textureradiooffnofocus>
 					</control>
 					
 				</control>
@@ -190,7 +178,6 @@
 							<width>735</width>
 							<info>ListItem.Label</info>
 							<font>List_Settings</font>
-							<textcolor>White</textcolor>
 							<visible>!Control.HasFocus(10) + !ControlGroup(9000).HasFocus</visible>
 						</control>
 						<control type="label">
@@ -219,7 +206,6 @@
 						<description>Ok Button</description>
 						<width>150</width>
 						<height>40</height>
-						<align>center</align>
 						<label>186</label>
 						<font>Panel_Hint</font>
 						<focusedcolor>White</focusedcolor>
@@ -230,7 +216,6 @@
 						<description>Cancel Button</description>
 						<width>150</width>
 						<height>40</height>
-						<align>center</align>
 						<label>222</label>
 						<font>Panel_Hint</font>
 						<focusedcolor>White</focusedcolor>

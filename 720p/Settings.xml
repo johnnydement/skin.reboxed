@@ -7,7 +7,7 @@
 		<include>BarClock</include>
 		
 		
-		<control type="group"><visible>![Window.IsVisible(2003) | Window.IsVisible(DialogAddonInfo.xml) | Window.IsVisible(DialogMusicInfo.xml) | Window.IsVisible(favouritesbrowser)]</visible><control type="group"><visible>!String.IsEqual(Window(home).Property(BoxTrailer),1)</visible><include>NowPlayingControls</include></control><include>TouchscreenNavigation</include></control><!-- Settings -->
+		<control type="group"><visible>![Window.IsVisible(movieinformation) | Window.IsVisible(DialogAddonInfo.xml) | Window.IsVisible(DialogMusicInfo.xml) | Window.IsVisible(favouritesbrowser)]</visible><control type="group"><visible>!String.IsEqual(Window(home).Property(BoxTrailer),1)</visible><include>NowPlayingControls</include></control><include>TouchscreenNavigation</include></control><!-- Settings -->
             <control type="group" id="378">
 			 <animation type="WindowClose">
                 <effect type="fade" time="300" />
@@ -24,7 +24,6 @@
                     <height>30</height>
                     <width>1000</width>
                     <font>Panel_Title</font>
-                    <align>left</align>
 					<aligny>top</aligny>
                 </control>
                 <control type="panel" id="69">
@@ -125,7 +124,7 @@
                             <description>System Info</description>
                             <label>130</label>
                             <thumb>DefaultInfo.png</thumb>
-                            <onclick>activatewindow(7,return)</onclick>
+                            <onclick>activatewindow(systeminfo,return)</onclick>
                         </item>
 						<item id="10">
                             <description>File Manager</description>

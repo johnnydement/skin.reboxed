@@ -639,7 +639,6 @@
 			<orientation>$PARAM[Orientation]</orientation>
 			<pagecontrol>$PARAM[MenuNr]$PARAM[Slot]0005</pagecontrol>
 			<include content="WidgetRowFull"><param name="Cond" value="Skin.HasSetting(HomeWidgetsRight)" /><param name="Key" value="$PARAM[Key]" /><param name="Id3" value="$PARAM[MenuNr]$PARAM[Slot]0003" /><param name="Id4" value="$PARAM[MenuNr]$PARAM[Slot]0004" /><param name="Horiz" value="$PARAM[Horiz]" /><param name="Vert" value="$PARAM[Vert]" /></include><include content="WidgetRowPartial"><param name="Cond" value="Skin.HasSetting(HomeWidgetsRight)" /><param name="Key" value="$PARAM[Key]" /><param name="Id3" value="$PARAM[MenuNr]$PARAM[Slot]0003" /><param name="Id4" value="$PARAM[MenuNr]$PARAM[Slot]0004" /><param name="Horiz" value="$PARAM[Horiz]" /><param name="Vert" value="$PARAM[Vert]" /></include>
-			<focusposition>0</focusposition>
 			<scrolltime tween="cubic" easing="out">400</scrolltime>
             <itemlayout width="220" height="320" condition="String.IsEqual(Skin.String(HomeWidget$PARAM[Key].Layout),Poster)">
                 <include content="ArtImage"><param name="texture" value="$VAR[HomeWidget$PARAM[Key].Image]" /><param name="width" value="215" /><param name="height" value="315" /><param name="kind" value="poster" /><param name="frame" value="fill" /><param name="framecolor" value="$VAR[TileBgColor]" /></include>
@@ -682,7 +681,6 @@
 			<orientation>$PARAM[Orientation]</orientation>
 			<pagecontrol>$PARAM[MenuNr]$PARAM[Slot]0006</pagecontrol>
 			<include content="WidgetRowFull"><param name="Cond" value="Skin.HasSetting(HomeWidgetsRight)" /><param name="Key" value="$PARAM[Key]" /><param name="Id3" value="$PARAM[MenuNr]$PARAM[Slot]0003" /><param name="Id4" value="$PARAM[MenuNr]$PARAM[Slot]0004" /><param name="Horiz" value="$PARAM[Horiz]" /><param name="Vert" value="$PARAM[Vert]" /></include><include content="WidgetRowPartial"><param name="Cond" value="Skin.HasSetting(HomeWidgetsRight)" /><param name="Key" value="$PARAM[Key]" /><param name="Id3" value="$PARAM[MenuNr]$PARAM[Slot]0003" /><param name="Id4" value="$PARAM[MenuNr]$PARAM[Slot]0004" /><param name="Horiz" value="$PARAM[Horiz]" /><param name="Vert" value="$PARAM[Vert]" /></include>
-			<focusposition>0</focusposition>
 			<scrolltime tween="cubic" easing="out">400</scrolltime>
 			<itemlayout width="160" height="160" condition="String.IsEqual(Skin.String(HomeWidget$PARAM[Key].Layout),Cover)">
 				<include content="ArtImage"><param name="texture" value="$VAR[HomeWidget$PARAM[Key].Image]" /><param name="width" value="155" /><param name="height" value="155" /><param name="kind" value="cover" /><param name="frame" value="fill" /><param name="framecolor" value="$VAR[TileBgColor]" /></include>
@@ -1119,8 +1117,8 @@
 		<item id="2">
 			<label2>$LOCALIZE[31300]</label2>
 			<label>$LOCALIZE[31738]</label>
-			<icon>DefaultTvShows.png</icon>
-			<thumb>DefaultTvShows.png</thumb>
+			<icon>DefaultTVShows.png</icon>
+			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RandomTvShows)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 			<onclick>Dialog.Close(5555)</onclick>
@@ -1128,8 +1126,8 @@
 		  <item id="3">
 			<label2>$LOCALIZE[31300]</label2>
 			<label>$LOCALIZE[31950]</label>
-			<icon>DefaultTvShows.png</icon>
-			<thumb>DefaultTvShows.png</thumb>
+			<icon>DefaultTVShows.png</icon>
+			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RecentTvShows)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 			<onclick>Dialog.Close(5555)</onclick>
@@ -1137,8 +1135,8 @@
 		 <item id="4">
 			<label2>$LOCALIZE[31300]</label2>
 			<label>$LOCALIZE[575]</label>
-			<icon>DefaultTvShows.png</icon>
-			<thumb>DefaultTvShows.png</thumb>
+			<icon>DefaultTVShows.png</icon>
+			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,InProgressTvShows)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 			<onclick>Dialog.Close(5555)</onclick>
@@ -1146,8 +1144,8 @@
 		 <item id="5">
 			<label2>$LOCALIZE[31300]</label2>
 			<label>$LOCALIZE[31977]</label>
-			<icon>DefaultTvShows.png</icon>
-			<thumb>DefaultTvShows.png</thumb>
+			<icon>DefaultTVShows.png</icon>
+			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,TopRatedTvShows)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 			<onclick>Dialog.Close(5555)</onclick>
@@ -1158,8 +1156,8 @@
 		<item id="9">
 			<label2>$LOCALIZE[31300]</label2>
 			<label>$LOCALIZE[31738]</label>
-			<icon>DefaultTvShows.png</icon>
-			<thumb>DefaultTvShows.png</thumb>
+			<icon>DefaultTVShows.png</icon>
+			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RandomEpisodes)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 			<onclick>Dialog.Close(5555)</onclick>
@@ -1167,8 +1165,8 @@
 		 <item id="10">
 			<label2>$LOCALIZE[31300]</label2>
 			<label>$LOCALIZE[575]</label>
-			<icon>DefaultTvShows.png</icon>
-			<thumb>DefaultTvShows.png</thumb>
+			<icon>DefaultTVShows.png</icon>
+			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,InProgressEpisodes)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 			<onclick>Dialog.Close(5555)</onclick>
@@ -1176,8 +1174,8 @@
 		 <item id="11">
 			<label2>$LOCALIZE[31300]</label2>
 			<label>$LOCALIZE[16101]</label>
-			<icon>DefaultTvShows.png</icon>
-			<thumb>DefaultTvShows.png</thumb>
+			<icon>DefaultTVShows.png</icon>
+			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,UnwatchedEpisodes)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 			<onclick>Dialog.Close(5555)</onclick>
@@ -1185,8 +1183,8 @@
 		 <item id="12">
 			<label2>$LOCALIZE[31300]</label2>
 			<label>$LOCALIZE[31031]</label>
-			<icon>DefaultTvShows.png</icon>
-			<thumb>DefaultTvShows.png</thumb>
+			<icon>DefaultTVShows.png</icon>
+			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RecommendedEpisodes)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 			<onclick>Dialog.Close(5555)</onclick>
@@ -1194,8 +1192,8 @@
 		 <item id="13">
 			<label2>$LOCALIZE[31300]</label2>
 			<label>$LOCALIZE[31709]</label>
-			<icon>DefaultTvShows.png</icon>
-			<thumb>DefaultTvShows.png</thumb>
+			<icon>DefaultTVShows.png</icon>
+			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RecentEpisodes)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 			<onclick>Dialog.Close(5555)</onclick>
@@ -1203,8 +1201,8 @@
 		 <item id="14">
 			<label2>$LOCALIZE[31302]</label2>
 			<label>$LOCALIZE[31738]</label>
-			<icon>DefaultTvShows.png</icon>
-			<thumb>DefaultTvShows.png</thumb>
+			<icon>DefaultTVShows.png</icon>
+			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RandomEpisodesThumbs)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Thumb)</onclick>
 			<onclick>Dialog.Close(5555)</onclick>
@@ -1212,8 +1210,8 @@
 		 <item id="15">
 			<label2>$LOCALIZE[31302]</label2>
 			<label>$LOCALIZE[575]</label>
-			<icon>DefaultTvShows.png</icon>
-			<thumb>DefaultTvShows.png</thumb>
+			<icon>DefaultTVShows.png</icon>
+			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,InProgressEpisodesThumbs)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Thumb)</onclick>
 			<onclick>Dialog.Close(5555)</onclick>
@@ -1221,8 +1219,8 @@
 		 <item id="16">
 			<label2>$LOCALIZE[31302]</label2>
 			<label>$LOCALIZE[16101]</label>
-			<icon>DefaultTvShows.png</icon>
-			<thumb>DefaultTvShows.png</thumb>
+			<icon>DefaultTVShows.png</icon>
+			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,UnwatchedEpisodesThumbs)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Thumb)</onclick>
 			<onclick>Dialog.Close(5555)</onclick>
@@ -1230,8 +1228,8 @@
 		 <item id="17">
 			<label2>$LOCALIZE[31302]</label2>
 			<label>$LOCALIZE[31709]</label>
-			<icon>DefaultTvShows.png</icon>
-			<thumb>DefaultTvShows.png</thumb>
+			<icon>DefaultTVShows.png</icon>
+			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RecentEpisodesThumbs)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Thumb)</onclick>
 			<onclick>Dialog.Close(5555)</onclick>
@@ -1239,8 +1237,8 @@
 		 <item id="18">
 			<label2>$LOCALIZE[31302]</label2>
 			<label>$LOCALIZE[31031]</label>
-			<icon>DefaultTvShows.png</icon>
-			<thumb>DefaultTvShows.png</thumb>
+			<icon>DefaultTVShows.png</icon>
+			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RecommendedEpisodesThumbs)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Thumb)</onclick>
 			<onclick>Dialog.Close(5555)</onclick>
@@ -1402,8 +1400,8 @@
 		 <item id="1">
 			<label2>$LOCALIZE[31300]</label2>
 			<label>$LOCALIZE[20343]</label>
-			<icon>DefaultTvShows.png</icon>
-			<thumb>DefaultTvShows.png</thumb>
+			<icon>DefaultTVShows.png</icon>
+			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,CustomTvShows)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label)</onclick>
@@ -1413,8 +1411,8 @@
 		 <item id="35">
 			<label2>$LOCALIZE[31300]</label2>
 			<label>$LOCALIZE[20360]</label>
-			<icon>DefaultTvShows.png</icon>
-			<thumb>DefaultTvShows.png</thumb>
+			<icon>DefaultTVShows.png</icon>
+			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,CustomEpisodes)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label)</onclick>
@@ -1424,8 +1422,8 @@
 		 <item id="36">
 			<label2>$LOCALIZE[31302]</label2>
 			<label>$LOCALIZE[20360]</label>
-			<icon>DefaultTvShows.png</icon>
-			<thumb>DefaultTvShows.png</thumb>
+			<icon>DefaultTVShows.png</icon>
+			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,CustomEpisodesThumbs)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Thumb)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label)</onclick>

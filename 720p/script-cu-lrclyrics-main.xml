@@ -1,10 +1,8 @@
 <window>
-	<allowoverlay>no</allowoverlay>
 	<defaultcontrol always="false">101</defaultcontrol>
 	<onload>Skin.ToggleSetting(showLyricsDialog)</onload>
 	<onunload>Skin.Reset(showLyricsDialog)</onunload>
 	<coordinates>
-		<system>1</system>
 		<left>0</left>
 		<top>0</top>
 	</coordinates>
@@ -28,7 +26,6 @@
 				<font>Panel_Hint</font>
 				<label>$ADDON[script.cu.lrclyrics 32199]$INFO[Control.GetLabel(200), • ]</label>
 				<align>center</align>
-				<aligny>center</aligny>
 				<textcolor>white</textcolor>
 				<shadowcolor>black</shadowcolor>
 			</control>
@@ -44,15 +41,12 @@
 				<ondown>110</ondown>
 				<pagecontrol>111</pagecontrol>
 				<scrolltime>500</scrolltime>
-				<movement>6</movement>
-				<focusposition>6</focusposition>
 				<itemlayout height="30">
 					<control type="label">
 						<left>0</left>
 						<width>1280</width>
 						<height>25</height>
 						<font>Panel_Hint</font>
-						<aligny>center</aligny>
 						<align>center</align>
 						<label fallback="--">$INFO[ListItem.Label]</label>
 						<animation effect="fade" start="100" end="70" condition="true">Conditional</animation>
@@ -64,10 +58,8 @@
 						<width>1280</width>
 						<height>40</height>
 						<font>Music_Vis_Title4</font>
-						<aligny>center</aligny>
 						<align>center</align>
 						<shadowcolor>black</shadowcolor>
-						<textcolor>White</textcolor>
 						<label fallback="--">$INFO[ListItem.Label]</label>
 						<visible>!Control.HasFocus(110)</visible>
 					</control>
@@ -76,10 +68,8 @@
 						<width>1280</width>
 						<height>40</height>
 						<font>Music_Vis_Title4</font>
-						<aligny>center</aligny>
 						<align>center</align>
 						<shadowcolor>black</shadowcolor>
-						<textcolor>White</textcolor>
 						<label fallback="--">$INFO[ListItem.Label]</label>
 						<visible>!Control.HasFocus(110)</visible>
 					</control>
@@ -88,10 +78,8 @@
 						<width>1280</width>
 						<height>40</height>
 						<font>Music_Vis_Title4</font>
-						<aligny>center</aligny>
 						<align>center</align>
 						<shadowcolor>black</shadowcolor>
-						<textcolor>White</textcolor>
 						<label fallback="--">$INFO[ListItem.Label]</label>
 						<visible>Control.HasFocus(110)</visible>
 					</control>
@@ -100,10 +88,8 @@
 						<width>1280</width>
 						<height>40</height>
 						<font>Music_Vis_Title4</font>
-						<aligny>center</aligny>
 						<align>center</align>
 						<shadowcolor>black</shadowcolor>
-						<textcolor>White</textcolor>
 						<label fallback="--">$INFO[ListItem.Label]</label>
 						<visible>Control.HasFocus(110)</visible>
 					</control>
@@ -123,8 +109,6 @@
 				<onup>110</onup>
 				<textureup>other_textures/arrowupg.png</textureup>
 				<texturedown>other_textures/arrowdowng.png</texturedown>
-				<textureupfocus>other_textures/arrowupfo.png</textureupfocus>
-				<texturedownfocus>other_textures/arrowdownfo.png</texturedownfocus>
 				<showonepage>true</showonepage>
 				<align>right</align>
 				<visible>Control.IsVisible(110)</visible>
@@ -156,8 +140,6 @@
 						<width>530</width>
 						<height>40</height>
 						<font>Panel_Hint</font>
-						<align>left</align>
-						<aligny>center</aligny>
 						<info>ListItem.Label</info>
 					</control>
 				</itemlayout>
@@ -184,8 +166,6 @@
 						<width>530</width>
 						<height>40</height>
 						<font>Panel_Hint</font>
-						<align>left</align>
-						<aligny>center</aligny>
 						<info>ListItem.Label</info>
 					</control>
 				</focusedlayout>

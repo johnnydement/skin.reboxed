@@ -3,10 +3,10 @@
     <include name="Viewtype_Panel_Genre">
         <control type="group">
             <visible>Control.IsVisible(56)</visible>
-            <animation type="TYPE" condition="Window.IsVisible(2003)" reversible="false">
+            <animation type="TYPE" condition="Window.IsVisible(movieinformation)" reversible="false">
                 <effect type="slide" end="-1500,0" time="200" />
             </animation>
-            <animation type="TYPE" condition="!Window.IsVisible(2003)" reversible="false">
+            <animation type="TYPE" condition="!Window.IsVisible(movieinformation)" reversible="false">
                 <effect type="slide" start="-1500,0" time="200" />
             </animation>
             <animation type="WindowClose">
@@ -34,7 +34,7 @@
 				<onleft>Skin.ToggleSetting(showViewOptions)</onleft>
                 <pagecontrol>60</pagecontrol>
                 <preloaditems>2</preloaditems>
-                <visible>Window.IsActive(1) | Container.Content(genres) | Container.Content(studios) | Container.Content(countries)</visible>
+                <visible>Window.IsActive(programs) | Container.Content(genres) | Container.Content(studios) | Container.Content(countries)</visible>
                 <itemlayout width="160" height="160">
                     <control type="image">
 						<include>PanelButtonImageNF</include>

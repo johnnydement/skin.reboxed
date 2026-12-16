@@ -16,8 +16,6 @@
 			<include>RightMenuBackground</include>
 			<control type="fadelabel">
                 <description>dialog Heading</description>
-                <left>0</left>
-                <top>0</top>
                 <width>320</width>
                 <font>Panel_Description_Title</font>
                 <label>$LOCALIZE[16028]</label>
@@ -47,11 +45,8 @@
                 <top>140</top>
                 <control type="button" id="11">
                     <description>1 button</description>
-                    <left>0</left>
-                    <top>0</top>
                     <width>60</width>
                     <height>60</height>
-                    <align>center</align>
                     <texturenofocus border="25,25,5,5">other_textures/keyboardcornertopnf.png</texturenofocus>
                     <texturefocus border="25,25,5,5">other_textures/keyboardcornertop.png</texturefocus>
                     <label>12311</label>
@@ -65,10 +60,8 @@
                 <control type="button" id="12">
                     <description>2 button</description>
                     <left>60</left>
-                    <top>0</top>
                     <width>60</width>
                     <height>60</height>
-                    <align>center</align>
                     <texturenofocus border="3">other_textures/keyboardkeynf.png</texturenofocus>
                     <texturefocus border="5">other_textures/keyboardkey.png</texturefocus>
                     <label>12312</label>
@@ -82,10 +75,8 @@
                 <control type="button" id="13">
                     <description>3 button</description>
                     <left>120</left>
-                    <top>0</top>
                     <width>60</width>
                     <height>60</height>
-                    <align>center</align>
                     <texturenofocus border="3">other_textures/keyboardkeynf.png</texturenofocus>
                     <texturefocus border="5">other_textures/keyboardkey.png</texturefocus>
                     <label>12313</label>
@@ -99,10 +90,8 @@
                 <control type="button" id="23">
                     <description>Backspace button</description>
                     <left>180</left>
-                    <top>0</top>
                     <width>60</width>
                     <height>120</height>
-                    <align>center</align>
                     <texturenofocus flipx="true" border="5,25,25,5">other_textures/keyboardcornertopnf.png</texturenofocus>
                     <texturefocus flipx="true" border="5,35,25,5">other_textures/keyboardcornertop.png</texturefocus>
                     <textwidth>120</textwidth>
@@ -117,11 +106,9 @@
                 </control>
                 <control type="button" id="14">
                     <description>4 button</description>
-                    <left>0</left>
                     <top>60</top>
                     <width>60</width>
                     <height>60</height>
-                    <align>center</align>
                     <texturenofocus border="3">other_textures/keyboardkeynf.png</texturenofocus>
                     <texturefocus border="5">other_textures/keyboardkey.png</texturefocus>
                     <label>12314</label>
@@ -138,7 +125,6 @@
                     <top>60</top>
                     <width>60</width>
                     <height>60</height>
-                    <align>center</align>
                     <texturenofocus border="3">other_textures/keyboardkeynf.png</texturenofocus>
                     <texturefocus border="5">other_textures/keyboardkey.png</texturefocus>
                     <label>12315</label>
@@ -155,7 +141,6 @@
                     <top>60</top>
                     <width>60</width>
                     <height>60</height>
-                    <align>center</align>
                     <texturenofocus border="3">other_textures/keyboardkeynf.png</texturenofocus>
                     <texturefocus border="5">other_textures/keyboardkey.png</texturefocus>
                     <label>12316</label>
@@ -168,11 +153,9 @@
                 </control>
                 <control type="button" id="17">
                     <description>7 button</description>
-                    <left>0</left>
                     <top>120</top>
                     <width>60</width>
                     <height>60</height>
-                    <align>center</align>
                     <texturenofocus border="3">other_textures/keyboardkeynf.png</texturenofocus>
                     <texturefocus border="5">other_textures/keyboardkey.png</texturefocus>
                     <label>12317</label>
@@ -189,7 +172,6 @@
                     <top>120</top>
                     <width>60</width>
                     <height>60</height>
-                    <align>center</align>
                     <texturenofocus border="3">other_textures/keyboardkeynf.png</texturenofocus>
                     <texturefocus border="5">other_textures/keyboardkey.png</texturefocus>
                     <label>12318</label>
@@ -206,7 +188,6 @@
                     <top>120</top>
                     <width>60</width>
                     <height>60</height>
-                    <align>center</align>
                     <texturenofocus border="3">other_textures/keyboardkeynf.png</texturenofocus>
                     <texturefocus border="5">other_textures/keyboardkey.png</texturefocus>
                     <label>12319</label>
@@ -223,7 +204,6 @@
                     <top>120</top>
                     <width>60</width>
                     <height>120</height>
-                    <align>center</align>
                     <texturenofocus flipx="true" border="5,5,25,25">other_textures/keyboardcornerbottomnf.png</texturenofocus>
                     <texturefocus flipx="true" border="5,30,25,25">other_textures/keyboardcornerbottom.png</texturefocus>
                     <textwidth>120</textwidth>
@@ -238,14 +218,12 @@
                 </control>
                 <control type="button" id="20">
                     <description>prev button</description>
-                    <left>0</left>
                     <top>180</top>
                     <width>60</width>
                     <height>60</height>
                     <label>&lt;</label>
                     <focusedcolor>black</focusedcolor>
 					<font>Panel_Info</font>
-                    <align>center</align>
                     <texturenofocus border="25,5,25,5">other_textures/keyboardcornerbottomnf.png</texturenofocus>
                     <texturefocus border="25,5,25,5">other_textures/keyboardcornerbottom.png</texturefocus>
                     <onleft>21</onleft>
@@ -259,7 +237,6 @@
                     <top>180</top>
                     <width>60</width>
                     <height>60</height>
-                    <align>center</align>
                     <texturenofocus border="3">other_textures/keyboardkeynf.png</texturenofocus>
                     <texturefocus border="5">other_textures/keyboardkey.png</texturefocus>
                     <label>12310</label>
@@ -279,7 +256,6 @@
                     <label>&gt;</label>
                     <focusedcolor>black</focusedcolor>
 					<font>Panel_Info</font>
-                    <align>center</align>
                     <texturenofocus border="3">other_textures/keyboardkeynf.png</texturenofocus>
                     <texturefocus border="5">other_textures/keyboardkey.png</texturefocus>
                     <onleft>10</onleft>

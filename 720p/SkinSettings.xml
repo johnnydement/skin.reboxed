@@ -10,7 +10,7 @@
         <include>BarClock</include>
 		
 		
-		<control type="group"><visible>![Window.IsVisible(2003) | Window.IsVisible(DialogAddonInfo.xml) | Window.IsVisible(DialogMusicInfo.xml) | Window.IsVisible(favouritesbrowser)]</visible><control type="group"><visible>!String.IsEqual(Window(home).Property(BoxTrailer),1)</visible><include>NowPlayingControls</include></control><include>TouchscreenNavigation</include></control>        <control type="group">
+		<control type="group"><visible>![Window.IsVisible(movieinformation) | Window.IsVisible(DialogAddonInfo.xml) | Window.IsVisible(DialogMusicInfo.xml) | Window.IsVisible(favouritesbrowser)]</visible><control type="group"><visible>!String.IsEqual(Window(home).Property(BoxTrailer),1)</visible><include>NowPlayingControls</include></control><include>TouchscreenNavigation</include></control>        <control type="group">
             <animation type="WindowClose">
                 <effect type="fade" time="300" />
                 <effect type="slide" end="+1500,0" time="300" />
@@ -53,7 +53,6 @@
                 <height>30</height>
                 <width>250</width>
                 <font>Panel_Title</font>
-                <align>left</align>
 				<aligny>top</aligny>
             </control>
             <control type="label">
@@ -63,7 +62,6 @@
                 <height>30</height>
                 <width>450</width>
                 <font>Panel_Title</font>
-                <align>left</align>
 				<aligny>top</aligny>
             </control>
             <control type="list" id="1000">
@@ -163,7 +161,6 @@
                         <width>810</width>
                         <align>left</align>
                         <label>$LOCALIZE[31005]</label>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
                         <onclick>Skin.ToggleSetting(DisableHomeAnimations)</onclick>
                         <selected>Skin.HasSetting(DisableHomeAnimations)</selected>
@@ -173,7 +170,6 @@
                         <width>810</width>
                         <align>left</align>
                         <label>$LOCALIZE[31732]</label>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
                         <onclick>Skin.ToggleSetting(showHomeZoomAnimation)</onclick>
                         <selected>Skin.HasSetting(showHomeZoomAnimation)</selected>
@@ -183,7 +179,6 @@
                         <width>810</width>
                         <align>left</align>
                         <label>$LOCALIZE[31006]</label>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
                         <onclick>Skin.ToggleSetting(HideHomeMenuIcons)</onclick>
                         <selected>Skin.HasSetting(HideHomeMenuIcons)</selected>
@@ -193,7 +188,6 @@
                         <width>810</width>
                         <align>left</align>
                         <label>$LOCALIZE[31007]</label>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
                         <onclick>Skin.ToggleSetting(DisableHomeFanart)</onclick>
                         <selected>Skin.HasSetting(DisableHomeFanart)</selected>
@@ -203,7 +197,6 @@
                         <width>810</width>
                         <align>left</align>
                         <label>$LOCALIZE[31207]</label>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
                         <onclick>Skin.ToggleSetting(showNowPlayingOnHome)</onclick>
                         <selected>Skin.HasSetting(showNowPlayingOnHome)</selected>
@@ -213,7 +206,6 @@
 						<width>810</width>
 						<align>left</align>
 						<label>$LOCALIZE[31953]</label>
-						<focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
 						<onclick>Skin.ToggleSetting(HomeInfo)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
 						<selected>Skin.HasSetting(HomeInfo)</selected>
@@ -224,7 +216,6 @@
 						<align>left</align>
 						<label>$LOCALIZE[31059]</label>
 						<label2>$VAR[HomeWidgetsAlignName]</label2>
-						<focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
 						<onclick>Skin.ToggleSetting(HomeWidgetsRight)</onclick>
 					</control>
@@ -233,7 +224,6 @@
 						<align>left</align>
 						<label>$LOCALIZE[31060]</label>
 						<label2>$VAR[HomeWidgetTitleAlignName]</label2>
-						<focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
 						<onclick>Skin.ToggleSetting(HomeWidgetTitleLeft)</onclick>
 					</control>
@@ -243,7 +233,6 @@
 						<align>left</align>
 						<label>$LOCALIZE[31954]</label>
 						<label2>$VAR[WidgetAutoIdleName]</label2>
-						<focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
 						<onclick condition="String.IsEmpty(Skin.String(WidgetAutoIdle))">SetProperty(BoxIdleNext,120,home)</onclick>
 						<onclick condition="Skin.String(WidgetAutoIdle,120)">SetProperty(BoxIdleNext,off,home)</onclick>
@@ -257,7 +246,6 @@
 						<align>left</align>
 						<label>$LOCALIZE[31991]</label>
 						<label2>$VAR[TextScrollName]</label2>
-						<focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
 						<onclick condition="String.IsEmpty(Skin.String(TextScroll))">SetProperty(BoxScrollNext,always,home)</onclick>
 						<onclick condition="Skin.String(TextScroll,always)">SetProperty(BoxScrollNext,off,home)</onclick>
@@ -268,7 +256,6 @@
 						<width>810</width>
 						<align>left</align>
 						<label>$LOCALIZE[31992]</label>
-						<focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
 						<onclick>Skin.ToggleSetting(NoPlotScroll)</onclick>
 						<selected>!Skin.HasSetting(NoPlotScroll)</selected>
@@ -277,7 +264,6 @@
 						<width>810</width>
 						<align>left</align>
 						<label>$LOCALIZE[31980]</label>
-						<focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
 						<onclick>Skin.ToggleSetting(AutoTrailer)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
 						<selected>Skin.HasSetting(AutoTrailer)</selected>
@@ -288,7 +274,6 @@
 						<align>left</align>
 						<label>$LOCALIZE[31802]</label>
 						<label2>$VAR[TrailerVolumeName]</label2>
-						<focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
 						<onclick condition="String.IsEmpty(Skin.String(TrailerVolume))">SetProperty(BoxTrailerVolumeNext,75,home)</onclick>
 						<onclick condition="Skin.String(TrailerVolume,75)">SetProperty(BoxTrailerVolumeNext,50,home)</onclick>
@@ -302,7 +287,6 @@
                         <width>810</width>
                         <align>left</align>
                         <label>$LOCALIZE[31008]</label>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
                         <onclick>ActivateWindow(3333)</onclick>
 					 </control>
@@ -311,7 +295,6 @@
                         <width>810</width>
                         <align>left</align>
                         <label>$LOCALIZE[31028]</label>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
 						<onclick>Skin.SetString(SubMenu1Tile1.Type,Movies)</onclick>
 						<onclick>Skin.SetString(SubMenu1Tile2.Type,MovieLibrary)</onclick>
@@ -448,7 +431,6 @@
                         <width>810</width>
                         <align>left</align>
                         <label>31033</label>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
                         <onclick>Skin.ToggleSetting(Fanart)</onclick>
                         <selected>Skin.HasSetting(Fanart)</selected>
@@ -458,7 +440,6 @@
                         <width>810</width>
                         <align>left</align>
                         <label>31731</label>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
                         <onclick>Skin.ToggleSetting(Visualization)</onclick>
                         <selected>Skin.HasSetting(Visualization)</selected>
@@ -468,7 +449,6 @@
                         <width>810</width>
                         <align>left</align>
                         <label>$LOCALIZE[31009]</label>
-                        <focusedcolor>Accent</focusedcolor>
 						<label2>[COLOR Accent]$INFO[Skin.String(ArtistsFanartPath)][/COLOR]</label2>
 						<font>List_Settings</font>
 						<onclick>Skin.Reset(ArtistsFanartPath)</onclick>
@@ -479,7 +459,6 @@
                         <width>810</width>
                         <align>left</align>
                         <label>$LOCALIZE[31010]</label>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
                         <onclick>Skin.ToggleSetting(DisableArtistExtrafanartInNavigation)</onclick>
                         <selected>Skin.HasSetting(DisableArtistExtrafanartInNavigation)</selected>
@@ -490,7 +469,6 @@
                         <width>810</width>
                         <align>left</align>
                         <label>$LOCALIZE[31011]</label>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
                         <onclick>Skin.ToggleSetting(PlayingVideoOnBackground)</onclick>
                         <selected>Skin.HasSetting(PlayingVideoOnBackground)</selected>
@@ -500,7 +478,6 @@
                         <width>810</width>
                         <align>left</align>
                         <label>$LOCALIZE[31050]</label>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
                         <onclick>Skin.ToggleSetting(HideGlobalTouchControls)</onclick>
                         <selected>Skin.HasSetting(HideGlobalTouchControls)</selected>
@@ -510,7 +487,6 @@
                         <width>810</width>
                         <align>left</align>
                         <label>$LOCALIZE[31012]</label>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
                         <onclick>Skin.ToggleSetting(DisplayScrollingText)</onclick>
                         <selected>Skin.HasSetting(DisplayScrollingText)</selected>
@@ -520,7 +496,6 @@
                         <width>810</width>
                         <align>left</align>
                         <label>$LOCALIZE[31013]</label>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
                         <onclick>Skin.ToggleSetting(ThemeBackgroundColor)</onclick>
                         <selected>Skin.HasSetting(ThemeBackgroundColor)</selected>
@@ -531,7 +506,6 @@
 						<align>left</align>
 						<label>$LOCALIZE[31934]</label>
 						<label2>$VAR[BackgroundTextureName]</label2>
-						<focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
 						<onclick condition="String.IsEmpty(Skin.String(Background.Texture))">SetProperty(BoxBgNext,scanlines,home)</onclick>
 						<onclick condition="Skin.String(Background.Texture,scanlines)">SetProperty(BoxBgNext,grid,home)</onclick>
@@ -546,13 +520,13 @@
 					<control type="group" id="2082">
 						<width>810</width><height>45</height>
 						<defaultcontrol>2083</defaultcontrol>
-						<control type="label"><width>300</width><height>45</height><font>List_Settings</font><aligny>center</aligny><label>$LOCALIZE[31955]</label><textcolor>$VAR[BgColorLabelColor]</textcolor></control>
+						<control type="label"><width>300</width><font>List_Settings</font><label>$LOCALIZE[31955]</label><textcolor>$VAR[BgColorLabelColor]</textcolor></control>
 						<control type="list" id="2083">
 							<left>300</left><width>510</width><height>45</height>
 							<orientation>horizontal</orientation><scrolltime>0</scrolltime>
 							<onup>2081</onup><ondown>209</ondown><onleft>1000</onleft><onright>noop</onright>
-							<itemlayout width="50" height="45"><control type="image"><left>2</left><top>2</top><width>46</width><height>41</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>33FFFFFF</colordiffuse></control><control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>$INFO[ListItem.Property(value)]</colordiffuse><visible>String.IsEmpty(ListItem.Label)</visible></control><control type="label"><width>50</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control><control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>Accent</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control></itemlayout>
-							<focusedlayout width="50" height="45"><control type="image"><left>2</left><top>2</top><width>46</width><height>41</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>AccentDiffuse</colordiffuse><visible>Control.HasFocus(2083)</visible></control><control type="image"><left>2</left><top>2</top><width>46</width><height>41</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>33FFFFFF</colordiffuse><visible>!Control.HasFocus(2083)</visible></control><control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>$INFO[ListItem.Property(value)]</colordiffuse><visible>String.IsEmpty(ListItem.Label)</visible></control><control type="label"><width>50</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control><control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>FFFFFFFF</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control></focusedlayout>
+							<itemlayout width="50" height="45"><control type="image"><left>2</left><top>2</top><width>46</width><height>41</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>33FFFFFF</colordiffuse></control><control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>$INFO[ListItem.Property(value)]</colordiffuse><visible>String.IsEmpty(ListItem.Label)</visible></control><control type="label"><width>50</width><height>45</height><align>center</align><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control><control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>Accent</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control></itemlayout>
+							<focusedlayout width="50" height="45"><control type="image"><left>2</left><top>2</top><width>46</width><height>41</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>AccentDiffuse</colordiffuse><visible>Control.HasFocus(2083)</visible></control><control type="image"><left>2</left><top>2</top><width>46</width><height>41</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>33FFFFFF</colordiffuse><visible>!Control.HasFocus(2083)</visible></control><control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>$INFO[ListItem.Property(value)]</colordiffuse><visible>String.IsEmpty(ListItem.Label)</visible></control><control type="label"><width>50</width><height>45</height><align>center</align><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control><control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>FFFFFFFF</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control></focusedlayout>
 							<content>
 								<item><label></label><property name="value">BackgroundTint</property><property name="active">$VAR[BgSel_theme]</property><onclick>Skin.Reset(Background.Color)</onclick></item>
 								<item><label></label><property name="value">FF297EA3</property><property name="active">$VAR[BgSel_FF297EA3]</property><onclick>Skin.SetString(Background.Color,FF297EA3)</onclick></item>
@@ -572,7 +546,6 @@
                         <width>810</width>
                         <align>left</align>
                         <label>$LOCALIZE[31032]</label>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
                         <onclick>Skin.ToggleSetting(DisplayWeatherInfo)</onclick>
                         <selected>Skin.HasSetting(DisplayWeatherInfo)</selected>
@@ -582,14 +555,13 @@
                         <width>810</width>
                         <align>left</align>
                         <label>$LOCALIZE[31058]</label>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
                         <onclick>Skin.ToggleSetting(HideAlbumArtistDescirption)</onclick>
                         <selected>Skin.HasSetting(HideAlbumArtistDescirption)</selected>
                     </control>
 					<!-- rating countries: generated by tools/genera-flags.ps1 -->
 					<control type="button" id="2091">
-						<width>810</width><align>left</align><font>List_Settings</font><focusedcolor>Accent</focusedcolor>
+						<width>810</width><align>left</align><font>List_Settings</font>
 						<label>$LOCALIZE[31969]</label><label2>$VAR[RatingCountryName]</label2>
 						<onclick condition="String.IsEmpty(Skin.String(RatingCountry))">Skin.SetString(RatingCountry,none)</onclick>
 						<onclick condition="String.IsEmpty(Skin.String(RatingCountry))">Skin.Reset(RatingCountry2)</onclick>
@@ -615,7 +587,7 @@
 						<onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
 					</control>
 					<control type="button" id="2092">
-						<width>810</width><align>left</align><font>List_Settings</font><focusedcolor>Accent</focusedcolor>
+						<width>810</width><align>left</align><font>List_Settings</font>
 						<label>$LOCALIZE[31970]</label><label2>$VAR[RatingCountry2Name]</label2>
 						<onclick condition="String.IsEmpty(Skin.String(RatingCountry2))">Skin.SetString(RatingCountry2,ES)</onclick>
 						<onclick condition="Skin.String(RatingCountry2,ES)">Skin.SetString(RatingCountry2,US)</onclick>
@@ -641,7 +613,7 @@
 					<!-- end rating countries -->
 					<!-- Renewed: undo a look (e.g. JD's Look, applied once by its Kodi theme): back to the original BOX options -->
 					<control type="button" id="2093">
-						<width>810</width><align>left</align><font>List_Settings</font><focusedcolor>Accent</focusedcolor>
+						<width>810</width><align>left</align><font>List_Settings</font>
 						<label>$LOCALIZE[31995]</label>
 						<onclick>Skin.Reset(Tile.NoBackground)</onclick><onclick>Skin.Reset(Tile.Border)</onclick><onclick>Skin.Reset(Icon.Outline)</onclick><onclick>Skin.Reset(Icon.Shadow)</onclick><onclick>Skin.Reset(Label.Shadow)</onclick>
 						<onclick>Skin.Reset(Tile.Radius)</onclick><onclick>Skin.Reset(Tile.BackgroundColor)</onclick><onclick>Skin.Reset(Tile.BorderColor)</onclick><onclick>Skin.Reset(Icon.OutlineColor)</onclick><onclick>Skin.Reset(Label.Position)</onclick>
@@ -667,7 +639,6 @@
 						 <width>810</width>
                         <align>left</align>
 						<label>$LOCALIZE[31015]</label>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
                         <onclick>Skin.ToggleSetting(EnableArtistSlideshowAddon)</onclick>
 						<selected>Skin.HasSetting(EnableArtistSlideshowAddon)</selected>

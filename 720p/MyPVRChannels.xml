@@ -10,7 +10,7 @@
         <include>BarClock</include>
 		
 		
-		<control type="group"><visible>![Window.IsVisible(2003) | Window.IsVisible(DialogAddonInfo.xml) | Window.IsVisible(DialogMusicInfo.xml) | Window.IsVisible(favouritesbrowser)]</visible>
+		<control type="group"><visible>![Window.IsVisible(movieinformation) | Window.IsVisible(DialogAddonInfo.xml) | Window.IsVisible(DialogMusicInfo.xml) | Window.IsVisible(favouritesbrowser)]</visible>
 			<control type="group"><visible>!String.IsEqual(Window(home).Property(BoxTrailer),1)</visible><include>NowPlayingControls</include></control>
 			<include>TouchscreenNavigation</include>
 		</control>        
@@ -40,8 +40,6 @@
 				<font>Panel_Title</font>
 				<aligny>top</aligny>
 			   <scroll>true</scroll>
-				<scrollout>false</scrollout>
-				<pauseatend>600</pauseatend>
 				<scrollspeed>50</scrollspeed>
 				<label>$VAR[PVRChannelGroupName]</label>
 			   <visible>$EXP[TextScrollOn]</visible>
@@ -54,8 +52,6 @@
 				<font>Panel_Title</font>
 				<aligny>top</aligny>
 			   <scroll>false</scroll>
-				<scrollout>false</scrollout>
-				<pauseatend>600</pauseatend>
 				<scrollspeed>50</scrollspeed>
 				<label>$VAR[PVRChannelGroupName]</label>
 			   <visible>!$EXP[TextScrollOn]</visible>
@@ -107,7 +103,6 @@
                     <width>415</width>
                     <height>50</height>
                     <font>Panel_Hint</font>
-                    <align>left</align>
 					<aligny>top</aligny>
 					<scroll>true</scroll>
 					<visible>[Container(50).ListItem.HasEpg] + $EXP[TextScrollOn]</visible>
@@ -119,7 +114,6 @@
                     <width>415</width>
                     <height>50</height>
                     <font>Panel_Hint</font>
-                    <align>left</align>
 					<aligny>top</aligny>
 					<scroll>false</scroll>
 					<visible>[Container(50).ListItem.HasEpg] + !$EXP[TextScrollOn]</visible>
@@ -217,7 +211,6 @@
                         <width>45</width>
 						<height>63</height>
                         <align>center</align>
-						<aligny>center</aligny>
 						<font>List_PVR</font>
 						<selectedcolor>white</selectedcolor>
                         <label>[B]$INFO[ListItem.ChannelNumberLabel][/B]</label>
@@ -229,7 +222,6 @@
 						<font>List_Unfocused</font>
 						<selectedcolor>white</selectedcolor>
 						<shadowcolor>black</shadowcolor>
-						<aligny>center</aligny>
                         <label>$INFO[ListItem.Label]$INFO[ListItem.Title, • ]</label>
                     </control>
 					<control type="label">
@@ -237,7 +229,6 @@
 						<top>32</top>
 						<width>700</width>
 						<height>30</height>
-						<align>left</align>
 						<font>List_Hint</font>
 						<selectedcolor>white</selectedcolor>
                         <label>$INFO[ListItem.NextTitle,$LOCALIZE[19031] • ]$INFO[ListItem.NextStartTime, • ]/$INFO[ListItem.NextEndTime]</label>
@@ -271,11 +262,7 @@
                 <width>5</width>
                 <height>315</height>
 				<onleft>50</onleft>
-                <texturesliderbackground></texturesliderbackground>
-                <texturesliderbar></texturesliderbar>
-                <texturesliderbarfocus></texturesliderbarfocus>
                 <showonepage>true</showonepage>
-                <orientation>vertical</orientation>
             </control>
 
 			</control>

@@ -3,10 +3,10 @@
     <include name="Viewtype_Panel_Tall_ListInfo">
         <control type="group">
             <visible>Control.IsVisible(563)</visible>
-            <animation type="TYPE" condition="Window.IsVisible(2003) | Window.IsVisible(DialogAddonSettings.xml)" reversible="false">
+            <animation type="TYPE" condition="Window.IsVisible(movieinformation) | Window.IsVisible(DialogAddonSettings.xml)" reversible="false">
                 <effect type="slide" end="-1500,0" time="200" />
             </animation>
-            <animation type="TYPE" condition="!Window.IsVisible(2003) + !Window.IsVisible(DialogAddonSettings.xml)" reversible="false">
+            <animation type="TYPE" condition="!Window.IsVisible(movieinformation) + !Window.IsVisible(DialogAddonSettings.xml)" reversible="false">
                 <effect type="slide" start="-1500,0" time="200" />
             </animation>
   			<animation type="WindowClose">

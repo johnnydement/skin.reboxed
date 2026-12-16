@@ -82,7 +82,6 @@
                 <top>20</top>
                 <width>1180</width><height>40</height>
                 <font>Panel_Description_Title</font>
-                <align>left</align>
                 <label></label>
             </control>
             <control type="list" id="3">
@@ -90,7 +89,6 @@
                 <top>70</top>
                 <width>1180</width>
                 <height>540</height>
-                <itemgap></itemgap>
 				<onright>5</onright>
 				<onleft>5</onleft>
 				<onup>3</onup>
@@ -152,7 +150,6 @@
                 <left>20</left>
                 <top>50</top>
                 <width>180</width>
-					<height>45</height>
                 <font>Panel_Info</font>
             </control>
 
@@ -161,7 +158,6 @@
                 <top>70</top>
                 <width>1180</width>
                 <height>540</height>
-                <itemgap></itemgap>
 					<onright>5</onright>
 					<onleft>5</onleft>
 					<onup>6</onup>
@@ -280,7 +276,6 @@
 			<visible>Window.IsActive(gamestretchmode) | Window.IsActive(gamevideofilter) | Window.IsActive(gamevideorotation)</visible>
             <top>510</top>
 			<control type="panel" id="11">
-				<align>center</align>
 				<left>30</left>
 				<width>1220</width>
 				<scrolltime tween="sine">200</scrolltime>
@@ -315,7 +310,6 @@
 						<label>$INFO[ListItem.Label]$INFO[ListItem.Label2,-]</label>
 						<font>List_Right_Menu</font>
 						<shadowcolor>Black</shadowcolor>
-						<textcolor>White</textcolor>
 					</control>
 				</itemlayout>
 				<focusedlayout width="305" height="170">

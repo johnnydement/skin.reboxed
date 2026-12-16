@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <window id="2901">
     <defaultcontrol always="true">14</defaultcontrol>
-    <allowoverlay>no</allowoverlay>
     <controls>
 
         <animation type="WindowOpen">
@@ -105,7 +104,7 @@
 						<font></font>
 						<texturefocus colordiffuse="Accent">other_textures/osd/bookmarks.png</texturefocus>
 						<texturenofocus>other_textures/osd/bookmarks.png</texturenofocus>
-						<onclick>ActivateWindow(125)</onclick>
+						<onclick>ActivateWindow(videobookmarks)</onclick>
 					</control>
 					<control type="button" id="2">
 						<description>Audio Settings</description>

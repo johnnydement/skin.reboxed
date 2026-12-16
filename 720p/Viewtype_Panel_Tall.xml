@@ -4,10 +4,10 @@
 		<!-- This Control defines all aspectds of the Movies and Tv Shows Poster View with the exceptin of the display of the Left Arrow and the clock -->
         <control type="group">
             <visible>Control.IsVisible(522)</visible>
-            <animation type="TYPE" condition="Window.IsVisible(2003) | Window.IsVisible(DialogAddonSettings.xml)" reversible="false">
+            <animation type="TYPE" condition="Window.IsVisible(movieinformation) | Window.IsVisible(DialogAddonSettings.xml)" reversible="false">
                 <effect type="slide" end="-1500,0" time="200" />
             </animation>
-            <animation type="TYPE" condition="!Window.IsVisible(2003) + !Window.IsVisible(DialogAddonSettings.xml)" reversible="false">
+            <animation type="TYPE" condition="!Window.IsVisible(movieinformation) + !Window.IsVisible(DialogAddonSettings.xml)" reversible="false">
                 <effect type="slide" start="-1500,0" time="200" />
             </animation>
             <animation type="WindowClose">
@@ -64,11 +64,9 @@
                 <textcolor>White</textcolor>
                 <aligny>top</aligny>
                <scroll>true</scroll>
-                <scrollout>false</scrollout>
-                <pauseatend>600</pauseatend>
                 <scrollspeed>50</scrollspeed>
 				<label>$INFO[ListItem.Label]</label>
-                <visible>Window.IsActive(1) | Container.Content(movies) | Container.Content(tvshows) | Container.Content(seasons)</visible>
+                <visible>Window.IsActive(programs) | Container.Content(movies) | Container.Content(tvshows) | Container.Content(seasons)</visible>
             </control>
 			
 			<!-- This control displays the Footer Text below the main Poster-->

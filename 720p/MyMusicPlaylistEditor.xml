@@ -6,10 +6,10 @@
     <controls>
         <include>SkinFanart</include>
         <control type="group">
-            <animation type="TYPE" condition="Window.IsVisible(2001)" reversible="false">
+            <animation type="TYPE" condition="Window.IsVisible(musicinformation)" reversible="false">
                 <effect type="slide" end="-1500,0" time="200" />
             </animation>
-            <animation type="TYPE" condition="!Window.IsVisible(2001)" reversible="false">
+            <animation type="TYPE" condition="!Window.IsVisible(musicinformation)" reversible="false">
                 <effect type="slide" start="-1500,0" time="200" />
             </animation>
             <animation type="WindowClose">
@@ -158,7 +158,6 @@
                         <onup>8</onup>
                         <ondown>7</ondown>
                         <textcolor>white</textcolor>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>Panel_Hint</font>
                     </control>
                     <control type="button" id="7">
@@ -171,7 +170,6 @@
                         <onup>6</onup>
                         <ondown>8</ondown>
                         <textcolor>white</textcolor>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>Panel_Hint</font>
                     </control>
                     <control type="button" id="8">
@@ -184,7 +182,6 @@
                         <onup>7</onup>
                         <ondown>6</ondown>
                         <textcolor>white</textcolor>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>Panel_Hint</font>
                     </control>
                 </control>

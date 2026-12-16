@@ -15,7 +15,7 @@
                 <font>SeekBarState</font>
                 <label>$LOCALIZE[112]</label>
 				<textcolor>88FFFFFF</textcolor>
-                <visible>player.paused + !Window.IsVisible(10140)</visible>
+                <visible>player.paused + !Window.IsVisible(addonsettings)</visible>
             </control>
             <control type="label">
                 <width>1280</width>

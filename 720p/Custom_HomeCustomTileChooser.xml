@@ -118,14 +118,13 @@
 				</control>
 	
 			</focusedlayout>
-			<content type="url">special://skin/extras/HomeTileIcons/</content>
+			<content>special://skin/extras/HomeTileIcons/</content>
 		</control>
 		
 		<control type="button" id="5">
 			<top>290</top>
 			<left>1675</left>
 			<width>155</width>
-			<height>45</height>
 			<onleft>4</onleft>
 			<label>22080</label>
 			<font>Panel_Hint</font>
@@ -143,11 +142,7 @@
 			<width>5</width>
 			<height>650</height>
 			<onright>4</onright>
-			<texturesliderbackground></texturesliderbackground>
-			<texturesliderbar></texturesliderbar>
-			<texturesliderbarfocus></texturesliderbarfocus>
 			<showonepage>true</showonepage>
-			<orientation>vertical</orientation>
 		</control>
 		<!-- Renewed: rounded artwork (was image + tile.png) --><control type="group"><left>1350</left><top>290</top><width>315</width><height>315</height><include content="ArtImage"><param name="texture" value="$INFO[Container(4).ListItem.Label,../extras/HomeTileIcons/]" /><param name="width" value="315" /><param name="height" value="315" /><param name="kind" value="m285x285b15" /><param name="frame" value="fill" /><param name="framecolor" value="$VAR[TileBgColor]" /><param name="aspect" value="scale" /><param name="bordersize" value="15" /></include></control>
 		
@@ -158,11 +153,8 @@
 			<width>1180</width>
 			<font>Panel_Title</font>
 			<scroll>true</scroll>
-			<scrollout>false</scrollout>
-			<pauseatend>600</pauseatend>
 			<scrollspeed>50</scrollspeed>
 			<aligny>top</aligny>
-			<align>left</align>
 			<label>$INFO[Container(4).ListItem.Label]</label>
 		</control>
 		
@@ -179,7 +171,6 @@
                     <onright>3</onright>
 					<focusedcolor>White</focusedcolor>
 					<font>Panel_Hint</font>
-					<align>center</align>
 					<include>BtnFocus</include>
 					<include>BtnNoFocus</include>
 					<onclick condition="Skin.String(CustomHomeTile.Label,) + Skin.String(CustomHomeTile.Type,addon)">Skin.SetString(CustomHomeTile.Label,$INFO[system.addontitle(Skin.String(CustomHomeTile.Path))])</onclick>
@@ -214,7 +205,6 @@
 					<onright>3</onright>
 					<focusedcolor>White</focusedcolor>
 					<font>Panel_Hint</font>
-					<align>center</align>
 					<include>BtnFocus</include>
 					<include>BtnNoFocus</include>
 					<onclick>Skin.SetString(CustomHomeTile.Label)</onclick>
@@ -228,7 +218,6 @@
                     <onright>3</onright>
 					<focusedcolor>White</focusedcolor>
 					<font>Panel_Hint</font>
-					<align>center</align>
 					<include>BtnFocus</include>
 					<include>BtnNoFocus</include>
 					<onclick condition="Skin.String(CustomHomeTile.Type,addon)">Skin.SetString(CustomHomeTile.Label,$INFO[system.addontitle($INFO[Skin.String(SelectedHomeTitle)].Path)])</onclick>
@@ -243,7 +232,6 @@
                     <onright>3</onright>
 					<focusedcolor>White</focusedcolor>
 					<font>Panel_Hint</font>
-					<align>center</align>
 					<include>BtnFocus</include>
 					<include>BtnNoFocus</include>
 					<onclick>Skin.ToggleSetting(ShowIconSelector)</onclick>
@@ -257,7 +245,6 @@
                     <onright>3</onright>
 					<focusedcolor>White</focusedcolor>
 					<font>Panel_Hint</font>
-					<align>center</align>
 					<include>BtnFocus</include>
 					<include>BtnNoFocus</include>
 					<onclick>Skin.SetImage(CustomHomeTile.Image)</onclick>

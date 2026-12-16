@@ -101,11 +101,7 @@
                     <top>50</top>
                     <width>5</width>
                     <height>270</height>
-                    <texturesliderbackground></texturesliderbackground>
-                    <texturesliderbar></texturesliderbar>
-                    <texturesliderbarfocus></texturesliderbarfocus>
                     <showonepage>true</showonepage>
-                    <orientation>vertical</orientation>
                 </control>
 			</control>
 			<!-- Hidden Channels List -->
@@ -226,11 +222,7 @@
                     <top>50</top>
                     <width>5</width>
                     <height>270</height>
-                    <texturesliderbackground></texturesliderbackground>
-                    <texturesliderbar></texturesliderbar>
-                    <texturesliderbarfocus></texturesliderbarfocus>
                     <showonepage>true</showonepage>
-                    <orientation>vertical</orientation>
                 </control>
             </control>
 			<!-- Group Channels List-->
@@ -350,11 +342,7 @@
                     <top>50</top>
                     <width>5</width>
                     <height>270</height>
-                    <texturesliderbackground></texturesliderbackground>
-                    <texturesliderbar></texturesliderbar>
-                    <texturesliderbarfocus></texturesliderbarfocus>
                     <showonepage>true</showonepage>
-                    <orientation>vertical</orientation>
                 </control>
             </control>
             <!-- OK, ADD, RENAME , DELTE BUTTONS-->
@@ -377,7 +365,6 @@
                     <label>186</label>
                     <textoffsetx>10</textoffsetx>
 					<font>Panel_Hint</font>						
-					<align>center</align>
 					<include>BtnFocus</include>
 					<include>BtnNoFocus</include>
 					<focusedcolor>White</focusedcolor>
@@ -387,7 +374,6 @@
 					<width>145</width>
 					<textoffsetx>10</textoffsetx>
 					<font>Panel_Hint</font>						
-					<align>center</align>
 					<label>19174 </label>
 					<altlabel>19173</altlabel>
 					<include>BtnFocus</include>
@@ -401,7 +387,6 @@
                     <label>31047</label>
                     <textoffsetx>10</textoffsetx>
 					<font>Panel_Hint</font>						
-					<align>center</align>
 					<include>BtnFocus</include>
 					<include>BtnNoFocus</include>
 				</control>
@@ -411,7 +396,6 @@
                     <label>15019</label>
                     <textoffsetx>10</textoffsetx>
 					<font>Panel_Hint</font>						
-					<align>center</align>
 					<include>BtnFocus</include>
 					<include>BtnNoFocus</include>
 					<focusedcolor>White</focusedcolor>
@@ -422,7 +406,6 @@
                     <label>118</label>
                     <textoffsetx>10</textoffsetx>
 					<font>Panel_Hint</font>						
-					<align>center</align>
 					<include>BtnFocus</include>
 					<include>BtnNoFocus</include>
 					<focusedcolor>White</focusedcolor>
@@ -433,7 +416,6 @@
                     <label>117</label>
                     <textoffsetx>10</textoffsetx>
 					<font>Panel_Hint</font>						
-					<align>center</align>
 					<include>BtnFocus</include>
 					<include>BtnNoFocus</include>
 					<focusedcolor>White</focusedcolor>

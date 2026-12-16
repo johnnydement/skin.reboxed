@@ -34,7 +34,7 @@
         <include>BarClock</include>
 		
 		
-		<control type="group"><visible>![Window.IsVisible(2003) | Window.IsVisible(DialogAddonInfo.xml) | Window.IsVisible(DialogMusicInfo.xml) | Window.IsVisible(favouritesbrowser)]</visible><control type="group"><visible>!String.IsEqual(Window(home).Property(BoxTrailer),1)</visible><include>NowPlayingControls</include></control><include>TouchscreenNavigation</include></control>        <control type="label">
+		<control type="group"><visible>![Window.IsVisible(movieinformation) | Window.IsVisible(DialogAddonInfo.xml) | Window.IsVisible(DialogMusicInfo.xml) | Window.IsVisible(favouritesbrowser)]</visible><control type="group"><visible>!String.IsEqual(Window(home).Property(BoxTrailer),1)</visible><include>NowPlayingControls</include></control><include>TouchscreenNavigation</include></control>        <control type="label">
 			<animation type="WindowClose">
                 <effect type="fade" time="300" />
                 <effect type="slide" end="+1500,0" time="300" />
@@ -71,84 +71,72 @@
 					<label>[COLOR Accent]$LOCALIZE[383][/COLOR]</label>
 					<height>25</height>
 					<font>WeatherInfo</font>
-					<align>left</align>
 				</control>
 				<control type="label">
 					<description>Day 0 Label</description>
 					<label>$INFO[Window(Weather).Property(Current.WindSpeed)] | $INFO[Window(Weather).Property(Current.WindDirection)]</label>
 					<font>WeatherInfo</font>
 					<height>25</height>
-					<align>left</align>
 				</control>
 				<control type="label">
 					<description>Day 0 Label</description>
 					<label>[COLOR Accent]$LOCALIZE[402][/COLOR]</label>
 					<font>WeatherInfo</font>
 					<height>25</height>
-					<align>left</align>
 				</control>
 				<control type="label">
 					<description>Day 0 Label</description>
 					<label>$INFO[Window(Weather).Property(Current.FeelsLike)]$INFO[System.TemperatureUnits]</label>
 					<font>WeatherInfo</font>
 					<height>25</height>
-					<align>left</align>
 				</control>
 				<control type="label">
 					<description>Day 0 Label</description>
 					<label>[COLOR Accent]$LOCALIZE[406][/COLOR]</label>
 					<font>WeatherInfo</font>
 					<height>25</height>
-					<align>left</align>
 				</control>
 				<control type="label">
 					<description>Day 0 Label</description>
 					<label>$INFO[Window(Weather).Property(Current.Humidity)]</label>
 					<font>WeatherInfo</font>
 					<height>25</height>
-					<align>left</align>
 				</control>
 				<control type="label">
 					<description>Day 0 Label</description>
 					<label>[COLOR Accent]$LOCALIZE[33020][/COLOR]</label>
 					<font>WeatherInfo</font>
 					<height>25</height>
-					<align>left</align>
 				</control>
 				<control type="label">
 					<description>Day 0 Label</description>
 					<label>$INFO[Window(Weather).Property(Current.Condition)]</label>
 					<font>WeatherInfo</font>
 					<height>25</height>
-					<align>left</align>
 				</control>
 				<control type="label">
 					<description>Day 0 Label</description>
 					<label>[COLOR Accent]$LOCALIZE[403][/COLOR]</label>
 					<font>WeatherInfo</font>
 					<height>25</height>
-					<align>left</align>
 				</control>
 				<control type="label">
 					<description>Day 0 Label</description>
 					<label>$INFO[Window(Weather).Property(Current.UVIndex)]</label>
 					<font>WeatherInfo</font>
 					<height>25</height>
-					<align>left</align>
 				</control>
 				<control type="label">
 					<description>Day 0 Label</description>
 					<label>[COLOR Accent]$LOCALIZE[405][/COLOR]</label>
 					<font>WeatherInfo</font>
 					<height>25</height>
-					<align>left</align>
 				</control>
 				<control type="label">
 					<description>Day 0 Label</description>
 					<label>$INFO[Window(Weather).Property(Current.DewPoint)]</label>
 					<font>WeatherInfo</font>
 					<height>25</height>
-					<align>left</align>
 				</control>
 				
 
@@ -168,7 +156,6 @@
 					<left>5</left>
 					<top>5</top>
 					<width>145</width>
-					<height>45</height>
 					<aligny>top</aligny>
 					<font>WeatherDay</font>
 					<align>center</align>
@@ -229,7 +216,6 @@
                         <left>5</left>
 						<top>5</top>
 						<width>145</width>
-						<height>45</height>
 						<aligny>top</aligny>
 						<font>WeatherDay</font>
 						<align>center</align>
@@ -276,7 +262,6 @@
                         <left>5</left>
 						<top>5</top>
 						<width>145</width>
-						<height>45</height>
 						<aligny>top</aligny>
 						<font>WeatherDay</font>
 						<align>center</align>
@@ -323,7 +308,6 @@
                         <left>5</left>
 						<top>5</top>
 						<width>145</width>
-						<height>45</height>
 						<aligny>top</aligny>
 						<font>WeatherDay</font>
 						<align>center</align>
@@ -370,7 +354,6 @@
                         <left>5</left>
 						<top>5</top>
 						<width>145</width>
-						<height>45</height>
 						<aligny>top</aligny>
 						<font>WeatherDay</font>
 						<align>center</align>
@@ -417,7 +400,6 @@
                         <left>5</left>
 						<top>5</top>
 						<width>145</width>
-						<height>45</height>
 						<aligny>top</aligny>
 						<font>WeatherDay</font>
 						<align>center</align>
@@ -464,7 +446,6 @@
                         <left>5</left>
 						<top>5</top>
 						<width>145</width>
-						<height>45</height>
 						<aligny>top</aligny>
 						<font>WeatherDay</font>
 						<align>center</align>
@@ -571,7 +552,6 @@
                 <control type="spincontrolex" id="3">
                     <description>Location Select</description>
                     <width>280</width>
-                    <align>left</align>
                     <font>List_Left_Menu</font>
                      <textcolor></textcolor>
                     <focusedcolor></focusedcolor>
@@ -582,8 +562,6 @@
                 <left>30</left>
                 <top>155</top>
                 <width>230</width>
-                <height>45</height>
-                <aligny>center</aligny>
                 <label>$INFO[Control.GetLabel(3)]</label>
                 <font>List_Left_Menu</font>
                 <visible>!Control.HasFocus(3)</visible>
@@ -593,8 +571,6 @@
                 <left>30</left>
                 <top>155</top>
                 <width>230</width>
-                <height>45</height>
-                <aligny>center</aligny>
                 <label>$INFO[Control.GetLabel(3)]</label>
                 <font>List_Left_Menu</font>
                 <visible>Control.HasFocus(3)</visible>

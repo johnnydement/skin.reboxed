@@ -8,7 +8,7 @@
 	<controls>
 		<include>SkinFanart</include>
 		<include>BarClock</include>
-		<control type="group"><visible>![Window.IsVisible(2003) | Window.IsVisible(DialogAddonInfo.xml) | Window.IsVisible(DialogMusicInfo.xml) | Window.IsVisible(favouritesbrowser)]</visible><control type="group"><visible>!String.IsEqual(Window(home).Property(BoxTrailer),1)</visible><include>NowPlayingControls</include></control><include>TouchscreenNavigation</include></control>
+		<control type="group"><visible>![Window.IsVisible(movieinformation) | Window.IsVisible(DialogAddonInfo.xml) | Window.IsVisible(DialogMusicInfo.xml) | Window.IsVisible(favouritesbrowser)]</visible><control type="group"><visible>!String.IsEqual(Window(home).Property(BoxTrailer),1)</visible><include>NowPlayingControls</include></control><include>TouchscreenNavigation</include></control>
 		<control type="group">
 			<animation type="WindowClose">
 				<effect type="fade" time="300" />
@@ -84,11 +84,7 @@
 				<top>290</top>
 				<width>5</width>
 				<height>315</height>
-				<texturesliderbackground></texturesliderbackground>
-				<texturesliderbar></texturesliderbar>
-				<texturesliderbarfocus></texturesliderbarfocus>
 				<showonepage>true</showonepage>
-				<orientation>vertical</orientation>
 			</control>
 		</control>
 		<!-- Kodi fills these with the folder path (breadcrumbs); not shown -->

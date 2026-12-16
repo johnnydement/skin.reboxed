@@ -34,7 +34,6 @@
                 <height>30</height>
                 <width>1180</width>
                 <font>Panel_Title</font>
-                <align>left</align>
 				<aligny>top</aligny>
                 <label>[COLOR Accent]$LOCALIZE[298][/COLOR] • ($INFO[Container(11).NumItems]) </label>
             </control>
@@ -125,7 +124,6 @@
                     <description>Create Bookmark button</description>
                     <label>294</label>
                     <width>280</width>
-                    <focusedcolor>Accent</focusedcolor>
                     <align>left</align>
 					<font>Panel_Hint</font>
                 </control>
@@ -133,7 +131,6 @@
                     <description>Clear Bookmark button</description>
                     <label>296</label>
                     <width>280</width>
-                    <focusedcolor>Accent</focusedcolor>
                     <align>left</align>
 					<font>Panel_Hint</font>
                 </control>
@@ -141,7 +138,6 @@
                     <description>Clear Bookmark button</description>
                     <label>20406</label>
                     <width>280</width>
-                    <focusedcolor>Accent</focusedcolor>
                     <align>left</align>
 					<font>Panel_Hint</font>
                     <visible>videoplayer.content(episodes)</visible>

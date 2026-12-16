@@ -51,7 +51,6 @@
                     <label>[COLOR Accent]$INFO[ListItem.Album][/COLOR] $INFO[ListItem.Year]</label>
                     <visible>true</visible>
                     <scroll>true</scroll>
-                    <scrollout>false</scrollout>
                     <pauseatend>600</pauseatend>
                     <scrollspeed>50</scrollspeed>
                     <visible>String.IsEqual(ListItem.DBType,album)</visible>
@@ -67,7 +66,6 @@
                     <label>[COLOR Accent]$INFO[ListItem.Artist][/COLOR]</label>
                     <visible>true</visible>
                     <scroll>true</scroll>
-                    <scrollout>false</scrollout>
                     <pauseatend>600</pauseatend>
                     <scrollspeed>50</scrollspeed>
                     <visible>String.IsEqual(ListItem.DBType,artist)</visible>
@@ -120,8 +118,6 @@
                     <font>Panel_Title_Footer</font>
                     <label>[COLOR Accent]$INFO[ListItem.Genre,[COLOR White]$LOCALIZE[515] [/COLOR], ][/COLOR][COLOR Accent]$INFO[ListItem.Property(Album_Style),[COLOR White]Style [/COLOR], ][/COLOR][COLOR Accent]$INFO[ListItem.Property(Album_Mood),[COLOR White]Mood [/COLOR]][/COLOR] [COLOR Accent]$INFO[ListItem.Property(Album_Theme),[COLOR White]Theme [/COLOR]][/COLOR]</label>
                     <scroll>true</scroll>
-                    <scrollout>false</scrollout>
-                    <pauseatend>600</pauseatend>
                     <scrollspeed>50</scrollspeed>
 					<visible>String.IsEqual(ListItem.DBType,album)</visible>
 				</control>	
@@ -135,8 +131,6 @@
                     <font>Panel_Title_Footer</font>
                     <label>[COLOR Accent]$INFO[ListItem.Property(Artist_Genre),[COLOR White]$LOCALIZE[515] [/COLOR], ][/COLOR][COLOR Accent]$INFO[ListItem.Property(Artist_Style),[COLOR White]Style [/COLOR], ][/COLOR][COLOR Accent]$INFO[ListItem.Property(Artist_Mood),[COLOR White]Mood [/COLOR]][/COLOR]</label>
                     <scroll>true</scroll>
-                    <scrollout>false</scrollout>
-                    <pauseatend>600</pauseatend>
                     <scrollspeed>50</scrollspeed>
 					<visible>String.IsEqual(ListItem.DBType,artist)</visible>
 				</control>					
@@ -311,11 +305,7 @@
                     <width>5</width>
                     <height>264</height>
 					<onleft>50</onleft>
-                    <texturesliderbackground></texturesliderbackground>
-                    <texturesliderbar></texturesliderbar>
-                    <texturesliderbarfocus></texturesliderbarfocus>
                     <showonepage>true</showonepage>
-                    <orientation>vertical</orientation>
                     <visible>Control.IsVisible(50)</visible>
                 </control>
             </control>
@@ -358,7 +348,6 @@
 					<aligny>top</aligny>
 					<label>$INFO[ListItem.Title]</label>
 					<scroll>true</scroll>
-					<scrollout>false</scrollout>
 					<pauseatend>600</pauseatend>
 					<scrollspeed>50</scrollspeed>
 					<visible>String.IsEqual(ListItem.DBType,song)</visible>
@@ -370,7 +359,6 @@
 					<height>25</height>
 					<texture>other_textures/colorrating/$INFO[ListItem.UserRating,rating,.png]</texture>
 					<aspectratio scalediffuse="false">keep</aspectratio>
-					<align>right</align>
 				</control>
 				<control type="grouplist">
 					<left>635</left>
@@ -449,7 +437,6 @@
 					<control type="button" id="102">
 						<description>Show Artist Albums</description>
 						<width>145</width>
-						<align>center</align>
 						<label>$LOCALIZE[132]</label>
 						<font>Panel_Hint</font>
 						<onclick>Skin.ToggleSetting(ArtistAlbums)</onclick>
@@ -458,31 +445,25 @@
 					<control type="button" id="103">
 						<description>Show Artist Description</description>
 						<width>145</width>
-						<align>center</align>
 						<label>$LOCALIZE[29915]</label>
 						<font>Panel_Hint</font>
 						<onclick>Skin.ToggleSetting(ArtistAlbums)</onclick>
-						<altclick>Skin.Reset(ArtistAlbums)</altclick>
 						<visible>String.IsEqual(ListItem.DBType,artist) + Skin.HasSetting(ArtistAlbums)</visible>
 					</control>					
 					<control type="button" id="104">
 						<description>Show Album Songs</description>
 						<width>145</width>
-						<align>center</align>
 						<label>$LOCALIZE[182]</label>
 						<font>Panel_Hint</font>
 						<onclick>Skin.ToggleSetting(AlbumSongs)</onclick>
-						<altclick>Skin.Reset(AlbumSongs)</altclick>
 						<visible>String.IsEqual(ListItem.DBType,album) + !Skin.HasSetting(AlbumSongs)</visible>
 					</control>
 					<control type="button" id="105">
 						<description>Show Album Description</description>
 						<width>145</width>
-						<align>center</align>
 						<label>$LOCALIZE[29915]</label>
 						<font>Panel_Hint</font>
 						<onclick>Skin.ToggleSetting(AlbumSongs)</onclick>
-						<altclick>Skin.Reset(AlbumSongs)</altclick>
 						<visible>String.IsEqual(ListItem.DBType,album) + Skin.HasSetting(AlbumSongs)</visible>
 					</control>					
  
@@ -490,7 +471,6 @@
                         <description>Refresh button</description>
                         <width>145</width>
 						<font>Panel_Hint</font>						
-                        <align>center</align>
                         <label></label>
 					</control>
 					<control type="button" id="7">
@@ -498,20 +478,17 @@
 						<width>145</width>
 						<label></label>
 						<font>Panel_Hint</font>
-                        <align>center</align>
                     </control>
                     <control type="button" id="10">
                         <description>Poster</description>
                         <width>145</width>
 						<font>Panel_Hint</font>						
-                        <align>center</align>
                         <label></label>
                     </control>
                     <control type="button" id="12">
                         <description>Art</description>
                         <width>145</width>
 						<font>Panel_Hint</font>
-                        <align>center</align>
                         <label></label>
 	                </control>
                 </control>	

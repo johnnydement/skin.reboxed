@@ -141,11 +141,9 @@
 			<control type="group" id="9002">
 				<left>545</left>
 				<top>290</top>
-				<orientation>vertical</orientation>
 				<control type="radiobutton" id="7">
 					<description>Channel activated</description>
 					<width>450</width>
-					<height>45</height>
 					<align>left</align>
 					<font>List_Settings</font>
 					<label>19074</label>
@@ -153,18 +151,14 @@
 					<onright>9003</onright>
 					<onup>31</onup>
 					<ondown>8</ondown>
-					<focusedcolor>Accent</focusedcolor>
 				</control>
 				<control type="edit" id="8">
 					<description>Channel name</description>
 					<left>20</left>
 					<top>45</top>
 					<width>410</width>
-					<height>45</height>
-					<aligny>center</aligny>
 					<font>List_Settings</font>
 					<textcolor>white</textcolor>
-					<focusedcolor>Accent</focusedcolor>
 					<label>19201</label>
 					<onright>9003</onright>
 					<onleft>20</onleft>
@@ -175,7 +169,6 @@
 					<description>EPG activated</description>
 					<top>90</top>
 					<width>450</width>
-					<height>45</height>
 					<align>left</align>
 					<font>List_Settings</font>
 					<label>19206</label>
@@ -183,13 +176,11 @@
 					<onleft>20</onleft>
 					<onup>8</onup>
 					<ondown>13</ondown>
-					<focusedcolor>Accent</focusedcolor>
 				</control>
 				<control type="spincontrolex" id="13">
 					<description>EPG source</description>
 					<top>135</top>
 					<width>450</width>
-					<height>45</height>
 					<label>19200</label>
 					<onright>9003</onright>
 					<onleft>20</onleft>
@@ -197,16 +188,11 @@
 					<ondown>14</ondown>
 					<font>List_Settings</font>
 					<focusedcolor>Accent</focusedcolor>
-					<textureup>other_textures/arrowupfo.png</textureup>
-					<texturedown>other_textures/arrowdownfo.png</texturedown>
-					<textureupfocus>other_textures/arrowupg.png</textureupfocus>
-					<texturedownfocus>other_textures/arrowdowng.png</texturedownfocus>
 				</control>
 				<control type="radiobutton" id="14">
 					<description>Parental locked</description>
 					<top>180</top>
 					<width>450</width>
-					<height>45</height>
 					<align>left</align>
 					<font>List_Settings</font>
 					<label>19267</label>
@@ -214,7 +200,6 @@
 					<onleft>20</onleft>
 					<onup>13</onup>
 					<ondown>9</ondown>
-					<focusedcolor>Accent</focusedcolor>
 				</control>
 				<control type="button" id="9">
 					<description>Channel logo Button</description>
@@ -222,7 +207,6 @@
 					<width>450</width>
 					<height>90</height>
 					<font>List_Settings</font>
-					<focusedcolor>Accent</focusedcolor>
 					<label>19202</label>
 					<align>left</align>
 					<aligny>top</aligny>
@@ -309,11 +293,8 @@
                 <top>290</top>
                 <width>5</width>
                 <height>315</height>
-                <texturesliderbackground></texturesliderbackground>
-                <texturesliderbar></texturesliderbar>
-                <texturesliderbarfocus></texturesliderbarfocus>
                 <showonepage>true</showonepage>
-                <orientation>vertical</orientation>&gt;
+                &gt;
             </control>
             <!-- OK, Apply and Cancel Buttons -->
 			<control type="grouplist" id="9000">
@@ -330,7 +311,6 @@
                     <label>186</label>
                     <textoffsetx>10</textoffsetx>
 					<font>Panel_Hint</font>						
-					<align>center</align>
 					<include>BtnFocus</include>
 					<include>BtnNoFocus</include>
 					<focusedcolor>White</focusedcolor>
@@ -341,7 +321,6 @@
                     <label>$LOCALIZE[31025]</label>
                     <textoffsetx>10</textoffsetx>
 					<font>Panel_Hint</font>						
-					<align>center</align>
 					<include>BtnFocus</include>
 					<include>BtnNoFocus</include>
 					<focusedcolor>White</focusedcolor>
@@ -352,7 +331,6 @@
                     <label>222</label>
                     <textoffsetx>10</textoffsetx>
 					<font>Panel_Hint</font>						
-					<align>center</align>
 					<include>BtnFocus</include>
 					<include>BtnNoFocus</include>
 					<focusedcolor>White</focusedcolor>

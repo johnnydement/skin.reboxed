@@ -35,7 +35,6 @@
                     <label>[COLOR Accent]$INFO[ListItem.Label][/COLOR]</label>
                     <visible>true</visible>
                     <scroll>true</scroll>
-                    <scrollout>false</scrollout>
                     <pauseatend>600</pauseatend>
                     <scrollspeed>50</scrollspeed>
                 </control>
@@ -104,11 +103,7 @@
                     <top>280</top>
                     <width>5</width>
                     <height>315</height>
-                    <texturesliderbackground></texturesliderbackground>
-                    <texturesliderbar></texturesliderbar>
-                    <texturesliderbarfocus></texturesliderbarfocus>
                     <showonepage>true</showonepage>
-                    <orientation>vertical</orientation>
                 </control>
                 
 			

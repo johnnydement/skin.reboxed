@@ -63,7 +63,6 @@
 					<width>1050</width>
 					<scroll>yes</scroll>
 					<font>Music_Vis_Title</font>
-					<align>left</align>
 					<label>[COLOR Accent]$LOCALIZE[35221][/COLOR]</label>
 				 </control>
 				<control type="textbox" id="1101">

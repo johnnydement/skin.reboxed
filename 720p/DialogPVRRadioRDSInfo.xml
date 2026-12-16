@@ -16,7 +16,6 @@
 				<width>110</width>
 				<height>25</height>
 				<align>right</align>
-				<aligny>center</aligny>
 				<font>List_Settings</font>
 				<textcolor>blue</textcolor>
 				<label>$LOCALIZE[29915]:</label>
@@ -27,8 +26,6 @@
 				<top>5</top>
 				<font>List_Settings</font>
 				<textcolor>white</textcolor>
-				<aligny>center</aligny>
-				<label></label>
 				<textoffsetx>10</textoffsetx>
 				<onright>21</onright>
 				<onleft>21</onleft>
@@ -37,7 +34,6 @@
 			</control>
 			<control type="spincontrol" id="60">
 				<description>Next page button</description>
-				<left>0</left>
 				<top>155</top>
 				<subtype>page</subtype>
 				<font></font>

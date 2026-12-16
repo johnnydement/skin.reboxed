@@ -768,7 +768,7 @@
 				<control type="group">
 					<top>400</top>		
 					<animation effect="slide" start="-55" end="0" time="200" delay="300">Visible</animation>
-					<visible>!Skin.HasSetting(showViewOptions) + [System.Platform.IOS | System.Platform.Android | System.getbool(input.enablemouse)] + [!Window.IsActive(2003)]</visible>
+					<visible>!Skin.HasSetting(showViewOptions) + [System.Platform.IOS | System.Platform.Android | System.getbool(input.enablemouse)] + [!Window.IsActive(movieinformation)]</visible>
 					<control type="button" id="6789">
 						<left>0</left>
 						<width>50</width>
@@ -2006,7 +2006,7 @@
     <include name="GlobalOverlay">
      	<control type="image">
             <!-- It is only visible if the window is NOT the Add-on Settings window--> 
-			<visible>!Window.IsVisible(10140)</visible>
+			<visible>!Window.IsVisible(addonsettings)</visible>
             <animation type="WindowOpen">
                 <effect type="fade" time="300" start="0" end="100" />
             </animation>
@@ -2403,7 +2403,7 @@
         <animation effect="fade" time="300" easing="out" tween="quadratic">WindowClose</animation>
         <!-- This displays the Currently playing Music Album and Artist as scrolling Text during Music Visualization Display -->
 		<control type="group">
-            <visible>Window.IsVisible(2006) + Skin.HasSetting(DisplayScrollingText)</visible>
+            <visible>Window.IsVisible(visualisation) + Skin.HasSetting(DisplayScrollingText)</visible>
             <!-- This displays the Currently playing Music Album and Artist as scrolling Text at a 45 Degree Angle -->
 			<control type="group" id="3334">
                 <visible> Integer.IsGreater(System.Time(ss),41)</visible>
@@ -2417,7 +2417,6 @@
 					<label>$INFO[MusicPlayer.Title,,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]</label>
                     <scroll>true</scroll>
 					<font>ScrollText1</font>
-					<pauseatend>0</pauseatend>
 					<textcolor>55FFFFFF</textcolor>
 					<shadowcolor>11000000</shadowcolor>
 					<angle>45</angle>
@@ -2432,7 +2431,6 @@
 					<label>$INFO[MusicPlayer.Title,,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]</label>
                     <scroll>false</scroll>
 					<font>ScrollText1</font>
-					<pauseatend>0</pauseatend>
 					<textcolor>55FFFFFF</textcolor>
 					<shadowcolor>11000000</shadowcolor>
 					<angle>45</angle>
@@ -2448,7 +2446,6 @@
                     <label>$INFO[MusicPlayer.Artist,,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]</label>
                     <scroll>true</scroll>
                     <font>ScrollText2</font>
-                    <pauseatend>0</pauseatend>
                     <textcolor>55FFFFFF</textcolor>
 					<shadowcolor>11000000</shadowcolor>
                     <angle>45</angle>
@@ -2464,7 +2461,6 @@
                     <label>$INFO[MusicPlayer.Artist,,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]</label>
                     <scroll>false</scroll>
                     <font>ScrollText2</font>
-                    <pauseatend>0</pauseatend>
                     <textcolor>55FFFFFF</textcolor>
 					<shadowcolor>11000000</shadowcolor>
                     <angle>45</angle>
@@ -2480,7 +2476,6 @@
                     <width>1350</width>
                     <label>$INFO[MusicPlayer.Album,,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]</label>
                     <scroll>true</scroll>
-                    <pauseatend>0</pauseatend>
                     <font>ScrollText3</font>
                     <textcolor>55FFFFFF</textcolor>
 					<shadowcolor>11000000</shadowcolor>
@@ -2496,7 +2491,6 @@
                     <width>1350</width>
                     <label>$INFO[MusicPlayer.Album,,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]</label>
                     <scroll>false</scroll>
-                    <pauseatend>0</pauseatend>
                     <font>ScrollText3</font>
                     <textcolor>55FFFFFF</textcolor>
 					<shadowcolor>11000000</shadowcolor>
@@ -2514,7 +2508,6 @@
 					<label>$INFO[MusicPlayer.Year]</label>
 					<scroll>true</scroll>
 					<font>ScrollText</font>
-					<pauseatend>0</pauseatend>
 					<textcolor>55FFFFFF</textcolor>
 					<shadowcolor>11000000</shadowcolor>
 					<angle>45</angle>
@@ -2530,7 +2523,6 @@
 					<label>$INFO[MusicPlayer.Year]</label>
 					<scroll>false</scroll>
 					<font>ScrollText</font>
-					<pauseatend>0</pauseatend>
 					<textcolor>55FFFFFF</textcolor>
 					<shadowcolor>11000000</shadowcolor>
 					<angle>45</angle>
@@ -2564,7 +2556,6 @@
                     <scroll>true</scroll>
 					<font>ScrollText1</font>
 					<shadowcolor>11000000</shadowcolor>
-					<pauseatend>0</pauseatend>
 					<textcolor>55FFFFFF</textcolor>
 					<align>left</align>
                     <visible>$EXP[TextScrollOn]</visible>
@@ -2578,7 +2569,6 @@
                     <scroll>false</scroll>
 					<font>ScrollText1</font>
 					<shadowcolor>11000000</shadowcolor>
-					<pauseatend>0</pauseatend>
 					<textcolor>55FFFFFF</textcolor>
 					<align>left</align>
                     <visible>!$EXP[TextScrollOn]</visible>
@@ -2590,7 +2580,6 @@
                     <width>1300</width>
                     <label>$INFO[MusicPlayer.Artist,,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]</label>
                     <scroll>true</scroll>
-                    <pauseatend>0</pauseatend>
                     <font>ScrollText2</font>
                     <textcolor>55FFFFFF</textcolor>
 					<shadowcolor>11000000</shadowcolor>
@@ -2605,7 +2594,6 @@
                     <width>1300</width>
                     <label>$INFO[MusicPlayer.Artist,,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]</label>
                     <scroll>false</scroll>
-                    <pauseatend>0</pauseatend>
                     <font>ScrollText2</font>
                     <textcolor>55FFFFFF</textcolor>
 					<shadowcolor>11000000</shadowcolor>
@@ -2621,7 +2609,6 @@
                     <label>$INFO[MusicPlayer.Album,,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]</label>
                     <scroll>true</scroll>
                     <font>ScrollText3</font>
-                    <pauseatend>0</pauseatend>
                     <textcolor>55FFFFFF</textcolor>
 					<shadowcolor>11000000</shadowcolor>
                     <align>left</align>
@@ -2636,7 +2623,6 @@
                     <label>$INFO[MusicPlayer.Album,,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]</label>
                     <scroll>false</scroll>
                     <font>ScrollText3</font>
-                    <pauseatend>0</pauseatend>
                     <textcolor>55FFFFFF</textcolor>
 					<shadowcolor>11000000</shadowcolor>
                     <align>left</align>
@@ -2652,7 +2638,6 @@
 					<label>$INFO[MusicPlayer.Year]</label>
 					<scroll>true</scroll>
 					<font>ScrollText1</font>
-					<pauseatend>0</pauseatend>
 					<textcolor>55FFFFFF</textcolor>
 					<align>right</align>
 					<visible>$EXP[TextScrollOn]</visible>
@@ -2666,7 +2651,6 @@
 					<label>$INFO[MusicPlayer.Year]</label>
 					<scroll>false</scroll>
 					<font>ScrollText1</font>
-					<pauseatend>0</pauseatend>
 					<textcolor>55FFFFFF</textcolor>
 					<align>right</align>
 					<visible>!$EXP[TextScrollOn]</visible>
@@ -2695,7 +2679,6 @@
                     <width>900</width>
                     <label>$INFO[MusicPlayer.Title,,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]</label>
                     <scroll>true</scroll>
-                    <pauseatend>0</pauseatend>
                     <font>ScrollText1</font>
                     <textcolor>55FFFFFF</textcolor>
 					<shadowcolor>11000000</shadowcolor>
@@ -2710,7 +2693,6 @@
                     <width>900</width>
                     <label>$INFO[MusicPlayer.Title,,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[MusicPlayer.Title, - ,]</label>
                     <scroll>false</scroll>
-                    <pauseatend>0</pauseatend>
                     <font>ScrollText1</font>
                     <textcolor>55FFFFFF</textcolor>
 					<shadowcolor>11000000</shadowcolor>
@@ -2725,7 +2707,6 @@
                     <width>900</width>
                     <label>$INFO[MusicPlayer.Artist,,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]</label>
                     <scroll>true</scroll>
-                    <pauseatend>0</pauseatend>
                     <font>ScrollText2</font>
                     <textcolor>55FFFFFF</textcolor>
 					<shadowcolor>11000000</shadowcolor>
@@ -2741,7 +2722,6 @@
                     <width>900</width>
                     <label>$INFO[MusicPlayer.Artist,,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]$INFO[MusicPlayer.Artist, - ,]</label>
                     <scroll>false</scroll>
-                    <pauseatend>0</pauseatend>
                     <font>ScrollText2</font>
                     <textcolor>55FFFFFF</textcolor>
 					<shadowcolor>11000000</shadowcolor>
@@ -2758,7 +2738,6 @@
                     <label>$INFO[MusicPlayer.Album,,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]</label>
                     <scroll>true</scroll>
                     <font>ScrollText3</font>
-                    <pauseatend>0</pauseatend>
                     <angle>90</angle>
 					 <scrollspeed>40</scrollspeed>
                     <textcolor>55FFFFFF</textcolor>
@@ -2773,7 +2752,6 @@
                     <label>$INFO[MusicPlayer.Album,,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]$INFO[MusicPlayer.Album, - ,]</label>
                     <scroll>false</scroll>
                     <font>ScrollText3</font>
-                    <pauseatend>0</pauseatend>
                     <angle>90</angle>
 					 <scrollspeed>40</scrollspeed>
                     <textcolor>55FFFFFF</textcolor>
@@ -2787,7 +2765,6 @@
                     <width>720</width>
                     <label>$INFO[MusicPlayer.Year]</label>
                     <scroll>true</scroll>
-                    <pauseatend>0</pauseatend>
                     <font>ScrollText</font>
                     <textcolor>55FFFFFF</textcolor>
 					<shadowcolor>11000000</shadowcolor>
@@ -2802,7 +2779,6 @@
                     <width>720</width>
                     <label>$INFO[MusicPlayer.Year]</label>
                     <scroll>false</scroll>
-                    <pauseatend>0</pauseatend>
                     <font>ScrollText</font>
                     <textcolor>55FFFFFF</textcolor>
 					<shadowcolor>11000000</shadowcolor>
@@ -2825,7 +2801,7 @@
         </control>
         <!-- This displays the from a list Currently Selected Music Album and Artist as scrolling Text in the background -->
 		<control type="group">
-            <visible>!Window.IsVisible(2006) + Skin.HasSetting(DisplayScrollingText)</visible>
+            <visible>!Window.IsVisible(visualisation) + Skin.HasSetting(DisplayScrollingText)</visible>
             <!-- This displays the from a list Currently Selected Music Album and Artist as scrolling Text in the background at a 45 degree Angle -->
 			<!-- This displays the Currently playing Music Album and Artist as scrolling Text at a 45 Degree Angle -->
 			<control type="group" id="3337">
@@ -2840,7 +2816,6 @@
 					<label>$INFO[ListItem.Title,,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]</label>
                     <scroll>true</scroll>
 					<font>ScrollText1</font>
-					<pauseatend>0</pauseatend>
 					<textcolor>55FFFFFF</textcolor>
 					<angle>45</angle>
 					<align>left</align>
@@ -2854,7 +2829,6 @@
 					<label>$INFO[ListItem.Title,,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[MusicPlayer.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]</label>
                     <scroll>false</scroll>
 					<font>ScrollText1</font>
-					<pauseatend>0</pauseatend>
 					<textcolor>55FFFFFF</textcolor>
 					<angle>45</angle>
 					<align>left</align>
@@ -2869,7 +2843,6 @@
                     <label>$INFO[ListItem.Artist,,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]</label>
                     <scroll>true</scroll>
                     <font>ScrollText2</font>
-                    <pauseatend>0</pauseatend>
                     <textcolor>55FFFFFF</textcolor>
                     <angle>45</angle>
                     <align>left</align>
@@ -2884,7 +2857,6 @@
                     <label>$INFO[ListItem.Artist,,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]</label>
                     <scroll>false</scroll>
                     <font>ScrollText2</font>
-                    <pauseatend>0</pauseatend>
                     <textcolor>55FFFFFF</textcolor>
                     <angle>45</angle>
                     <align>left</align>
@@ -2899,7 +2871,6 @@
                     <width>1350</width>
                     <label>$INFO[ListItem.Album,,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]</label>
                     <scroll>true</scroll>
-                    <pauseatend>0</pauseatend>
                     <font>ScrollText3</font>
                     <textcolor>55FFFFFF</textcolor>
                     <angle>45</angle>
@@ -2914,7 +2885,6 @@
                     <width>1350</width>
                     <label>$INFO[ListItem.Album,,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]</label>
                     <scroll>false</scroll>
-                    <pauseatend>0</pauseatend>
                     <font>ScrollText3</font>
                     <textcolor>55FFFFFF</textcolor>
                     <angle>45</angle>
@@ -2936,7 +2906,6 @@
 					<label>$INFO[ListItem.Title,,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]</label>
                     <scroll>true</scroll>
 					<font>ScrollText1</font>
-					<pauseatend>0</pauseatend>
 					<textcolor>55FFFFFF</textcolor>
 					<align>left</align>
                     <visible>$EXP[TextScrollOn]</visible>
@@ -2949,7 +2918,6 @@
 					<label>$INFO[ListItem.Title,,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]</label>
                     <scroll>false</scroll>
 					<font>ScrollText1</font>
-					<pauseatend>0</pauseatend>
 					<textcolor>55FFFFFF</textcolor>
 					<align>left</align>
                     <visible>!$EXP[TextScrollOn]</visible>
@@ -2961,7 +2929,6 @@
                     <width>1300</width>
                     <label>$INFO[ListItem.Artist,,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]</label>
                     <scroll>true</scroll>
-                    <pauseatend>0</pauseatend>
                     <font>ScrollText2</font>
                     <textcolor>55FFFFFF</textcolor>
                     <align>left</align>
@@ -2975,7 +2942,6 @@
                     <width>1300</width>
                     <label>$INFO[ListItem.Artist,,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]</label>
                     <scroll>false</scroll>
-                    <pauseatend>0</pauseatend>
                     <font>ScrollText2</font>
                     <textcolor>55FFFFFF</textcolor>
                     <align>left</align>
@@ -2990,7 +2956,6 @@
                     <label>$INFO[ListItem.Album,,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]</label>
                     <scroll>true</scroll>
                     <font>ScrollText3</font>
-                    <pauseatend>0</pauseatend>
                     <textcolor>55FFFFFF</textcolor>
                     <align>left</align>
 					<scrollspeed>40</scrollspeed>
@@ -3004,7 +2969,6 @@
                     <label>$INFO[ListItem.Album,,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]</label>
                     <scroll>false</scroll>
                     <font>ScrollText3</font>
-                    <pauseatend>0</pauseatend>
                     <textcolor>55FFFFFF</textcolor>
                     <align>left</align>
 					<scrollspeed>40</scrollspeed>
@@ -3023,7 +2987,6 @@
                     <width>900</width>
                     <label>$INFO[ListItem.Title,,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]</label>
                     <scroll>true</scroll>
-                    <pauseatend>0</pauseatend>
                     <font>ScrollText1</font>
                     <textcolor>55FFFFFF</textcolor>
                     <align>left</align>
@@ -3037,7 +3000,6 @@
                     <width>900</width>
                     <label>$INFO[ListItem.Title,,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]$INFO[ListItem.Title, - ,]</label>
                     <scroll>false</scroll>
-                    <pauseatend>0</pauseatend>
                     <font>ScrollText1</font>
                     <textcolor>55FFFFFF</textcolor>
                     <align>left</align>
@@ -3051,7 +3013,6 @@
                     <width>900</width>
                     <label>$INFO[ListItem.Artist,,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]</label>
                     <scroll>true</scroll>
-                    <pauseatend>0</pauseatend>
                     <font>ScrollText2</font>
                     <textcolor>55FFFFFF</textcolor>
                     <align>left</align>
@@ -3066,7 +3027,6 @@
                     <width>900</width>
                     <label>$INFO[ListItem.Artist,,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]$INFO[ListItem.Artist, - ,]</label>
                     <scroll>false</scroll>
-                    <pauseatend>0</pauseatend>
                     <font>ScrollText2</font>
                     <textcolor>55FFFFFF</textcolor>
                     <align>left</align>
@@ -3082,7 +3042,6 @@
                     <label>$INFO[ListItem.Album,,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]</label>
                     <scroll>true</scroll>
                     <font>ScrollText3</font>
-                    <pauseatend>0</pauseatend>
                     <angle>90</angle>
 					<scrollspeed>40</scrollspeed>
                     <textcolor>55FFFFFF</textcolor>
@@ -3096,7 +3055,6 @@
                     <label>$INFO[ListItem.Album,,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]$INFO[ListItem.Album, - ,]</label>
                     <scroll>false</scroll>
                     <font>ScrollText3</font>
-                    <pauseatend>0</pauseatend>
                     <angle>90</angle>
 					<scrollspeed>40</scrollspeed>
                     <textcolor>55FFFFFF</textcolor>
@@ -3902,8 +3860,8 @@
 		 </item>
 		 <item id="43">
 			<label>$LOCALIZE[31043]</label>
-			<icon>icons/SkinSettings.png</icon>
-			<thumb>icons/SkinSettings.png</thumb>
+			<icon>icons/skinSettings.png</icon>
+			<thumb>icons/skinSettings.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeTitle)].Type,SkinSettings)</onclick>
 			<onclick>Skin.Reset($INFO[Skin.String(SelectedHomeTitle)].ImageType)</onclick>
 			<onclick>Dialog.Close(4444)</onclick>
@@ -4678,11 +4636,11 @@
                 <top>100</top>
                 <width>25</width>
                 <height>490</height>
-                <texturesliderbackground border="0,14,0,14">ScrollBarV.png</texturesliderbackground>
-                <texturesliderbar border="0,14,0,14">ScrollBarV_bar.png</texturesliderbar>
-                <texturesliderbarfocus border="0,14,0,14">ScrollBarV_bar_focus.png</texturesliderbarfocus>
-                <textureslidernib>ScrollBarNib.png</textureslidernib>
-                <textureslidernibfocus>ScrollBarNib.png</textureslidernibfocus>
+                <texturesliderbackground border="0,14,0,14">other_textures/scrollbarv.png</texturesliderbackground>
+                <texturesliderbar border="0,14,0,14">other_textures/scrollbarv_bar.png</texturesliderbar>
+                <texturesliderbarfocus border="0,14,0,14">other_textures/scrollbarv_bar_focus.png</texturesliderbarfocus>
+                <textureslidernib>other_textures/scrollbarnib.png</textureslidernib>
+                <textureslidernibfocus>other_textures/scrollbarnib.png</textureslidernibfocus>
                 <onleft>11</onleft>
                 <onright>11</onright>
                 <ondown>61</ondown>

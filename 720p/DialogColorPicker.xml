@@ -13,7 +13,7 @@
 			<!-- Header -->
 			<control type="label" id="1">
 				<left>50</left><top>20</top><width>1180</width><height>40</height>
-				<font>Panel_Description_Title</font><align>left</align>
+				<font>Panel_Description_Title</font>
 			</control>
 			<!-- Colour panel -->
 			<control type="group">
@@ -52,12 +52,12 @@
 			<control type="scrollbar" id="61">
 				<include content="ScrollNib"><param name="nib" value="bar" /><param name="nibfocus" value="other_textures/radiobutton2fo" /></include>
 				<left>950</left><top>80</top><width>5</width><height>520</height>
-				<onleft>6</onleft><onright>9001</onright><orientation>vertical</orientation>
+				<onleft>6</onleft><onright>9001</onright>
 			</control>
 			<!-- Selected colour name and value -->
 			<control type="label">
 				<left>50</left><top>620</top><width>910</width><height>30</height>
-				<font>Panel_Info</font><align>left</align>
+				<font>Panel_Info</font>
 				<label>[COLOR Accent]$LOCALIZE[737]: [/COLOR]$INFO[Container(6).ListItem.Label,, - ]$INFO[Container(6).ListItem.Label2,#,]</label>
 			</control>
 			<!-- Actions -->

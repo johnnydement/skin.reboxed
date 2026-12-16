@@ -70,10 +70,9 @@
                         <aligny>top</aligny>
                         <label>$INFO[ListItem.Label]</label>
                         <scroll>true</scroll>
-                        <scrollout>false</scrollout>
                         <pauseatend>600</pauseatend>
                         <scrollspeed>50</scrollspeed>
-                        <visible>[Window.IsActive(1) | String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season)]</visible>
+                        <visible>[Window.IsActive(programs) | String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season)]</visible>
                     </control>
 					<!-- Year (renewed: wide enough for any font set, never cut) -->
 					<control type="label">
@@ -85,7 +84,7 @@
                         <aligny>top</aligny>
 						<align>right</align>
                         <label>[COLOR Accent]$INFO[ListItem.Year][/COLOR]</label>
-                        <visible>[Window.IsActive(1) | String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow)]</visible>
+                        <visible>[Window.IsActive(programs) | String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow)]</visible>
                     </control>
                     <!-- Main Title for Episodes -->
 					<control type="fadelabel">
@@ -98,10 +97,9 @@
                         <label>$INFO[ListItem.Title]</label>
                         <visible>true</visible>
                         <scroll>true</scroll>
-                        <scrollout>false</scrollout>
                         <pauseatend>600</pauseatend>
                         <scrollspeed>50</scrollspeed>
-                        <visible>[Window.IsActive(1) | String.IsEqual(ListItem.DBType,episode)]</visible>
+                        <visible>[Window.IsActive(programs) | String.IsEqual(ListItem.DBType,episode)]</visible>
                     </control>
 					<!-- Renewed: original title as a subtitle (only when it differs from the title shown) -->
 					<control type="label">
@@ -185,7 +183,6 @@
                         <top>550</top>
                         <width>300</width>
                         <height>50</height>
-                        <align>left</align>
                         <font>Panel_Description_Footer</font>
                         <label>[COLOR Accent]$INFO[ListItem.Property(TotalSeasons) ,[COLOR White]$LOCALIZE[33054] [/COLOR], ][/COLOR][COLOR Accent]$INFO[ListItem.Property(TotalEpisodes),[COLOR White]$LOCALIZE[20360] [/COLOR]]  [/COLOR]</label>
                         <visible>String.IsEqual(ListItem.DBType,tvshow) + !Skin.HasSetting(VideoCast)</visible>
@@ -331,7 +328,6 @@
                                 <label>$INFO[ListItem.Label]</label>
 								<wrapmultiline>true</wrapmultiline>
 								<align>center</align>
-								<aligny>center</aligny>
 								<font>Panel_Description</font>
                             </control>
 							<control type="label">
@@ -342,7 +338,6 @@
                                 <label>$LOCALIZE[20347]</label>
 								<wrapmultiline>true</wrapmultiline>
 								<align>center</align>
-								<aligny>center</aligny>
 								<font>Panel_Description</font>
                             </control>
 							<control type="label">
@@ -353,7 +348,6 @@
                                 <label>$INFO[ListItem.Label2]</label>
 								<wrapmultiline>true</wrapmultiline>
 								<align>center</align>
-								<aligny>center</aligny>
 								<font>Panel_Description</font>
                             </control>
                         </itemlayout>
@@ -381,7 +375,6 @@
                                 <label>$INFO[ListItem.Label]</label>
 								<wrapmultiline>true</wrapmultiline>
 								<align>center</align>
-								<aligny>center</aligny>
 								<font>Panel_Description</font>
 								<animation effect="fade" start="100" end="50" condition="!Control.HasFocus(50)">Conditional</animation>
 								<textcolor>Accent</textcolor>
@@ -394,7 +387,6 @@
                                 <label>$LOCALIZE[20347]</label>
 								<wrapmultiline>true</wrapmultiline>
 								<align>center</align>
-								<aligny>center</aligny>
 								<font>Panel_Description</font>
 								<animation effect="fade" start="100" end="50" condition="!Control.HasFocus(50)">Conditional</animation>
 								<textcolor>Accent</textcolor>
@@ -407,7 +399,6 @@
                                 <label>$INFO[ListItem.Label2]</label>
 								<wrapmultiline>true</wrapmultiline>
 								<align>center</align>
-								<aligny>center</aligny>
 								<font>Panel_Description</font>
 								<animation effect="fade" start="100" end="50" condition="!Control.HasFocus(50)">Conditional</animation>
 								<textcolor>Accent</textcolor>
@@ -464,7 +455,6 @@
                         <label>$INFO[ListItem.Title]</label>
                         <visible>true</visible>
                         <scroll>true</scroll>
-                        <scrollout>false</scrollout>
                         <pauseatend>600</pauseatend>
                         <scrollspeed>50</scrollspeed>
 				    </control>
@@ -479,8 +469,6 @@
                         <label>$INFO[ListItem.Artist]</label>
                         <visible>true</visible>
                         <scroll>true</scroll>
-                        <scrollout>false</scrollout>
-                        <pauseatend>600</pauseatend>
                         <scrollspeed>50</scrollspeed>
 				    </control>
 					<!-- Album -->
@@ -493,8 +481,6 @@
                         <aligny>top</aligny>
                         <label>$INFO[ListItem.Album] [COLOR Accent]$INFO[ListItem.Year][/COLOR]</label>
                         <scroll>true</scroll>
-                        <scrollout>false</scrollout>
-                        <pauseatend>600</pauseatend>
                         <scrollspeed>50</scrollspeed>
 				    </control>
 					<!-- Genre -->
@@ -508,8 +494,6 @@
                         <label>$LOCALIZE[515] [COLOR Accent]$INFO[ListItem.Genre][/COLOR]</label>
                         <visible>true</visible>
                         <scroll>true</scroll>
-                        <scrollout>false</scrollout>
-                        <pauseatend>600</pauseatend>
                         <scrollspeed>50</scrollspeed>
 				    </control>
 					<!-- Rating -->
@@ -636,7 +620,6 @@
 				<control type="button" id="70">
 					<description>Show Video Cast</description>
 					<width>130</width>
-					<align>center</align>
 					<label>$LOCALIZE[206]</label>
 					<textoffsetx>10</textoffsetx>
 					<font>Panel_Hint</font>
@@ -646,7 +629,6 @@
 				<control type="button" id="71">
 					<description>Show Video Description</description>
 					<width>130</width>
-					<align>center</align>
 					<label>$LOCALIZE[207]</label>
 					<textoffsetx>10</textoffsetx>
 					<font>Panel_Hint</font>
@@ -659,7 +641,6 @@
                     <label>208</label>
                     <width>130</width>
 					<textoffsetx>10</textoffsetx>
-                    <align>center</align>
 					<font>Panel_Hint</font>
                 </control>
 				 <control type="image"><description>gap</description><width>130</width><height>5</height><texture /><visible>Control.IsEnabled(9) + !$EXP[InfoButtonsCompact]</visible></control>
@@ -670,7 +651,6 @@
 					<visible>Control.IsEnabled(9)</visible>
                     <width>130</width>
 					<textoffsetx>10</textoffsetx>
-                    <align>center</align>
 					<font>Panel_Hint</font>
                 </control>
 				<control type="image"><description>gap</description><width>130</width><height>5</height><texture /><visible>String.IsEqual(ListItem.DBType,movie) + !$EXP[InfoButtonsCompact]</visible></control>
@@ -679,7 +659,6 @@
                     <label>$LOCALIZE[20410]</label>
                     <width>130</width>
 					<textoffsetx>10</textoffsetx>
-                    <align>center</align>
 					<font>Panel_Hint</font>
                     <visible>String.IsEqual(ListItem.DBType,movie)</visible>
                 </control>
@@ -690,7 +669,6 @@
 					<label>$LOCALIZE[40000]</label>
 					<width>130</width>
 					<textoffsetx>10</textoffsetx>
-					<align>center</align>
 					<font>Panel_Hint</font>
 					<visible>String.IsEqual(ListItem.DBType,movie) + ListItem.HasVideoVersions</visible>
 				</control>
@@ -700,7 +678,6 @@
 					<label>$LOCALIZE[40211]</label>
 					<width>130</width>
 					<textoffsetx>10</textoffsetx>
-					<align>center</align>
 					<font>Panel_Hint</font>
 					<visible>String.IsEqual(ListItem.DBType,movie) + ListItem.HasVideoExtras</visible>
 				</control>
@@ -710,7 +687,6 @@
                     <label>184</label>
                     <width>130</width>
 					<textoffsetx>10</textoffsetx>
-                    <align>center</align>
 					<font>Panel_Hint</font>
                 </control>
                 <control type="image"><description>gap</description><width>130</width><height>5</height><texture /><visible>!$EXP[InfoButtonsCompact]</visible></control>
@@ -719,7 +695,6 @@
                     <label>$LOCALIZE[31724]</label>
                     <width>130</width>
 					<textoffsetx>10</textoffsetx>
-                    <align>center</align>
 					<font>Panel_Hint</font>
                 </control>
 				<control type="image"><description>gap</description><width>130</width><height>5</height><texture /><visible>!$EXP[InfoButtonsCompact]</visible></control>
@@ -729,14 +704,12 @@
 						<width>130</width>
 						<label>$LOCALIZE[31988]</label>
 						<font>Panel_Hint</font>
-					<align>center</align>
 				</control>
 				<control type="image"><description>gap</description><width>130</width><height>5</height><texture /><visible>system.hasaddon(script.extendedinfo) + String.IsEqual(ListItem.DBType,movie) + !$EXP[InfoButtonsCompact]</visible></control>
 				<control type="button" id="72">
 					<description>Extend Info</description>
 					<width>130</width>
 					<textoffsetx>10</textoffsetx>
-                    <align>center</align>
 					<font>Panel_Hint</font>
 					<label>$LOCALIZE[29915]+</label>
 					<onclick>RunScript(script.extendedinfo,info=extendedinfo,dbid=$INFO[ListItem.DBID])</onclick>

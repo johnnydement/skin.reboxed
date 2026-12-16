@@ -136,8 +136,6 @@
         <top>0</top>
         <height>15</height>
         <width>15</width>
-        <spinwidth>26</spinwidth>
-        <spinheight>26</spinheight>
         <textureup>other_textures/arrowupnf.png</textureup>
         <texturedown>other_textures/arrowdownnf.png</texturedown>
         <textureupfocus>other_textures/arrowupfo.png</textureupfocus>
@@ -150,14 +148,12 @@
         <align>left</align>
         <aligny>center</aligny>
         <reverse>yes</reverse>
-        <pulseonselect>false</pulseonselect>
     </default>
     <default type="sliderex">
         <left>0</left>
         <top>0</top>
         <height>45</height>
         <width>300</width>
-		<orientation>horizontal</orientation> 
         <texturenofocus>other_textures/buttonnf.png</texturenofocus>
         <include>BtnFocusFill</include>
         <sliderwidth>150</sliderwidth>
@@ -187,8 +183,6 @@
         <width>420</width>
         <height>15</height>
 		<orientation>horizontal</orientation> 
-        <texturefocus></texturefocus>
-        <texturenofocus></texturenofocus>
         <texturesliderbar>other_textures/osd/slider_bg_2.png</texturesliderbar>
         <textureslidernib border="2">other_textures/osd/slidernibnf.png</textureslidernib>
         <textureslidernibfocus border="2">other_textures/osd/slidernibfo.png</textureslidernibfocus>

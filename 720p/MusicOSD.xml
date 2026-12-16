@@ -23,7 +23,6 @@
 				<left>470</left>
 				<top>0</top>
 				<font>Panel_Description_Title</font>
-				<aligny>center</aligny>
 				<visible>System.getbool(input.enablemouse)</visible>
 			</control>
 			<control type="slider">
@@ -31,8 +30,6 @@
 				<top>30</top>
 				<width>280</width>
 				<height>10</height>
-				<texturefocus></texturefocus>
-				<texturenofocus></texturenofocus>
 				<texturesliderbar>tile_square.png</texturesliderbar>
 				<textureslidernib border="0,10,0,10">progresswhite.png</textureslidernib>
 				<textureslidernibfocus border="0,10,0,10">progresslime.png</textureslidernibfocus>
@@ -47,7 +44,6 @@
 				<label>+</label>
 				<left>790</left>
 				<font>Panel_Description_Title</font>
-				<aligny>center</aligny>
 				<visible>System.getbool(input.enablemouse)</visible>
 			</control>
 		
@@ -308,7 +304,7 @@
                         <font></font>
                         <texturefocus colordiffuse="Accent">other_textures/osd/presets.png</texturefocus>
                         <texturenofocus>other_textures/osd/presets.png</texturenofocus>
-                        <onclick>ActivateWindow(122)</onclick>
+                        <onclick>ActivateWindow(visualisationpresetlist)</onclick>
                         <visible>Skin.HasSetting(Visualization) + Visualisation.Enabled + Visualisation.HasPresets</visible>
                     </control>
 					<control type="button" id="22">

@@ -96,7 +96,6 @@
 					<width>165</width>
 					<textoffsetx>10</textoffsetx>
 					<font>Panel_Hint</font>						
-					<align>center</align>
 					<include>BtnFocus</include>
 					<include>BtnNoFocus</include>
 					<focusedcolor>White</focusedcolor>
@@ -107,7 +106,6 @@
 					<width>165</width>
 					<textoffsetx>10</textoffsetx>
 					<font>Panel_Hint</font>						
-					<align>center</align>
 					<include>BtnFocus</include>
 					<include>BtnNoFocus</include>
 					<focusedcolor>White</focusedcolor>
@@ -117,7 +115,6 @@
 					<width>165</width>
 					<textoffsetx>10</textoffsetx>
 					<font>Panel_Hint</font>						
-					<align>center</align>
 					<include>BtnFocus</include>
 					<include>BtnNoFocus</include>
 					<focusedcolor>White</focusedcolor>
@@ -127,7 +124,6 @@
 					<width>165</width>
 					<textoffsetx>10</textoffsetx>
 					<font>Panel_Hint</font>						
-					<align>center</align>
 					<include>BtnFocus</include>
 					<include>BtnNoFocus</include>
 					<focusedcolor>White</focusedcolor>

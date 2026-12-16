@@ -10,7 +10,7 @@
         <include>BarClock</include>
 		
 		
-		<control type="group"><visible>![Window.IsVisible(2003) | Window.IsVisible(DialogAddonInfo.xml) | Window.IsVisible(DialogMusicInfo.xml) | Window.IsVisible(favouritesbrowser)]</visible><control type="group"><visible>!String.IsEqual(Window(home).Property(BoxTrailer),1)</visible><include>NowPlayingControls</include></control><include>TouchscreenNavigation</include></control>        <control type="group">
+		<control type="group"><visible>![Window.IsVisible(movieinformation) | Window.IsVisible(DialogAddonInfo.xml) | Window.IsVisible(DialogMusicInfo.xml) | Window.IsVisible(favouritesbrowser)]</visible><control type="group"><visible>!String.IsEqual(Window(home).Property(BoxTrailer),1)</visible><include>NowPlayingControls</include></control><include>TouchscreenNavigation</include></control>        <control type="group">
             <animation type="TYPE" condition="Window.IsVisible(DialogPVRInfo.xml) | Window.IsVisible(DialogPVRGuideSearch.xml) | Window.IsVisible(DialogPVRGroupManager.xml)" reversible="false">
                 <effect type="slide" end="-1500,0" time="200" />
             </animation>
@@ -136,14 +136,12 @@
                         <top>0</top>
                         <width>670</width>
                         <font>List_Settings</font>
-                        <align>left</align>
                         <info>ListItem.Label</info>
                     </control>
                     <control type="label">
                         <left>935</left>
                         <top>0</top>
                         <width>250</width>
-                        <height>45</height>
 						<font>List_Settings</font>
                         <align>center</align>
                         <info>ListItem.Date</info>
@@ -195,7 +193,6 @@
                         <top>0</top>
                         <width>670</width>
                         <font>List_Settings</font>
-                        <align>left</align>
                         <textcolor>white</textcolor>
                         <label>[B]$INFO[ListItem.Label][/B]</label>
                     </control>
@@ -203,7 +200,6 @@
                         <left>935</left>
                         <top>0</top>
                         <width>250</width>
-                        <height>45</height>
                         <align>center</align>
                         <font>List_Settings</font>
                         <label>[B]$INFO[ListItem.Date][/B]</label>
@@ -232,11 +228,7 @@
                 <top>335</top>
                 <width>5</width>
                 <height>270</height>
-                <texturesliderbackground></texturesliderbackground>
-                <texturesliderbar></texturesliderbar>
-                <texturesliderbarfocus></texturesliderbarfocus>
                 <showonepage>true</showonepage>
-                <orientation>vertical</orientation>
             </control>
         </control>
 

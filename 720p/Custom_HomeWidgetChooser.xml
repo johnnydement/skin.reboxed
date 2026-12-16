@@ -41,7 +41,6 @@
                 <height>30</height>
                 <width>250</width>
                 <font>Panel_Title</font>
-                <align>left</align>
 				<aligny>top</aligny>
             </control>
             <control type="label">
@@ -51,7 +50,6 @@
                 <height>30</height>
                 <width>450</width>
                 <font>Panel_Title</font>
-                <align>left</align>
 				<aligny>top</aligny>
             </control>
             <control type="list" id="1">
@@ -187,7 +185,6 @@
                     <description>Control Area</description>
                     <width>810</width>
                     <height>315</height>
-                    <itemgap>0</itemgap>
                     <onup>200</onup>
                     <ondown>200</ondown>
                     <onleft>1</onleft>
@@ -229,7 +226,6 @@
                     <description>Control Area</description>
                     <width>810</width>
                     <height>315</height>
-                    <itemgap>0</itemgap>
                     <onup>200</onup>
                     <ondown>200</ondown>
                     <onleft>1</onleft>
@@ -271,7 +267,6 @@
                     <description>Control Area</description>
                     <width>810</width>
                     <height>315</height>
-                    <itemgap>0</itemgap>
                     <onup>300</onup>
                     <ondown>300</ondown>
                     <onleft>1</onleft>
@@ -313,7 +308,6 @@
                     <description>Control Area</description>
                     <width>810</width>
                     <height>315</height>
-                    <itemgap>0</itemgap>
                     <onup>400</onup>
                     <ondown>400</ondown>
                     <onleft>1</onleft>
@@ -355,7 +349,6 @@
                     <description>Control Area</description>
                     <width>810</width>
                     <height>315</height>
-                    <itemgap>0</itemgap>
                     <onup>500</onup>
                     <ondown>500</ondown>
                     <onleft>1</onleft>
@@ -397,7 +390,6 @@
                     <description>Control Area</description>
                     <width>810</width>
                     <height>315</height>
-                    <itemgap>0</itemgap>
                     <onup>600</onup>
                     <ondown>600</ondown>
                     <onleft>1</onleft>
@@ -439,7 +431,6 @@
                     <description>Control Area</description>
                     <width>810</width>
                     <height>315</height>
-                    <itemgap>0</itemgap>
                     <onup>700</onup>
                     <ondown>700</ondown>
                     <onleft>1</onleft>
@@ -481,7 +472,6 @@
                     <description>Control Area</description>
                     <width>810</width>
                     <height>315</height>
-                    <itemgap>0</itemgap>
                     <onup>800</onup>
                     <ondown>800</ondown>
                     <onleft>1</onleft>
@@ -523,7 +513,6 @@
                     <description>Control Area</description>
                     <width>810</width>
                     <height>315</height>
-                    <itemgap>0</itemgap>
                     <onup>900</onup>
                     <ondown>900</ondown>
                     <onleft>1</onleft>
@@ -565,7 +554,6 @@
                     <description>Control Area</description>
                     <width>810</width>
                     <height>315</height>
-                    <itemgap>0</itemgap>
                     <onup>900</onup>
                     <ondown>900</ondown>
                     <onleft>1</onleft>
@@ -607,7 +595,6 @@
                     <description>Control Area</description>
                     <width>810</width>
                     <height>315</height>
-                    <itemgap>0</itemgap>
                     <onup>200</onup>
                     <ondown>200</ondown>
                     <onleft>1</onleft>
@@ -652,20 +639,20 @@
 					<orientation>vertical</orientation>
 					<visible>Container(1).Hasfocus(16)</visible>
 					<control type="radiobutton" id="1601">
-						<width>810</width><align>left</align><font>List_Settings</font><focusedcolor>Accent</focusedcolor>
+						<width>810</width><align>left</align><font>List_Settings</font>
 						<label>$LOCALIZE[31999]</label>
 						<selected>$EXP[SelectedWidgetShowsTitle]</selected>
 						<onclick>Skin.ToggleSetting($INFO[Skin.String(SelectedHomeWidget)].ShowTitle)</onclick>
 						<visible>$EXP[SelectedWidgetIsHome]</visible>
 					</control>
 					<control type="button" id="1602">
-						<width>810</width><align>left</align><font>List_Settings</font><focusedcolor>Accent</focusedcolor>
+						<width>810</width><align>left</align><font>List_Settings</font>
 						<label>$LOCALIZE[31800]:</label>
 						<label2>$VAR[SelectedWidgetTitle]</label2>
 						<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Title)</onclick>
 					</control>
 					<control type="button" id="1603">
-						<width>810</width><align>left</align><font>List_Settings</font><focusedcolor>Accent</focusedcolor>
+						<width>810</width><align>left</align><font>List_Settings</font>
 						<label>$LOCALIZE[31801]</label>
 						<onclick>Skin.Reset($INFO[Skin.String(SelectedHomeWidget)].Title)</onclick>
 					</control>
@@ -686,7 +673,6 @@
                         <width>810</width>
                         <align>left</align>
                         <label>$LOCALIZE[10508]</label>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
 						<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,Weather)</onclick>
 						<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,)</onclick>
@@ -709,7 +695,6 @@
                         <width>810</width>
                         <align>left</align>
                         <label>$LOCALIZE[31224]</label>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
 						<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,CustomTiles)</onclick>
 						<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Tile)</onclick>
@@ -734,7 +719,6 @@
                         <align>left</align>
 						<label>$LOCALIZE[573]:</label>
 						<label2> $VAR[CustomHomeWidgetPath]</label2>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
                         <onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Custom.Path)</onclick>
 					</control>
@@ -744,7 +728,6 @@
                         <align>left</align>
 						<label>$LOCALIZE[21899]:</label>
 						<label2>$VAR[CustomHomeWidgetLabel]</label2>
-                        <focusedcolor>Accent</focusedcolor>
 						<font>List_Settings</font>
                         <onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label)</onclick>
 					</control>

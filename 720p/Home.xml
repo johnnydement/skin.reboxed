@@ -104,7 +104,7 @@
     </control>
 	<include>BarClock</include>
 	<control type="group">
-		<visible>![Window.IsVisible(2003) | Window.IsVisible(DialogAddonInfo.xml) | Window.IsVisible(DialogMusicInfo.xml) | Window.IsVisible(favouritesbrowser)]</visible>
+		<visible>![Window.IsVisible(movieinformation) | Window.IsVisible(DialogAddonInfo.xml) | Window.IsVisible(DialogMusicInfo.xml) | Window.IsVisible(favouritesbrowser)]</visible>
 	<control type="group"><visible>!String.IsEqual(Window(home).Property(BoxTrailer),1)</visible><include>NowPlayingControls</include></control>
 	</control>	  
 	<!--Group SubMenus / Widgets / Side Menu -->
@@ -119,10 +119,10 @@
 		<!-- This Control defines the Group of elements conforming the SubMenus and Widgets-->
 		<control type="group">
 		
-			<animation type="TYPE" condition="Window.IsVisible(2003) | Window.IsVisible(DialogAddonInfo.xml) | Window.IsVisible(DialogMusicInfo.xml) | Window.IsVisible(DialogAddonSettings.xml)  | Window.IsVisible(DialogPVRInfo.xml) | Window.IsVisible(DialogPVRChannelGuide.xml) | Window.IsVisible(script-script.extendedinfo-DialogVideoInfo.xml)" reversible="false">
+			<animation type="TYPE" condition="Window.IsVisible(movieinformation) | Window.IsVisible(DialogAddonInfo.xml) | Window.IsVisible(DialogMusicInfo.xml) | Window.IsVisible(DialogAddonSettings.xml)  | Window.IsVisible(DialogPVRInfo.xml) | Window.IsVisible(DialogPVRChannelGuide.xml) | Window.IsVisible(script-script.extendedinfo-DialogVideoInfo.xml)" reversible="false">
                 <effect type="slide" end="-1500,0" time="200" />
             </animation>
-            <animation type="TYPE" condition="!Window.IsVisible(2003) + !Window.IsVisible(DialogAddonInfo.xml) + !Window.IsVisible(DialogMusicInfo.xml) + !Window.IsVisible(DialogAddonSettings.xml) + !Window.IsVisible(DialogPVRInfo.xml) + !Window.IsVisible(DialogPVRChannelGuide.xml) + !Window.IsVisible(script-script.extendedinfo-DialogVideoInfo.xml)" reversible="false">
+            <animation type="TYPE" condition="!Window.IsVisible(movieinformation) + !Window.IsVisible(DialogAddonInfo.xml) + !Window.IsVisible(DialogMusicInfo.xml) + !Window.IsVisible(DialogAddonSettings.xml) + !Window.IsVisible(DialogPVRInfo.xml) + !Window.IsVisible(DialogPVRChannelGuide.xml) + !Window.IsVisible(script-script.extendedinfo-DialogVideoInfo.xml)" reversible="false">
                 <effect type="slide" start="-1500,0" time="200" />
             </animation>
 		
@@ -312,7 +312,6 @@
                         <left>5</left>
 						<top>5</top>
 						<width>145</width>
-						<height>45</height>
 						<aligny>top</aligny>
 						<font>WeatherDay</font>
 						<align>center</align>
@@ -370,7 +369,6 @@
                         <left>5</left>
 						<top>5</top>
 						<width>145</width>
-						<height>45</height>
 						<aligny>top</aligny>
 						<font>WeatherDay</font>
 						<align>center</align>
@@ -448,7 +446,6 @@
                         <left>5</left>
 						<top>5</top>
 						<width>145</width>
-						<height>45</height>
 						<aligny>top</aligny>
 						<font>WeatherDay</font>
 						<align>center</align>
@@ -506,7 +503,6 @@
                         <left>5</left>
 						<top>5</top>
 						<width>145</width>
-						<height>45</height>
 						<aligny>top</aligny>
 						<font>WeatherDay</font>
 						<align>center</align>
@@ -643,7 +639,6 @@
 							<label>$INFO[MusicPlayer.Artist]</label>
 							<scroll>true</scroll>
 							<font>Music_Vis_Title</font>
-							<align>left</align>
 							<shadowcolor>black</shadowcolor>
 						</control>
 						 <!-- Album & Year -->
@@ -654,7 +649,6 @@
 							<label>$INFO[MusicPlayer.Album] [COLOR Accent]$INFO[MusicPlayer.Year][/COLOR]</label>
 							<scroll>true</scroll>
 							<font>Music_Vis_Title2</font>
-							<align>left</align>
 							<shadowcolor>black</shadowcolor>
 						</control>
 						<!-- Track Nr & Title -->
@@ -665,7 +659,6 @@
 							<label>[COLOR Accent]$INFO[MusicPlayer.TrackNumber][/COLOR] $INFO[MusicPlayer.Title]</label>
 							<scroll>true</scroll>
 							<font>Music_Vis_Title3</font>
-							<align>left</align>
 							<shadowcolor>black</shadowcolor>
 						</control>
 						<!-- Track Rating -->
@@ -704,7 +697,6 @@
 					<height>30</height>
 					<width>800</width>
 					<font>Panel_Hint</font>
-					<align>left</align>
 					<shadowcolor>black</shadowcolor>
 					<visible>VideoPlayer.Content(episodes)</visible>
 				</control>
@@ -715,7 +707,6 @@
 					<height>30</height>
 					<width>800</width>
 					<font>Panel_Hint</font>
-					<align>left</align>
 					<shadowcolor>black</shadowcolor>
 					<visible>VideoPlayer.Content(musicvideos)</visible>
 				</control>	
@@ -726,7 +717,6 @@
 					<height>30</height>
 					<width>800</width>
 					<font>Panel_Hint</font>
-					<align>left</align>
 					<shadowcolor>black</shadowcolor>
 					<visible>Player.HasAudio</visible>
 				</control>
@@ -737,7 +727,6 @@
 					<height>30</height>
 					<width>800</width>
 					<font>Panel_Hint</font>
-					<align>left</align>
 					<shadowcolor>black</shadowcolor>
 					<visible>VideoPlayer.Content(movies)</visible>
 				</control>				
@@ -840,9 +829,8 @@
 		<animation effect="slide" start="-55" end="0" time="200" delay="100" condition="!Window.IsVisible(favouritesbrowser)" reversible="false">conditional</animation>
 		<control type="group">
 			<animation effect="slide" start="-55" end="0" time="200" delay="300">Visible</animation>
-			<visible>!Skin.HasSetting(showHomeHiddenMenu) + !Window.IsVisible(2003) + !Window.IsVisible(DialogAddonInfo.xml) + !Window.IsVisible(DialogMusicInfo.xml) + !Window.IsVisible(DialogAddonSettings.xml) + !Window.IsVisible(DialogPVRInfo.xml) + !Window.IsVisible(DialogPVRChannelGuide.xml)</visible>
+			<visible>!Skin.HasSetting(showHomeHiddenMenu) + !Window.IsVisible(movieinformation) + !Window.IsVisible(DialogAddonInfo.xml) + !Window.IsVisible(DialogMusicInfo.xml) + !Window.IsVisible(DialogAddonSettings.xml) + !Window.IsVisible(DialogPVRInfo.xml) + !Window.IsVisible(DialogPVRChannelGuide.xml)</visible>
 			<control type="button" id="6789">
-				<left>0</left>
 				<top>400</top>
 				<width>50</width>
 				<height>95</height>
@@ -867,9 +855,8 @@
 		</control>
 		<control type="group">
 			<animation effect="slide" start="-55" end="0" time="200" delay="300">Visible</animation>
-			<visible>Skin.HasSetting(showHomeHiddenMenu)+ !Window.IsVisible(2003) + !Window.IsVisible(DialogAddonInfo.xml) + !Window.IsVisible(DialogMusicInfo.xml) + !Window.IsVisible(DialogAddonSettings.xml) + !Window.IsVisible(DialogPVRInfo.xml) + !Window.IsVisible(DialogPVRChannelGuide.xml)</visible>
+			<visible>Skin.HasSetting(showHomeHiddenMenu)+ !Window.IsVisible(movieinformation) + !Window.IsVisible(DialogAddonInfo.xml) + !Window.IsVisible(DialogMusicInfo.xml) + !Window.IsVisible(DialogAddonSettings.xml) + !Window.IsVisible(DialogPVRInfo.xml) + !Window.IsVisible(DialogPVRChannelGuide.xml)</visible>
 			<control type="button" id="9876">
-				<left>0</left>
 				<top>400</top>
 				<width>50</width>
 				<height>95</height>
@@ -937,10 +924,10 @@
 		</animation>		
 		
 		
-	   <animation type="TYPE" condition="Window.IsVisible(2003)| Window.IsVisible(DialogAddonInfo.xml) | Window.IsVisible(DialogMusicInfo.xml) | Window.IsVisible(DialogAddonSettings.xml) | Window.IsVisible(DialogPVRInfo.xml) | Window.IsVisible(DialogPVRChannelGuide.xml)" reversible="false">
+	   <animation type="TYPE" condition="Window.IsVisible(movieinformation)| Window.IsVisible(DialogAddonInfo.xml) | Window.IsVisible(DialogMusicInfo.xml) | Window.IsVisible(DialogAddonSettings.xml) | Window.IsVisible(DialogPVRInfo.xml) | Window.IsVisible(DialogPVRChannelGuide.xml)" reversible="false">
                 <effect type="slide" end="-1500,0" time="200" />
             </animation>
-		<animation type="TYPE" condition="!Window.IsVisible(2003) + !Window.IsVisible(DialogAddonInfo.xml) + !Window.IsVisible(DialogMusicInfo.xml) + !Window.IsVisible(DialogAddonSettings.xml) + !Window.IsVisible(DialogPVRInfo.xml) + !Window.IsVisible(DialogPVRChannelGuide.xml)" reversible="false">
+		<animation type="TYPE" condition="!Window.IsVisible(movieinformation) + !Window.IsVisible(DialogAddonInfo.xml) + !Window.IsVisible(DialogMusicInfo.xml) + !Window.IsVisible(DialogAddonSettings.xml) + !Window.IsVisible(DialogPVRInfo.xml) + !Window.IsVisible(DialogPVRChannelGuide.xml)" reversible="false">
 			<effect type="slide" start="-1500,0" time="200" />
 		</animation>
 		

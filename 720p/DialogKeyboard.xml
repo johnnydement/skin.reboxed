@@ -35,9 +35,7 @@
 				<left>222</left>
 				<width>835</width>
 				<height>50</height>
-   				<aligny>center</aligny>
 				<align>center</align>
-				<textcolor>White</textcolor>
 				<font>Panel_Description_Title</font>
 			</control>
 		   
@@ -49,9 +47,7 @@
 				<left>222</left>
 				<width>835</width>
 				<height>50</height>
-   				<aligny>center</aligny>
 				<align>center</align>
-				<textcolor>White</textcolor>
 				<font>List_Settings</font>
 			</control>
 			<control type="group">
@@ -112,8 +108,6 @@
 						<height>50</height>
 						<include>BtnNoFocus</include>
 						<include>BtnFocus</include>						
-						<align>center</align>
-						<aligny>center</aligny>
 						<font>List_Settings</font>
 						<focusedcolor>black</focusedcolor>
 					</control>
@@ -280,8 +274,6 @@
 						<radioposy>5</radioposy>
 						<radiowidth>20</radiowidth>
 						<radioheight>20</radioheight>
-						<align>center</align>
-						<aligny>center</aligny>
 						<font>List_Settings</font>
 						<focusedcolor>black</focusedcolor>
 					</control>		
@@ -448,8 +440,6 @@
 						<radioposy>5</radioposy>
 						<radiowidth>20</radiowidth>
 						<radioheight>20</radioheight>
-						<align>center</align>
-						<aligny>center</aligny>
 						<font>List_Settings</font>
 						<focusedcolor>black</focusedcolor>
 					</control>
@@ -613,8 +603,6 @@
 						<height>50</height>
 						<include>BtnNoFocus</include>
 						<include>BtnFocus</include>						
-						<align>center</align>
-						<aligny>center</aligny>
 						<font>List_Settings</font>
 						<focusedcolor>black</focusedcolor>
 					</control>
@@ -630,8 +618,6 @@
 						<radioposy>5</radioposy>
 						<radiowidth>20</radiowidth>
 						<radioheight>20</radioheight>
-						<align>center</align>
-						<aligny>center</aligny>
 						<font>List_Settings</font>
 						<focusedcolor>black</focusedcolor>
 					</control>
@@ -795,8 +781,6 @@
 						<include>BtnFocus</include>
 						<label>222</label>
 						<font>List_Settings</font>
-						<align>center</align>
-						<aligny>center</aligny>
 						<onup>8</onup>
 						<ondown>noop</ondown>
 						<focusedcolor>black</focusedcolor>
@@ -809,8 +793,6 @@
 						<height>50</height>
 						<include>BtnNoFocus</include>
 						<include>BtnFocus</include>
-						<align>center</align>
-						<aligny>center</aligny>
 						<font>List_Settings</font>
 						<focusedcolor>black</focusedcolor>
 						<onup>160</onup>
@@ -826,16 +808,12 @@
 						<height>50</height>
 						<include>BtnNoFocus</include>
 						<include>BtnFocus</include>
-						<align>center</align>
-						<aligny>center</aligny>
 						<font>List_Settings</font>
 						<focusedcolor>black</focusedcolor>
 					</control>	
 					<control type="button" id="305">
 						<description>previous button</description>
 						<label>&lt;</label>
-						<align>center</align>
-						<aligny>center</aligny>
 						<width>50</width>
 						<height>50</height>
 						<include>BtnNoFocus</include>
@@ -848,8 +826,6 @@
 					<control type="button" id="306">
 						<description>next button</description>
 						<label>&gt;</label>
-						<align>center</align>
-						<aligny>center</aligny>
 						<width>50</width>
 						<height>50</height>
 						<include>BtnNoFocus</include>
@@ -867,8 +843,6 @@
 						<include>BtnFocus</include>
 						<label>20177</label>
 						<font>List_Settings</font>
-						<align>center</align>
-						<aligny>center</aligny>
 						<onup>168</onup>
 						<ondown>108</ondown>
 						<focusedcolor>black</focusedcolor>
