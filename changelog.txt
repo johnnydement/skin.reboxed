@@ -1,3 +1,6 @@
+[B]7.0.1[/B]
+- Game folders on Kodi 22 for Android: box art, widgets and windows no longer turn empty once Kodi clears its image cache (Kodi reports a .tbn thumbnail that does not exist; the skin now uses the .art images instead)
+
 [B]7.0.0 - ReBOXed[/B]
 BOX was my skin of choice years ago, and for many Kodi versions I dreamed of its return. Since it seems that will not happen, I decided to make my own version and, while I was at it, to finish it to my taste.
 ReBOXed, by Johnnydement (https://github.com/Johnnydement), is a renewal of BOX by DjCisco. Many thanks to him for the original idea, design and development.
