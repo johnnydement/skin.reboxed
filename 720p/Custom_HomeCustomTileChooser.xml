@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?> <!-- kdk-ignore: ids; window id inherited from BOX, kept so saved shortcuts and other add-ons that open it by number still work -->
 <window type="dialog" id="7777">
 	<!-- Renewed: tile types are resolved at skin load; reload when leaving customization -->
 	<onunload>SetProperty(BoxTilesDirty,1,home)</onunload>

@@ -45,7 +45,7 @@
                 <onright>5901</onright>
                 <onleft>9000</onleft>
 				<onleft>Skin.ToggleSetting(showViewOptions)</onleft>
-                <viewtype label="List+Cover">Music Videos List View</viewtype>
+                <viewtype label="31076">Music Videos List View</viewtype>
                 <orientation>vertical</orientation>
                 <pagecontrol>5901</pagecontrol>
                 <visible>$EXP[isMusicVideoList]</visible>

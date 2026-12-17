@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <window id="115">
+	<!-- kdk-ignore-file: labels; FFx2, RWx8 and the like are playback speed readouts, the same in every language -->
     <defaultcontrol always="true">901</defaultcontrol>
     <!-- Renewed: Player.HasPerformedSeek(3) keeps the bar on view after a jump (Player.DisplayAfterSeek is always false in Kodi 19+, so the bar only showed while seeking) -->
      

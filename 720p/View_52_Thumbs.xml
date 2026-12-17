@@ -40,7 +40,7 @@
                 <onup>noop</onup>
                 <ondown>noop</ondown>
                 <pagecontrol>60</pagecontrol>
-                <viewtype label="Thumbs">Thumbs</viewtype>
+                <viewtype label="31068">Thumbs</viewtype>
                 <scrolltime>200</scrolltime>
                 <itemlayout width="240" height="160">
 					<control type="image">

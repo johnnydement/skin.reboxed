@@ -635,7 +635,7 @@
 					<onclick>Skin.ToggleSetting(VideoCast)</onclick>
 					<visible>!String.IsEqual(ListItem.DBType,musicvideo) + Skin.HasSetting(VideoCast)</visible>
 				</control>					
-				<control type="image"><description>gap</description><width>130</width><height>5</height><texture /><visible>!$EXP[InfoButtonsCompact]</visible></control>
+				<control type="image"><description>gap</description><width>130</width><height>5</height><visible>!$EXP[InfoButtonsCompact]</visible></control>
 				<control type="button" id="8">
                     <description>Play</description>
                     <label>208</label>
@@ -643,7 +643,7 @@
 					<textoffsetx>10</textoffsetx>
 					<font>Panel_Hint</font>
                 </control>
-				 <control type="image"><description>gap</description><width>130</width><height>5</height><texture /><visible>Control.IsEnabled(9) + !$EXP[InfoButtonsCompact]</visible></control>
+				 <control type="image"><description>gap</description><width>130</width><height>5</height><visible>Control.IsEnabled(9) + !$EXP[InfoButtonsCompact]</visible></control>
 				<control type="button" id="9">
                     <description>Resume</description>
                     <label>13404</label>
@@ -653,7 +653,7 @@
 					<textoffsetx>10</textoffsetx>
 					<font>Panel_Hint</font>
                 </control>
-				<control type="image"><description>gap</description><width>130</width><height>5</height><texture /><visible>String.IsEqual(ListItem.DBType,movie) + !$EXP[InfoButtonsCompact]</visible></control>
+				<control type="image"><description>gap</description><width>130</width><height>5</height><visible>String.IsEqual(ListItem.DBType,movie) + !$EXP[InfoButtonsCompact]</visible></control>
 				<control type="button" id="11">
                     <description>Trailer</description>
                     <label>$LOCALIZE[20410]</label>
@@ -663,7 +663,7 @@
                     <visible>String.IsEqual(ListItem.DBType,movie)</visible>
                 </control>
 				<!-- Renewed: Kodi 21 video versions and extras, only when the movie has them; the 5 px gaps are images, so the buttons can close up when the list is long (InfoButtonsCompact) -->
-				<control type="image"><description>gap</description><width>130</width><height>5</height><texture /><visible>String.IsEqual(ListItem.DBType,movie) + ListItem.HasVideoVersions + !$EXP[InfoButtonsCompact]</visible></control>
+				<control type="image"><description>gap</description><width>130</width><height>5</height><visible>String.IsEqual(ListItem.DBType,movie) + ListItem.HasVideoVersions + !$EXP[InfoButtonsCompact]</visible></control>
 				<control type="button" id="14">
 					<description>Versions</description>
 					<label>$LOCALIZE[40000]</label>
@@ -672,7 +672,7 @@
 					<font>Panel_Hint</font>
 					<visible>String.IsEqual(ListItem.DBType,movie) + ListItem.HasVideoVersions</visible>
 				</control>
-				<control type="image"><description>gap</description><width>130</width><height>5</height><texture /><visible>String.IsEqual(ListItem.DBType,movie) + ListItem.HasVideoExtras + !$EXP[InfoButtonsCompact]</visible></control>
+				<control type="image"><description>gap</description><width>130</width><height>5</height><visible>String.IsEqual(ListItem.DBType,movie) + ListItem.HasVideoExtras + !$EXP[InfoButtonsCompact]</visible></control>
 				<control type="button" id="15">
 					<description>Extras</description>
 					<label>$LOCALIZE[40211]</label>
@@ -681,7 +681,7 @@
 					<font>Panel_Hint</font>
 					<visible>String.IsEqual(ListItem.DBType,movie) + ListItem.HasVideoExtras</visible>
 				</control>
-                <control type="image"><description>gap</description><width>130</width><height>5</height><texture /><visible>!$EXP[InfoButtonsCompact]</visible></control>
+                <control type="image"><description>gap</description><width>130</width><height>5</height><visible>!$EXP[InfoButtonsCompact]</visible></control>
 				<control type="button" id="6">
                     <description>Refresh</description>
                     <label>184</label>
@@ -689,7 +689,7 @@
 					<textoffsetx>10</textoffsetx>
 					<font>Panel_Hint</font>
                 </control>
-                <control type="image"><description>gap</description><width>130</width><height>5</height><texture /><visible>!$EXP[InfoButtonsCompact]</visible></control>
+                <control type="image"><description>gap</description><width>130</width><height>5</height><visible>!$EXP[InfoButtonsCompact]</visible></control>
 				<control type="button" id="10">
                     <description>Poster</description>
                     <label>$LOCALIZE[31724]</label>
@@ -697,7 +697,7 @@
 					<textoffsetx>10</textoffsetx>
 					<font>Panel_Hint</font>
                 </control>
-				<control type="image"><description>gap</description><width>130</width><height>5</height><texture /><visible>!$EXP[InfoButtonsCompact]</visible></control>
+				<control type="image"><description>gap</description><width>130</width><height>5</height><visible>!$EXP[InfoButtonsCompact]</visible></control>
 				<control type="button" id="7">
 					<description>Rating</description>
 						<textoffsetx>5</textoffsetx>
@@ -705,7 +705,7 @@
 						<label>$LOCALIZE[31988]</label>
 						<font>Panel_Hint</font>
 				</control>
-				<control type="image"><description>gap</description><width>130</width><height>5</height><texture /><visible>system.hasaddon(script.extendedinfo) + String.IsEqual(ListItem.DBType,movie) + !$EXP[InfoButtonsCompact]</visible></control>
+				<control type="image"><description>gap</description><width>130</width><height>5</height><visible>system.hasaddon(script.extendedinfo) + String.IsEqual(ListItem.DBType,movie) + !$EXP[InfoButtonsCompact]</visible></control>
 				<control type="button" id="72">
 					<description>Extend Info</description>
 					<width>130</width>

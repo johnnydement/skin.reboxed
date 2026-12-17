@@ -29,7 +29,7 @@
             </control>
             <!-- This Control defines the album list-->
 			<control type="list" id="508">
-                <viewtype label="List Info">Album List</viewtype>
+                <viewtype label="31064">Album List</viewtype>
                 <left>370</left>
                 <top>290</top>
                 <width>890</width>

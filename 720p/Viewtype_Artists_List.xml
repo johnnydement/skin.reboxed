@@ -53,7 +53,7 @@
                 <onup>564</onup>
                 <ondown>564</ondown>
                 <pagecontrol>5641</pagecontrol>
-                <viewtype label="List">List</viewtype>
+                <viewtype label="535">List</viewtype>
 				<!-- This Control defines the unfocused wide item layout-->
 				<itemlayout height="45" width="890">
                 <control type="label">

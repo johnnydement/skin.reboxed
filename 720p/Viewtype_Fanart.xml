@@ -33,7 +33,7 @@
 				<movement>6</movement>
 				<focusposition>6</focusposition>
                 <pagecontrol>5271</pagecontrol>
-                <viewtype label="Fanart">Fanart</viewtype>
+                <viewtype label="31069">Fanart</viewtype>
                 <scrolltime>200</scrolltime>
           		<itemlayout width="1000" height="50">
                     <control type="label">

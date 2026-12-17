@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?> <!-- kdk-ignore: ids; window id inherited from BOX, kept so saved shortcuts and other add-ons that open it by number still work -->
 <window type="dialog" id="3333">
 	<!-- Renewed: home menus are built at skin load; reload when leaving if menus were enabled/disabled -->
 	<onunload condition="!String.IsEmpty(Window(home).Property(BoxTilesDirty))">AlarmClock(boxtilesreload,ReloadSkin(),00:01,silent)</onunload>

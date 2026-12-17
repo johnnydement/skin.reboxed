@@ -1580,6 +1580,7 @@
 	<!-- Renewed: game collections of Advanced Kodi Launcher; its games bring their own box art (boxfront) and fanart -->
 	<item id="10">
 			<visible>System.HasAddon(plugin.program.akl)</visible>
+		<!-- kdk-ignore: labels; add-on name (Advanced Kodi Launcher), not translated -->
 		<label>AKL</label>
 		<label2>$LOCALIZE[1036]</label2>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,UserPathWidgetA)</onclick>
@@ -1590,6 +1591,7 @@
 	 </item>
 	<item id="11">
 			<visible>System.HasAddon(plugin.program.akl)</visible>
+		<!-- kdk-ignore: labels; add-on name (Advanced Kodi Launcher), not translated -->
 		<label>AKL</label>
 		<label2>$LOCALIZE[31803]</label2>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,UserPathWidgetA)</onclick>
@@ -1600,6 +1602,7 @@
 	 </item>
 	<item id="12">
 			<visible>System.HasAddon(plugin.program.akl)</visible>
+		<!-- kdk-ignore: labels; add-on name (Advanced Kodi Launcher), not translated -->
 		<label>AKL</label>
 		<label2>$LOCALIZE[31804]</label2>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,UserPathWidgetA)</onclick>

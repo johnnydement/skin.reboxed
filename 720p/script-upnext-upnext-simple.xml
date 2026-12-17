@@ -11,11 +11,11 @@
 			<!-- A band at the top of the video -->
 			<control type="image"><width>1280</width><height>75</height><texture>other_textures/black-back.png</texture></control>
 			<control type="label">
-				<left>50</left><width>560</width><height>75</height><aligny>center</aligny><font>Panel_Description_Header</font>
+				<left>50</left><width>560</width><height>75</height><font>Panel_Description_Header</font>
 				<label>[COLOR Accent]$LOCALIZE[31925][/COLOR]  $INFO[Window.Property(tvshowtitle)]$INFO[Window.Property(season),  ·  ,]$INFO[Window.Property(episode),x,]</label>
 			</control>
 			<control type="label">
-				<left>610</left><width>110</width><height>75</height><aligny>center</aligny><align>right</align><font>Panel_Description_Title</font>
+				<left>610</left><width>110</width><height>75</height><align>right</align><font>Panel_Description_Title</font>
 				<label>$INFO[Window.Property(remaining_time)]</label>
 			</control>
 			<control type="grouplist">

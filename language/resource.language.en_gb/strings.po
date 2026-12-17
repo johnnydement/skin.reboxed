@@ -869,4 +869,64 @@ msgctxt "#31062"
 msgid "Right"
 msgstr ""
 
+msgctxt "#31064"
+msgid "List Info"
+msgstr ""
+
+msgctxt "#31065"
+msgid "Thumb"
+msgstr ""
+
+msgctxt "#31066"
+msgid "Thumb Info"
+msgstr ""
+
+msgctxt "#31067"
+msgid "Thumb2"
+msgstr ""
+
+msgctxt "#31068"
+msgid "Thumbs"
+msgstr ""
+
+msgctxt "#31069"
+msgid "Fanart"
+msgstr ""
+
+msgctxt "#31070"
+msgid "Fanart Logo"
+msgstr ""
+
+msgctxt "#31071"
+msgid "Banner"
+msgstr ""
+
+msgctxt "#31072"
+msgid "Banner List"
+msgstr ""
+
+msgctxt "#31073"
+msgid "Panel"
+msgstr ""
+
+msgctxt "#31074"
+msgid "Panel Wide"
+msgstr ""
+
+msgctxt "#31075"
+msgid "List Pics"
+msgstr ""
+
+msgctxt "#31076"
+msgid "List+Cover"
+msgstr ""
+
+msgctxt "#31077"
+msgid "List+Movies"
+msgstr ""
+
+msgctxt "#31078"
+msgid "List+Thumb"
+msgstr ""
+
 # --- end BOX renewed ---

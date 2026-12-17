@@ -20,7 +20,7 @@
 			
 				<!-- This Control defines the Albums Panel-->
 				<control type="panel" id="521">
-					<viewtype label="Thumb">icon</viewtype>
+					<viewtype label="31065">icon</viewtype>
 					<left>370</left>
 					<top>290</top>
 					<width>880</width>

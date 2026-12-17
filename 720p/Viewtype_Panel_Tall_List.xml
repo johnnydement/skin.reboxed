@@ -37,7 +37,7 @@
 			</control>
 			
 			<control type="list" id="523">
-				<viewtype label="List">List</viewtype>
+				<viewtype label="535">List</viewtype>
 				<left>270</left>
 				<top>290</top>
 				<width>990</width>

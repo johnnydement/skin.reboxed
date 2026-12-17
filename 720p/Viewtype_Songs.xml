@@ -45,7 +45,7 @@
 						
 			<!-- This Control displays the list of songs-->
             <control type="list" id="503">
-                <viewtype label="List">Song View</viewtype>
+                <viewtype label="535">Song View</viewtype>
 				<left>370</left>
                 <top>290</top>
                 <width>890</width>

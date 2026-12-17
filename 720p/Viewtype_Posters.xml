@@ -23,7 +23,7 @@
                 <effect type="fade" time="300" />
             </animation>
 		    <control type="wraplist" id="532">
-                <viewtype label="Poster">Posters View</viewtype>
+                <viewtype label="31300">Posters View</viewtype>
                 <include>PanelCoordinates</include>
                 <width>1230</width>
                 <height>315</height>

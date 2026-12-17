@@ -858,4 +858,64 @@ msgctxt "#31062"
 msgid "Right"
 msgstr "A la dreta"
 
+msgctxt "#31064"
+msgid "List Info"
+msgstr "Llista + info"
+
+msgctxt "#31065"
+msgid "Thumb"
+msgstr "Miniatura"
+
+msgctxt "#31066"
+msgid "Thumb Info"
+msgstr "Miniatura + info"
+
+msgctxt "#31067"
+msgid "Thumb2"
+msgstr "Miniatura 2"
+
+msgctxt "#31068"
+msgid "Thumbs"
+msgstr "Miniatures"
+
+msgctxt "#31069"
+msgid "Fanart"
+msgstr "Fanart"
+
+msgctxt "#31070"
+msgid "Fanart Logo"
+msgstr "Fanart amb logotip"
+
+msgctxt "#31071"
+msgid "Banner"
+msgstr "Bàner"
+
+msgctxt "#31072"
+msgid "Banner List"
+msgstr "Llista de bàners"
+
+msgctxt "#31073"
+msgid "Panel"
+msgstr "Panell"
+
+msgctxt "#31074"
+msgid "Panel Wide"
+msgstr "Panell ample"
+
+msgctxt "#31075"
+msgid "List Pics"
+msgstr "Llista d'imatges"
+
+msgctxt "#31076"
+msgid "List+Cover"
+msgstr "Llista + caràtula"
+
+msgctxt "#31077"
+msgid "List+Movies"
+msgstr "Llista + pel·lícules"
+
+msgctxt "#31078"
+msgid "List+Thumb"
+msgstr "Llista + miniatura"
+
 # --- end BOX renewed ---

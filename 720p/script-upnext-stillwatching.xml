@@ -35,7 +35,7 @@
 				<top>60</top>
 				<control type="image"><width>744</width><height>230</height><texture border="77" colordiffuse="$VAR[TileBgColor]">$VAR[ArtFrameFill]</texture></control>
 				<control type="label">
-					<left>15</left><top>5</top><width>714</width><height>45</height><font>Panel_Description_Title</font>
+					<left>15</left><top>5</top><width>714</width><font>Panel_Description_Title</font>
 					<label>$INFO[Window.Property(tvshowtitle)]</label>
 				</control>
 				<control type="label">
@@ -58,7 +58,7 @@
 				<top>60</top>
 				<control type="image"><width>260</width><height>230</height><texture border="77" colordiffuse="$VAR[TileBgColor]">$VAR[ArtFrameFill]</texture></control>
 				<control type="label">
-					<top>5</top><width>260</width><height>80</height><align>center</align><aligny>center</aligny><font>Clock</font>
+					<top>5</top><width>260</width><height>80</height><align>center</align><font>Clock</font>
 					<label>$INFO[Window.Property(remaining_time)]</label>
 				</control>
 				<control type="progress" id="3014"><left>20</left><top>88</top><width>220</width><height>5</height><reveal>true</reveal><texturebg>progressnotification.png</texturebg><midtexture>progresslime.png</midtexture></control>

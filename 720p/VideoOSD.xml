@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <window id="2901">
     <defaultcontrol always="true">14</defaultcontrol>
-    <controls>
-
         <animation type="WindowOpen">
             <effect type="fade" start="0" end="100" time="200" />
         </animation>
@@ -15,6 +13,8 @@
         <animation type="Hidden">
             <effect type="fade" start="100" end="0" time="200" />
         </animation>
+
+    <controls>
         <control type="group">
             <visible>!Window.IsVisible(sliderdialog)</visible>
 			<animation effect="fade" start="100" end="0" time="300" condition="Window.IsVisible(osdvideosettings) | Window.IsVisible(osdaudiosettings) | Window.IsVisible(osdsubtitlesettings) | Window.IsVisible(videobookmarks) | Window.IsVisible(subtitlesearch) | Window.IsActive(pvrchannelguide)">conditional</animation>

@@ -28,7 +28,7 @@
 				<fadetime>200</fadetime>
 			</control>
 			<control type="list" id="563">
-				<viewtype label="List Info">List Info</viewtype>
+				<viewtype label="31064">List Info</viewtype>
 				<left>270</left>
 				<top>290</top>
 				<width>520</width>

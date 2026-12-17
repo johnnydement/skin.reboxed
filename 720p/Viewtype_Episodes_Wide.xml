@@ -80,7 +80,7 @@
                 <onright>5341</onright>
 		        <onleft>9000</onleft>
 				<onleft>Skin.ToggleSetting(showViewOptions)</onleft>
-                <viewtype label="Thumb">Episodes View</viewtype>
+                <viewtype label="31065">Episodes View</viewtype>
                 <orientation>vertical</orientation>
                 <pagecontrol>5341</pagecontrol>
                 <visible>$EXP[isEpisodeList]</visible>

@@ -19,7 +19,7 @@
 				<control type="image"><left>2</left><top>2</top><width>46</width><height>41</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>33FFFFFF</colordiffuse>
 				</control>
 				<control type="image"><left>14</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>50</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>50</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>Accent</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</itemlayout>
 			<focusedlayout width="50" height="45">
@@ -28,7 +28,7 @@
 				</control>
 				<control type="image"><left>2</left><top>2</top><width>46</width><height>41</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>33FFFFFF</colordiffuse><visible>!Control.HasFocus(401)</visible></control>
 				<control type="image"><left>14</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>50</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>50</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>FFFFFFFF</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</focusedlayout>
 			<content>
@@ -101,7 +101,7 @@
 				<control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/checker.png</texture><visible>String.IsEmpty(ListItem.Label)</visible></control>
 				<control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>$INFO[ListItem.Property(value)]</colordiffuse><visible>String.IsEmpty(ListItem.Label)</visible></control>
 				<control type="image"><left>14</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>50</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>50</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>Accent</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</itemlayout>
 			<focusedlayout width="50" height="45">
@@ -112,7 +112,7 @@
 				<control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/checker.png</texture><visible>String.IsEmpty(ListItem.Label)</visible></control>
 				<control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>$INFO[ListItem.Property(value)]</colordiffuse><visible>String.IsEmpty(ListItem.Label)</visible></control>
 				<control type="image"><left>14</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>50</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>50</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>FFFFFFFF</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</focusedlayout>
 			<content>
@@ -173,7 +173,7 @@
 				<control type="image"><left>2</left><top>2</top><width>112</width><height>41</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>33FFFFFF</colordiffuse>
 				</control>
 				<control type="image"><left>47</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>116</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>116</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>92</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>Accent</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</itemlayout>
 			<focusedlayout width="116" height="45">
@@ -182,7 +182,7 @@
 				</control>
 				<control type="image"><left>2</left><top>2</top><width>112</width><height>41</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>33FFFFFF</colordiffuse><visible>!Control.HasFocus(404)</visible></control>
 				<control type="image"><left>47</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>116</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>116</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>92</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>FFFFFFFF</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</focusedlayout>
 			<content>
@@ -220,7 +220,7 @@
 				<control type="image"><left>2</left><top>2</top><width>171</width><height>41</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>33FFFFFF</colordiffuse>
 				</control>
 				<control type="image"><left>76</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>175</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>175</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>151</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>Accent</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</itemlayout>
 			<focusedlayout width="175" height="45">
@@ -229,7 +229,7 @@
 				</control>
 				<control type="image"><left>2</left><top>2</top><width>171</width><height>41</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>33FFFFFF</colordiffuse><visible>!Control.HasFocus(405)</visible></control>
 				<control type="image"><left>76</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>175</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>175</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>151</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>FFFFFFFF</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</focusedlayout>
 			<content>
@@ -299,7 +299,7 @@
 				<control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/checker.png</texture><visible>String.IsEmpty(ListItem.Label)</visible></control>
 				<control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>$INFO[ListItem.Property(value)]</colordiffuse><visible>String.IsEmpty(ListItem.Label)</visible></control>
 				<control type="image"><left>14</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>50</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>50</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>Accent</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</itemlayout>
 			<focusedlayout width="50" height="45">
@@ -310,7 +310,7 @@
 				<control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/checker.png</texture><visible>String.IsEmpty(ListItem.Label)</visible></control>
 				<control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>$INFO[ListItem.Property(value)]</colordiffuse><visible>String.IsEmpty(ListItem.Label)</visible></control>
 				<control type="image"><left>14</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>50</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>50</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>FFFFFFFF</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</focusedlayout>
 			<content>
@@ -371,7 +371,7 @@
 				<control type="image"><left>2</left><top>2</top><width>46</width><height>41</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>33FFFFFF</colordiffuse>
 				</control>
 				<control type="image"><left>14</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>50</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>50</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>Accent</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</itemlayout>
 			<focusedlayout width="50" height="45">
@@ -380,7 +380,7 @@
 				</control>
 				<control type="image"><left>2</left><top>2</top><width>46</width><height>41</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>33FFFFFF</colordiffuse><visible>!Control.HasFocus(503)</visible></control>
 				<control type="image"><left>14</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>50</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>50</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>FFFFFFFF</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</focusedlayout>
 			<content>
@@ -434,7 +434,7 @@
 				<control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/checker.png</texture><visible>String.IsEmpty(ListItem.Label)</visible></control>
 				<control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>$INFO[ListItem.Property(value)]</colordiffuse><visible>String.IsEmpty(ListItem.Label)</visible></control>
 				<control type="image"><left>14</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>50</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>50</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>Accent</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</itemlayout>
 			<focusedlayout width="50" height="45">
@@ -445,7 +445,7 @@
 				<control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/checker.png</texture><visible>String.IsEmpty(ListItem.Label)</visible></control>
 				<control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>$INFO[ListItem.Property(value)]</colordiffuse><visible>String.IsEmpty(ListItem.Label)</visible></control>
 				<control type="image"><left>14</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>50</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>50</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>FFFFFFFF</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</focusedlayout>
 			<content>
@@ -506,7 +506,7 @@
 				<control type="image"><left>2</left><top>2</top><width>46</width><height>41</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>33FFFFFF</colordiffuse>
 				</control>
 				<control type="image"><left>14</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>50</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>50</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>Accent</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</itemlayout>
 			<focusedlayout width="50" height="45">
@@ -515,7 +515,7 @@
 				</control>
 				<control type="image"><left>2</left><top>2</top><width>46</width><height>41</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>33FFFFFF</colordiffuse><visible>!Control.HasFocus(506)</visible></control>
 				<control type="image"><left>14</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>50</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>50</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>FFFFFFFF</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</focusedlayout>
 			<content>
@@ -573,7 +573,7 @@
 				<control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/checker.png</texture><visible>String.IsEmpty(ListItem.Label)</visible></control>
 				<control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>$INFO[ListItem.Property(value)]</colordiffuse><visible>String.IsEmpty(ListItem.Label)</visible></control>
 				<control type="image"><left>14</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>50</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>50</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>Accent</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</itemlayout>
 			<focusedlayout width="50" height="45">
@@ -584,7 +584,7 @@
 				<control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/checker.png</texture><visible>String.IsEmpty(ListItem.Label)</visible></control>
 				<control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>$INFO[ListItem.Property(value)]</colordiffuse><visible>String.IsEmpty(ListItem.Label)</visible></control>
 				<control type="image"><left>14</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>50</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>50</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>FFFFFFFF</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</focusedlayout>
 			<content>
@@ -645,7 +645,7 @@
 				<control type="image"><left>2</left><top>2</top><width>46</width><height>41</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>33FFFFFF</colordiffuse>
 				</control>
 				<control type="image"><left>14</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>50</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>50</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>Accent</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</itemlayout>
 			<focusedlayout width="50" height="45">
@@ -654,7 +654,7 @@
 				</control>
 				<control type="image"><left>2</left><top>2</top><width>46</width><height>41</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>33FFFFFF</colordiffuse><visible>!Control.HasFocus(603)</visible></control>
 				<control type="image"><left>14</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>50</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>50</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>FFFFFFFF</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</focusedlayout>
 			<content>
@@ -708,7 +708,7 @@
 				<control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/checker.png</texture><visible>String.IsEmpty(ListItem.Label)</visible></control>
 				<control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>$INFO[ListItem.Property(value)]</colordiffuse><visible>String.IsEmpty(ListItem.Label)</visible></control>
 				<control type="image"><left>14</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>50</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>50</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>Accent</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</itemlayout>
 			<focusedlayout width="50" height="45">
@@ -719,7 +719,7 @@
 				<control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/checker.png</texture><visible>String.IsEmpty(ListItem.Label)</visible></control>
 				<control type="image"><left>9</left><top>8</top><width>32</width><height>29</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>$INFO[ListItem.Property(value)]</colordiffuse><visible>String.IsEmpty(ListItem.Label)</visible></control>
 				<control type="image"><left>14</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>50</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>50</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>FFFFFFFF</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</focusedlayout>
 			<content>
@@ -780,7 +780,7 @@
 				<control type="image"><left>2</left><top>2</top><width>46</width><height>41</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>33FFFFFF</colordiffuse>
 				</control>
 				<control type="image"><left>14</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>50</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>50</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>Accent</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</itemlayout>
 			<focusedlayout width="50" height="45">
@@ -789,7 +789,7 @@
 				</control>
 				<control type="image"><left>2</left><top>2</top><width>46</width><height>41</height><texture border="6">tiles/fill_r6s.png</texture><colordiffuse>33FFFFFF</colordiffuse><visible>!Control.HasFocus(606)</visible></control>
 				<control type="image"><left>14</left><top>11</top><width>22</width><height>22</height><texture>$INFO[ListItem.Property(glyph)]</texture><visible>!String.IsEmpty(ListItem.Property(glyph))</visible></control>
-				<control type="label"><left>0</left><top>0</top><width>50</width><height>45</height><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
+				<control type="label"><left>0</left><top>0</top><width>50</width><align>center</align><aligny>center</aligny><font>Panel_Button_Title</font><label>$INFO[ListItem.Label]</label></control>
 				<control type="image"><left>12</left><top>39</top><width>26</width><height>4</height><texture>tiles/fill_r0.png</texture><colordiffuse>FFFFFFFF</colordiffuse><visible>String.IsEqual(ListItem.Property(active),1)</visible></control>
 			</focusedlayout>
 			<content>

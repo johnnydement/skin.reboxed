@@ -20,7 +20,7 @@
             </animation>
             <!-- This definition of a Panel Container used for Movies and Tv Shows -->
 			<control type="panel" id="522">
-                <viewtype label="Thumb Info">Poster Info</viewtype>
+                <viewtype label="31066">Poster Info</viewtype>
                 <left>270</left>
                 <top>290</top>
                 <width>525</width>

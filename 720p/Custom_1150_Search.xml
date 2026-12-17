@@ -11,8 +11,8 @@
 		<include>TouchscreenNavigation</include>
 		<!-- search term -->
 		<control type="button" id="9001">
-			<left>150</left><top>25</top><width>760</width><height>45</height>
-			<font>Panel_Title2</font><textoffsetx>15</textoffsetx><aligny>center</aligny>
+			<left>150</left><top>25</top><width>760</width>
+			<font>Panel_Title2</font><textoffsetx>15</textoffsetx>
 			<label>[COLOR white]$LOCALIZE[137]:[/COLOR] [COLOR Accent]$INFO[Skin.String(BoxSearch)][/COLOR]</label>
 			<textcolor>white</textcolor><focusedcolor>white</focusedcolor><shadowcolor>black</shadowcolor>
 			<!-- dark in both states (the accent term stays readable); focus = accent bar below -->
@@ -26,7 +26,7 @@
 			<left>50</left><top>85</top><width>1180</width><height>45</height>
 			<orientation>horizontal</orientation><itemgap>10</itemgap><onup>9001</onup>
 			<control type="button" id="9201">
-				<width>auto</width><height>45</height><textoffsetx>18</textoffsetx><font>List_Settings</font><align>center</align><aligny>center</aligny>
+				<width>auto</width><textoffsetx>18</textoffsetx><font>List_Settings</font>
 				<label>$LOCALIZE[342]$INFO[Container(9301).NumItems, (,)]</label>
 				<textcolor>$VAR[SearchTabText_movies]</textcolor><focusedcolor>white</focusedcolor>
 				<include>BtnFocusDark</include>
@@ -34,7 +34,7 @@
 				<onfocus>SetProperty(tab,movies)</onfocus><onclick>SetFocus(9101)</onclick><ondown>9101</ondown>
 			</control>
 			<control type="button" id="9202">
-				<width>auto</width><height>45</height><textoffsetx>18</textoffsetx><font>List_Settings</font><align>center</align><aligny>center</aligny>
+				<width>auto</width><textoffsetx>18</textoffsetx><font>List_Settings</font>
 				<label>$LOCALIZE[31962]$INFO[Container(9302).NumItems, (,)]</label>
 				<textcolor>$VAR[SearchTabText_tvshows]</textcolor><focusedcolor>white</focusedcolor>
 				<include>BtnFocusDark</include>
@@ -42,7 +42,7 @@
 				<onfocus>SetProperty(tab,tvshows)</onfocus><onclick>SetFocus(9102)</onclick><ondown>9102</ondown>
 			</control>
 			<control type="button" id="9203">
-				<width>auto</width><height>45</height><textoffsetx>18</textoffsetx><font>List_Settings</font><align>center</align><aligny>center</aligny>
+				<width>auto</width><textoffsetx>18</textoffsetx><font>List_Settings</font>
 				<label>$LOCALIZE[20360]$INFO[Container(9303).NumItems, (,)]</label>
 				<textcolor>$VAR[SearchTabText_episodes]</textcolor><focusedcolor>white</focusedcolor>
 				<include>BtnFocusDark</include>
@@ -50,7 +50,7 @@
 				<onfocus>SetProperty(tab,episodes)</onfocus><onclick>SetFocus(9103)</onclick><ondown>9103</ondown>
 			</control>
 			<control type="button" id="9204">
-				<width>auto</width><height>45</height><textoffsetx>18</textoffsetx><font>List_Settings</font><align>center</align><aligny>center</aligny>
+				<width>auto</width><textoffsetx>18</textoffsetx><font>List_Settings</font>
 				<label>$LOCALIZE[31961]$INFO[Container(9304).NumItems, (,)]</label>
 				<textcolor>$VAR[SearchTabText_actor]</textcolor><focusedcolor>white</focusedcolor>
 				<include>BtnFocusDark</include>
@@ -58,7 +58,7 @@
 				<onfocus>SetProperty(tab,actor)</onfocus><onclick>SetFocus(9104)</onclick><ondown>9104</ondown>
 			</control>
 			<control type="button" id="9205">
-				<width>auto</width><height>45</height><textoffsetx>18</textoffsetx><font>List_Settings</font><align>center</align><aligny>center</aligny>
+				<width>auto</width><textoffsetx>18</textoffsetx><font>List_Settings</font>
 				<label>$LOCALIZE[132]$INFO[Container(9305).NumItems, (,)]</label>
 				<textcolor>$VAR[SearchTabText_albums]</textcolor><focusedcolor>white</focusedcolor>
 				<include>BtnFocusDark</include>
@@ -66,7 +66,7 @@
 				<onfocus>SetProperty(tab,albums)</onfocus><onclick>SetFocus(9105)</onclick><ondown>9105</ondown>
 			</control>
 			<control type="button" id="9206">
-				<width>auto</width><height>45</height><textoffsetx>18</textoffsetx><font>List_Settings</font><align>center</align><aligny>center</aligny>
+				<width>auto</width><textoffsetx>18</textoffsetx><font>List_Settings</font>
 				<label>$LOCALIZE[133]$INFO[Container(9306).NumItems, (,)]</label>
 				<textcolor>$VAR[SearchTabText_artists]</textcolor><focusedcolor>white</focusedcolor>
 				<include>BtnFocusDark</include>
@@ -74,7 +74,7 @@
 				<onfocus>SetProperty(tab,artists)</onfocus><onclick>SetFocus(9106)</onclick><ondown>9106</ondown>
 			</control>
 			<control type="button" id="9207">
-				<width>auto</width><height>45</height><textoffsetx>18</textoffsetx><font>List_Settings</font><align>center</align><aligny>center</aligny>
+				<width>auto</width><textoffsetx>18</textoffsetx><font>List_Settings</font>
 				<label>$LOCALIZE[134]$INFO[Container(9307).NumItems, (,)]</label>
 				<textcolor>$VAR[SearchTabText_songs]</textcolor><focusedcolor>white</focusedcolor>
 				<include>BtnFocusDark</include>

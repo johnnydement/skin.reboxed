@@ -82,7 +82,7 @@
                 <onright>5261</onright>
                 <onleft>9000</onleft>
 				<onleft>Skin.ToggleSetting(showViewOptions)</onleft>
-                <viewtype label="List Info">Episodes List View</viewtype>
+                <viewtype label="31064">Episodes List View</viewtype>
                 <pagecontrol>5261</pagecontrol>
                 <visible>$EXP[isEpisodeList]</visible>
                 <itemlayout height="45" width="475">

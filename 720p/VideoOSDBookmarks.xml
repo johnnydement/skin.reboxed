@@ -2,7 +2,6 @@
 <window id="125">
     <defaultcontrol always="true">2</defaultcontrol>
      
-    <controls>
         <animation type="WindowOpen">
             <effect type="fade" start="0" end="100" time="200" delay="300" />
         </animation>
@@ -15,6 +14,8 @@
         <animation type="Hidden">
             <effect type="fade" start="100" end="0" time="200" />
         </animation>
+
+    <controls>
 
 		<include>SkinTransparentBackground</include>
 		

@@ -60,7 +60,7 @@
                 <onup>533</onup>
                 <ondown>533</ondown>
                 <pagecontrol>5331</pagecontrol>
-                <viewtype label="List Pics">List Pics</viewtype>
+                <viewtype label="31075">List Pics</viewtype>
                 <scrolltime>200</scrolltime>
 				<itemlayout height="45">
 					<control type="label">

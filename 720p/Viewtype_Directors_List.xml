@@ -53,7 +53,7 @@
                 <onup>540</onup>
                 <ondown>540</ondown>
                 <pagecontrol>5401</pagecontrol>
-                <viewtype label="List+Movies">Director List</viewtype>
+                <viewtype label="31077">Director List</viewtype>
 				<!-- This Control defines the unfocused item layout-->
 				<itemlayout height="45">
 					<control type="label">

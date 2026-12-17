@@ -49,7 +49,7 @@
 				 
 		<!-- This Control displays the list of songs or videos -->	
 		<control type="list" id="600">
-                <viewtype label="List">List View</viewtype>
+                <viewtype label="535">List View</viewtype>
 				<left>370</left>
                 <top>290</top>
                 <width>890</width>

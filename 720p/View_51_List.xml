@@ -252,7 +252,7 @@
                 <onup>51</onup>
                 <ondown>51</ondown>
                 <pagecontrol>60</pagecontrol>
-                <viewtype label="List">List</viewtype>
+                <viewtype label="535">List</viewtype>
                 <scrolltime>200</scrolltime>
                 <itemlayout width="400" height="45">
                     <control type="label">

@@ -30,7 +30,7 @@
 			</control>
 	
 			<control type="list" id="536">
-				<viewtype label="Banner List">Banner List</viewtype>
+				<viewtype label="31072">Banner List</viewtype>
 				<left>50</left>
 				<top>435</top>
 				<width>740</width>
