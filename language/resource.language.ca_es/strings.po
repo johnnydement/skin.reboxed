@@ -918,4 +918,12 @@ msgctxt "#31078"
 msgid "List+Thumb"
 msgstr "Llista + miniatura"
 
+msgctxt "#31079"
+msgid "Use the skin's own search instead of Global Search"
+msgstr "Fes servir la cerca pròpia de la pell en lloc de Global Search"
+
+msgctxt "#31080"
+msgid "Results by kind, but & or | find nothing and + turns into a space."
+msgstr "Resultats per tipus, però & o | no troben res i el + es torna un espai."
+
 # --- end BOX renewed ---

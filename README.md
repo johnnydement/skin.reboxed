@@ -85,7 +85,9 @@ I don't even play games on my TV. I just couldn't stand an empty panel.
 
 **Everything else**
 
-- A library search window that tells you how many results it found of each type, like a very polite librarian.
+- Search uses Kodi's Global Search, like the default skin does. If you prefer, the skin also has its own library
+  search window that tells you how many results it found of each type, like a very polite librarian (with a
+  catch, see *Things worth knowing*).
 - Windows for Up Next, video versions and extras.
 - Chapter marks on progress bars, a "Live" badge, and notifications that float instead of pushing the whole
   interface out of the way.
@@ -104,6 +106,8 @@ The full list, with less nonsense, is in [changelog.txt](changelog.txt).
 ## Requirements
 
 - **Kodi 21 Omega** or **Kodi 22 Piers**.
+- *Optional:* Global Search (`script.globalsearch`) for searching; the first time you press Search the skin offers
+  to install it.
 - *Optional:* Up Next (`service.upnext`) for the next-episode windows, and local trailers (`movie-trailer.mkv`
   next to the film, or any local file your library has as the trailer) if you want the background trailer.
   Online trailers (YouTube links) are skipped on purpose.
@@ -125,6 +129,12 @@ The full list, with less nonsense, is in [changelog.txt](changelog.txt).
 - **It's a 720p skin**, like the original. Kodi scales it to your screen, and on my 4K TV it looks fine to me, but I
   also think the scanlines look good, so take that with a pinch of salt.
 - **Old BOX settings are not imported.** The add-on id is different (`skin.reboxed`), so it starts from scratch.
+- **The skin's own search has one weakness.** It is off by default (*Home customisation → Search*). When it is on,
+  whatever you type goes straight into a Kodi library filter, and Kodi gives skins no way to encode it first. So a
+  search with `&` or `|` finds nothing, and a `+` turns into a space. *Law & Order* fans: Global Search is your friend.
+  This is also why the [KodiDevKit](https://forum.kodi.tv/showthread.php?tid=385216) checker still reports 15 errors:
+  all of them are that one filter. Everything else it reports is either fixed or marked in the XML with the reason
+  it is fine.
 - **It has been tested against my own library, my own TV and my own very specific habits.** If you do things in a
   way I never thought of, you will probably find a bug I didn't. Congratulations, and sorry.
 

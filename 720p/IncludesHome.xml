@@ -94,13 +94,20 @@
 		<property name="SelectedMainMenu">Portada</property>
 		<visible>$PARAM[Visible]</visible>
 	</item></include>
-<!-- Search entry of the main menu (OK opens the search window). Params: ItemNr, Visible -->
+<!-- What a Search button does: Global Search (the Kodi default, as in Estuary; offered for install or enabling if missing), or the skin own search window when the user picks it -->
+<include name="SearchActions">
+	<onclick condition="Skin.HasSetting(BoxOwnSearch)">ActivateWindow(1150)</onclick>
+	<onclick condition="!Skin.HasSetting(BoxOwnSearch) + System.AddonIsEnabled(script.globalsearch)">RunScript(script.globalsearch)</onclick>
+	<onclick condition="!Skin.HasSetting(BoxOwnSearch) + System.HasAddon(script.globalsearch) + !System.AddonIsEnabled(script.globalsearch)">EnableAddon(script.globalsearch)</onclick>
+	<onclick condition="!Skin.HasSetting(BoxOwnSearch) + !System.HasAddon(script.globalsearch)">InstallAddon(script.globalsearch)</onclick>
+</include>
+<!-- Search entry of the main menu. Params: ItemNr, Visible -->
 <include name="SearchMenuItem">
 	<item id="$PARAM[ItemNr]">
 		<label>$LOCALIZE[137]</label>
 		<icon>HomeIcons/Search.png</icon>
 		<thumb>HomeIcons/Search.png</thumb>
-		<onclick>ActivateWindow(1150)</onclick>
+		<include>SearchActions</include>
 		<property name="SelectedMainMenu">Search</property>
 		<visible>$PARAM[Visible]</visible>
 	</item></include>

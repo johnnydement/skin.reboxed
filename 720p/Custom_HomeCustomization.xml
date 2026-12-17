@@ -304,6 +304,17 @@
 							<selected>Skin.HasSetting(SearchMenuFirst)</selected>
 							<enable>Skin.HasSetting(EnableSearchMenu)</enable>
 						</control>
+						<control type="radiobutton" id="1203">
+							<width>805</width><align>left</align><font>List_Settings</font>
+							<label>$LOCALIZE[31079]</label>
+							<onclick>Skin.ToggleSetting(BoxOwnSearch)</onclick>
+							<selected>Skin.HasSetting(BoxOwnSearch)</selected>
+						</control>
+						<control type="label">
+							<width>805</width><textoffsetx>20</textoffsetx><font>Panel_Description</font><textcolor>White60</textcolor>
+							<label>$LOCALIZE[31080]</label>
+							<visible>Skin.HasSetting(BoxOwnSearch)</visible>
+						</control>
 					</control>
 <!-- Renewed: front page (Portada) options -->
 					<control type="image"><width>805</width><height>315</height><texture border="77" colordiffuse="$VAR[TileBgColor]">$VAR[ArtFrameFill]</texture><visible>Container(1000).Hasfocus(11)</visible></control>

@@ -136,8 +136,8 @@
                 <align>left</align>
                 <label>137</label>
 				<font>List_Left_Menu</font>
-            	<!-- Renewed: own search window, results by kind -->
-				<onclick>ActivateWindow(1150)</onclick>
+            	<!-- Renewed: Global Search, or the skin own search window -->
+				<include>SearchActions</include>
 			</control>
             <control type="edit" id="19">
                 <description>mediafilter</description>
