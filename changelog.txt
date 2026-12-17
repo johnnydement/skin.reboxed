@@ -1,3 +1,6 @@
+[B]7.0.3[/B]
+- Icon: the classic BOX half (left) gets square colour squares too; the renewed half keeps them rounded
+
 [B]7.0.2[/B]
 - Search uses Global Search by default, like the default skin (offered for install the first time); the skin's own search window stays as an option (Home customisation > Search), with a note on its limits: with & or | it finds nothing and + turns into a space
 - New icon: flat background, no shadow, classic square BOX on the left and rounded on the right
