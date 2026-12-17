@@ -1,3 +1,12 @@
+[B]7.0.2[/B]
+- Search uses Global Search by default, like the default skin (offered for install the first time); the skin's own search window stays as an option (Home customisation > Search), with a note on its limits: with & or | it finds nothing and + turns into a space
+- New icon: flat background, no shadow, classic square BOX on the left and rounded on the right
+- PVR recordings no longer always say "No Plot Available"
+- The artist fanart fade in the music visualisation works again
+- Subtitles, video OSD and bookmarks fade in and out as intended
+- View names can be translated (Catalan and Spanish included)
+- Fixes and tidy-up found with KodiDevKit: navigation to controls that do not exist, images that could never show, tags Kodi ignores; LF line endings, as the Kodi repository wants
+
 [B]7.0.1[/B]
 - Game folders on Kodi 22 for Android: box art, widgets and windows no longer turn empty once Kodi clears its image cache (Kodi reports a .tbn thumbnail that does not exist; the skin now uses the .art images instead)
 
