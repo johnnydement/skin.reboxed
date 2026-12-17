@@ -153,6 +153,7 @@
 					<onclick>Skin.SetString(Tile.BackgroundColor,80303030)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
 				</item>
 				<item>
+					<!-- kdk-ignore: labels; an ellipsis, the same in every language -->
 					<label>…</label>
 					<property name="value">custom</property>
 					<onclick>Skin.SetString(Tile.BackgroundColor)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
@@ -351,6 +352,7 @@
 					<onclick>Skin.SetString(Tile.BorderColor,FFFFC107)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
 				</item>
 				<item>
+					<!-- kdk-ignore: labels; an ellipsis, the same in every language -->
 					<label>…</label>
 					<property name="value">custom</property>
 					<onclick>Skin.SetString(Tile.BorderColor)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
@@ -486,6 +488,7 @@
 					<onclick>Skin.SetString(Icon.OutlineColor,FFFFC107)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
 				</item>
 				<item>
+					<!-- kdk-ignore: labels; an ellipsis, the same in every language -->
 					<label>…</label>
 					<property name="value">custom</property>
 					<onclick>Skin.SetString(Icon.OutlineColor)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
@@ -625,6 +628,7 @@
 					<onclick>Skin.SetString(Icon.ShadowColor,80FFFFFF)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
 				</item>
 				<item>
+					<!-- kdk-ignore: labels; an ellipsis, the same in every language -->
 					<label>…</label>
 					<property name="value">custom</property>
 					<onclick>Skin.SetString(Icon.ShadowColor)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
@@ -760,6 +764,7 @@
 					<onclick>Skin.SetString(Label.ShadowColor,80FFFFFF)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
 				</item>
 				<item>
+					<!-- kdk-ignore: labels; an ellipsis, the same in every language -->
 					<label>…</label>
 					<property name="value">custom</property>
 					<onclick>Skin.SetString(Label.ShadowColor)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
