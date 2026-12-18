@@ -926,4 +926,8 @@ msgctxt "#31080"
 msgid "Results by kind, but & or | find nothing and + turns into a space."
 msgstr "Resultats per tipus, però & o | no troben res i el + es torna un espai."
 
+msgctxt "#31081"
+msgid "Hold on: Back only works once the search is done."
+msgstr "Espera: Enrere només funciona quan acaba de cercar."
+
 # --- end BOX renewed ---

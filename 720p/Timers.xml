@@ -137,7 +137,7 @@
 		<name>boxtrailer</name>
 		<description>Background trailer of the item chosen by hand</description>
 		<start reset="true">Skin.HasSetting(AutoTrailer) + [Window.IsActive(home) | Window.IsActive(1151) | Window.IsActive(1152) | Window.IsActive(1153)] + System.IdleTime(3) + !System.IdleTime(5) + !Player.HasMedia + !System.HasActiveModalDialog + [!String.IsEmpty(Container.ListItem.Trailer) + !String.StartsWith(Container.ListItem.Trailer,plugin://) + !String.StartsWith(Container.ListItem.Trailer,http)]</start>
-		<onstart>SetProperty(BoxTrailerItem,$ESCINFO[Container.ListItem.FileNameAndPath],home)</onstart>
+		<onstart>SetProperty(BoxTrailerItem,$ESCINFO[Container.ListItem.Trailer],home)</onstart>
 		<onstart>SetProperty(BoxTrailerPath,$ESCVAR[BoxTrailerSource],home)</onstart>
 		<onstart>SetProperty(BoxTrailerRow,$INFO[System.CurrentControlId],home)</onstart>
 		<onstart>SetProperty(BoxTrailerFanart,$ESCVAR[BoxTrailerFanartSource],home)</onstart>
@@ -146,7 +146,7 @@
 		<onstart condition="!String.IsEmpty(Skin.String(TrailerVolume)) + String.IsEqual(Player.Volume,0.0 dB)">SetProperty(BoxTrailerVolume,1,home)</onstart>
 		<onstart condition="!String.IsEmpty(Skin.String(TrailerVolume)) + String.IsEqual(Player.Volume,0.0 dB)">SetVolume($INFO[Skin.String(TrailerVolume)])</onstart>
 		<onstart>PlayMedia($ESCVAR[BoxTrailerSource],1)</onstart>
-		<stop>![Window.IsActive(home) | Window.IsActive(1151) | Window.IsActive(1152) | Window.IsActive(1153)] | [!String.IsEmpty(Window(home).Property(BoxTrailerItem)) + !System.HasActiveModalDialog + !String.IsEqual(Container.ListItem.FileNameAndPath,Window(home).Property(BoxTrailerItem))] | [Integer.IsGreater(Skin.TimerElapsedSecs(boxtrailer),15) + !Player.HasVideo]</stop>
+		<stop>![Window.IsActive(home) | Window.IsActive(1151) | Window.IsActive(1152) | Window.IsActive(1153)] | [!String.IsEmpty(Window(home).Property(BoxTrailerItem)) + !System.HasActiveModalDialog + !String.IsEqual(Container.ListItem.Trailer,Window(home).Property(BoxTrailerItem))] | [Integer.IsGreater(Skin.TimerElapsedSecs(boxtrailer),15) + !Player.HasVideo]</stop>
 		<onstop condition="String.IsEqual(Player.Filenameandpath,Window(home).Property(BoxTrailerPath))">PlayerControl(Stop)</onstop>
 		<onstop condition="!String.IsEmpty(Window(home).Property(BoxTrailerVolume))">SetVolume(100)</onstop>
 		<onstop>ClearProperty(BoxTrailerVolume,home)</onstop>

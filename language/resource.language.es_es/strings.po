@@ -950,4 +950,8 @@ msgctxt "#31080"
 msgid "Results by kind, but & or | find nothing and + turns into a space."
 msgstr "Resultados por tipo, pero & o | no encuentran nada y el + pasa a ser un espacio."
 
+msgctxt "#31081"
+msgid "Hold on: Back only works once the search is done."
+msgstr "Espera: Atrás solo funciona cuando termina de buscar."
+
 # --- end BOX renewed ---

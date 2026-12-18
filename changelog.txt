@@ -1,3 +1,10 @@
+[B]7.0.4[/B]
+- Global Search gets a ReBOXed window: the same header, tabs and tiles as the rest of the skin, centred, with a dark strip behind the categories so they read over the fanart
+- While Global Search is still searching, a note at the bottom says so: it does not listen to Back until it has finished, and now at least it admits it
+- Video info: Up and Down move through the buttons on the left again (they were stuck on Cast since 7.0.0)
+- Background trailers stop again when you move to another item. A TV show has no file of its own, so the skin used to remember "nothing", never noticed you had moved on, and played Percy Jackson to the bitter end. Items are now remembered by their trailer
+- Housekeeping for Kodi's repository rules: every XML file now starts with a proper XML declaration, and the few one-pixel-thin textures were fattened to 4 px. Nothing looks different, which is the point
+
 [B]7.0.3[/B]
 - Icon: the classic BOX half (left) gets square colour squares too; the renewed half keeps them rounded
 

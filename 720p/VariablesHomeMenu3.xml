@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <includes>
 <variable name="HomeWidget3.Label">
 	<value condition="Skin.String(HomeWidget3.Type,RandomMovies)">$LOCALIZE[31738]</value>

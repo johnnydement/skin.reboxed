@@ -937,4 +937,8 @@ msgctxt "#31080"
 msgid "Results by kind, but & or | find nothing and + turns into a space."
 msgstr ""
 
+msgctxt "#31081"
+msgid "Hold on: Back only works once the search is done."
+msgstr ""
+
 # --- end BOX renewed ---

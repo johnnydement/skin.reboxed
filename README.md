@@ -85,9 +85,10 @@ I don't even play games on my TV. I just couldn't stand an empty panel.
 
 **Everything else**
 
-- Search uses Kodi's Global Search, like the default skin does. If you prefer, the skin also has its own library
-  search window that tells you how many results it found of each type, like a very polite librarian (with a
-  catch, see *Things worth knowing*).
+- Search uses Kodi's Global Search, like the default skin does, but dressed in ReBOXed clothes instead of borrowing
+  Estuary's. It does not listen to Back until it has searched everything, so the screen tells you it is still at it.
+  If you prefer, the skin also has its own library search window that tells you how many results it found of each
+  type, like a very polite librarian (with a catch, see *Things worth knowing*).
 - Windows for Up Next, video versions and extras.
 - Chapter marks on progress bars, a "Live" badge, and notifications that float instead of pushing the whole
   interface out of the way.

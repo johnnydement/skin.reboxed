@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <includes>
 	<!-- Custom Widget Label for Customization Window-->
 	
@@ -295,6 +296,29 @@
 		<value condition="String.IsEqual(ListItem.DBType,album) | String.IsEqual(ListItem.DBType,song)">$INFO[ListItem.Label]$INFO[ListItem.Artist, · ,]</value>
 		<value>$INFO[ListItem.Label]</value>
 	</variable>
+	<!-- Global Search window (script-globalsearch.xml): the script's own icon only for the ".." (back) tile; no art = empty tile, as everywhere else -->
+	<expression name="GlobalSearchStills">Container.Content(episodes) | Container.Content(musicvideos) | Container.Content(livetv)</expression>
+	<expression name="GlobalSearchSquares">Container.Content(artists) | Container.Content(albums) | Container.Content(songs)</expression>
+	<variable name="GlobalSearchPoster">
+		<value condition="!String.IsEmpty(ListItem.Art(poster))">$INFO[ListItem.Art(poster)]</value>
+		<value condition="!String.IsEmpty(ListItem.Art(thumb))">$INFO[ListItem.Art(thumb)]</value>
+		<value condition="String.IsEqual(ListItem.Label,..)">$INFO[ListItem.Icon]</value>
+	</variable>
+	<variable name="GlobalSearchThumb">
+		<value condition="String.StartsWith(ListItem.Art(thumb),image://video@) + !String.IsEmpty(ListItem.Art(tvshow.fanart))">$INFO[ListItem.Art(tvshow.fanart)]</value>
+		<value condition="!String.IsEmpty(ListItem.Art(thumb))">$INFO[ListItem.Art(thumb)]</value>
+		<value condition="!String.IsEmpty(ListItem.Art(tvshow.fanart))">$INFO[ListItem.Art(tvshow.fanart)]</value>
+		<value condition="String.IsEqual(ListItem.Label,..)">$INFO[ListItem.Icon]</value>
+	</variable>
+	<variable name="GlobalSearchSquare">
+		<value condition="!String.IsEmpty(ListItem.Art(thumb))">$INFO[ListItem.Art(thumb)]</value>
+		<value condition="String.IsEqual(ListItem.Label,..)">$INFO[ListItem.Icon]</value>
+	</variable>
+	<variable name="GlobalSearchPosterLabel">
+		<value condition="Container.Content(actors) | Container.Content(directors)">$INFO[ListItem.Label]$INFO[ListItem.Label2, (,)]</value>
+		<value>$INFO[ListItem.Label]</value>
+	</variable>
+	<variable name="GlobalSearchLabelColor"><value condition="Control.HasFocus(50)">Accent</value><value>white</value></variable>
 	<variable name="SearchLabelColor"><value condition="Control.HasFocus(9103) | Control.HasFocus(9105) | Control.HasFocus(9106) | Control.HasFocus(9107)">Accent</value><value>white</value></variable>
 
 	<variable name="SearchTabText_movies"><value condition="String.IsEqual(Window(1150).Property(tab),movies) | String.IsEmpty(Window(1150).Property(tab))">white</value><value>grey</value></variable>
