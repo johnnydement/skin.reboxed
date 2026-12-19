@@ -1,3 +1,8 @@
+[B]7.0.5[/B]
+- The original BOX look swaps its font: MC360 turned out to be Convection, the Xbox 360 font, renamed long ago and not free to share. Saira Semi Condensed (SIL Open Font License) takes its place: same width, just as square, entirely legal. Thanks to ronie for finding out where MC360 came from
+- The other font sets are now measured against Saira instead of MC360, so a few of their sizes are a point smaller. You would need a ruler to notice
+- Geo Sans Light, the thin letters of the original BOX, now has its paperwork: Manfred Klein has passed away, and Luc Devroye, who looks after his fonts, allowed it in the skin in exchange for a donation to charity. Details in fonts/licences/GeosansLight.txt
+
 [B]7.0.4[/B]
 - Global Search gets a ReBOXed window: the same header, tabs and tiles as the rest of the skin, centred, with a dark strip behind the categories so they read over the fanart
 - While Global Search is still searching, a note at the bottom says so: it does not listen to Back until it has finished, and now at least it admits it

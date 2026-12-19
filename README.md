@@ -104,6 +104,19 @@ Most of the credit goes to Kodi getting better over the years, not to me.
 
 The full list, with less nonsense, is in [changelog.txt](changelog.txt).
 
+## The font that wasn't ours
+
+BOX's titles used a font called MC360. It looked like the Xbox 360 because it *was* the Xbox 360's: Convection, made
+by Ascender for Microsoft, renamed by some skinner around 2007 and handed down from skin to skin ever since, like a
+borrowed lawnmower nobody remembers borrowing. Its licence doesn't allow giving it away, so it had to go. Thanks to
+ronie from Team Kodi for the detective work.
+
+I tried seven free fonts. **Saira Semi Condensed** won: it takes the same room as the old one, so no title had to
+squeeze, and it is just as square and robotic, which is the whole point of a skin that dreams of being a games console
+from 2005. The other six were lovely too, but seven font sets is already more than any person needs.
+
+![Convection, before, and Saira Semi Condensed, now](docs/fonts-convection-vs-saira.png)
+
 ## Requirements
 
 - **Kodi 21 Omega** or **Kodi 22 Piers**.
@@ -149,4 +162,7 @@ fork it and make it yours. If it breaks, you now own the pieces, and I wish you 
 ## Licence
 
 [Creative Commons Attribution-Share Alike 3.0](LICENSE.txt), like the original BOX. The fonts keep their own licences
-(see `fonts/licences`).
+(see `fonts/licences`): all of them are under the SIL Open Font License except Geo Sans Light, by the late Manfred
+Klein, the thin letters of the original BOX. It is included with the permission of Luc Devroye, who now looks after
+Manfred's collection, in exchange for a donation to charity. If you take the font elsewhere, Manfred's own terms
+apply, not this skin's.
