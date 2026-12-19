@@ -163,6 +163,6 @@ fork it and make it yours. If it breaks, you now own the pieces, and I wish you 
 
 [Creative Commons Attribution-Share Alike 3.0](LICENSE.txt), like the original BOX. The fonts keep their own licences
 (see `fonts/licences`): all of them are under the SIL Open Font License except Geo Sans Light, by the late Manfred
-Klein, the thin letters of the original BOX. It is included with the permission of Luc Devroye, who now looks after
-Manfred's collection, in exchange for a donation to charity. If you take the font elsewhere, Manfred's own terms
-apply, not this skin's.
+Klein, the thin letters of the original BOX. Luc Devroye, who now looks after Manfred's collection, allowed it in the
+skin as long as [his licence terms](https://luc.devroye.org/fonts-103734.html) are followed. If you take the font
+elsewhere, those terms apply, not this skin's.

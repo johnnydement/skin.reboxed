@@ -14,14 +14,14 @@ Manfred Klein's terms for his free fonts, as published with his collection
 
 Permission
 
-Manfred Klein has passed away. His font collection is now run by Luc Devroye, who on 19 December 2026, by email,
-granted ReBOXed permission to:
+Manfred Klein passed away. His font collection is now looked after by Luc Devroye, who on 19 December 2026, by email,
+allowed ReBOXed to:
 
   - include GeosansLight.ttf, unchanged, in the skin;
   - redistribute it with the skin on GitHub, through Kodi's official add-on repository and its mirrors, and in
     versions of the skin made by others under its CC BY-SA licence;
 
-in exchange for a charitable donation from the author of ReBOXed (to Doctors Without Borders or a similar
-organisation). In Luc Devroye's words: "I am ok with all you said, so please go ahead."
+as long as Manfred Klein's terms above are followed (licence details: https://luc.devroye.org/fonts-103734.html).
+In Luc Devroye's words: "I am ok with all you said, so please go ahead."
 
 If you reuse the font outside this skin, that permission does not travel with it: Manfred Klein's terms above apply.
