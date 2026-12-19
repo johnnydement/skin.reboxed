@@ -16,8 +16,10 @@
 		<description lang="es_ES">BOX fue mi skin preferida hace años, y llevo muchas versiones de Kodi soñando con que volviera. Como parece que finalmente no ocurrirá, me animé a hacer mi propia versión y, ya puestos, a terminarla a mi gusto.[CR][CR]ReBOXed, de Johnnydement (https://github.com/Johnnydement), es una renovación de BOX, la skin creada por DjCisco, a quien agradezco la idea, el diseño y el desarrollo originales. Mantiene el aspecto original por defecto y añade opciones: listas nativas de la biblioteca (sin servicios en segundo plano), mosaicos configurables (forma, bordes, sombras, texto), portada, búsqueda en la biblioteca, temas y vistas actualizadas para Kodi 21 Omega y 22 Piers.</description>
 		<platform>all</platform>
 		<license>CC-BY-SA-3.0</license>
+		<forum>https://forum.kodi.tv/showthread.php?tid=390313</forum>
 		<website>https://github.com/Johnnydement</website>
 		<source>https://github.com/Johnnydement/skin.reboxed</source>
+		<news>7.0.5: the original BOX look now uses Saira Semi Condensed instead of MC360 (the Xbox 360 font, not free to share). Geo Sans Light included with permission. 7.0.4: Global Search in ReBOXed clothes, background trailers stop when you move on, repository housekeeping.</news>
 		<assets>
 			<icon>resources/icon.png</icon>
 			<fanart>resources/fanart.jpg</fanart>
