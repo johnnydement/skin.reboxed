@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Global Search (script.globalsearch) in ReBOXed clothes: same header, tabs and tiles as the own search (Custom_1150_Search), centred.
+<!-- Global Search (script.globalsearch) in ReBOXed clothes: ReBOXed header, tabs and tiles, centred.
      The script drives it by id: 9000 = categories, 50 = results, 990 = new search, 991 = category being searched, 999 = nothing found. -->
 <window>
 	<defaultcontrol always="true">9000</defaultcontrol>

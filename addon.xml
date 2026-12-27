@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<addon id="skin.reboxed" name="ReBOXed" provider-name="Johnnydement" version="7.0.5">
+<addon id="skin.reboxed" name="ReBOXed" provider-name="Johnnydement" version="7.1.0">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0" />
 		<import addon="script.favourites" version="6.0.1" optional="true" />
@@ -19,7 +19,7 @@
 		<forum>https://forum.kodi.tv/showthread.php?tid=390313</forum>
 		<website>https://github.com/Johnnydement</website>
 		<source>https://github.com/Johnnydement/skin.reboxed</source>
-		<news>7.0.5: the original BOX look now uses Saira Semi Condensed instead of MC360 (the Xbox 360 font, not free to share). Geo Sans Light included with permission. 7.0.4: Global Search in ReBOXed clothes, background trailers stop when you move on, repository housekeeping.</news>
+		<news>7.1.0: one search, the good one. The skin's own search window is retired (Kodi gives skins no way to encode what you type, so it never found Law &amp; Order); Search opens Global Search in ReBOXed clothes. 7.0.5: the original BOX look now uses Saira Semi Condensed instead of MC360 (the Xbox 360 font, not free to share). Geo Sans Light included with permission.</news>
 		<assets>
 			<icon>resources/icon.png</icon>
 			<fanart>resources/fanart.jpg</fanart>

@@ -1,3 +1,8 @@
+[B]7.1.0[/B]
+- One search, the good one: the skin's own search window is gone. Kodi gives skins no way to encode what you type, so it could never find Law & Order, and Global Search already does the job in ReBOXed clothes. The Search buttons and the Search menu entry open Global Search (offered for install the first time, as before)
+- The option for it in Home customisation > Search, its strings and its leftovers are gone too. Less to load, less to maintain
+- The add-on now links to its forum thread and has release news, for Kodi's add-on browser
+
 [B]7.0.5[/B]
 - The original BOX look swaps its font: MC360 turned out to be Convection, the Xbox 360 font, renamed long ago and not free to share. Saira Semi Condensed (SIL Open Font License) takes its place: same width, just as square, entirely legal. Thanks to ronie for finding out where MC360 came from
 - The other font sets are now measured against Saira instead of MC360, so a few of their sizes are a point smaller. You would need a ruler to notice

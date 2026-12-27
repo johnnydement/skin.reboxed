@@ -87,8 +87,6 @@ I don't even play games on my TV. I just couldn't stand an empty panel.
 
 - Search uses Kodi's Global Search, like the default skin does, but dressed in ReBOXed clothes instead of borrowing
   Estuary's. It does not listen to Back until it has searched everything, so the screen tells you it is still at it.
-  If you prefer, the skin also has its own library search window that tells you how many results it found of each
-  type, like a very polite librarian (with a catch, see *Things worth knowing*).
 - Windows for Up Next, video versions and extras.
 - Chapter marks on progress bars, a "Live" badge, and notifications that float instead of pushing the whole
   interface out of the way.
@@ -143,12 +141,11 @@ from 2005. The other six were lovely too, but seven font sets is already more th
 - **It's a 720p skin**, like the original. Kodi scales it to your screen, and on my 4K TV it looks fine to me, but I
   also think the scanlines look good, so take that with a pinch of salt.
 - **Old BOX settings are not imported.** The add-on id is different (`skin.reboxed`), so it starts from scratch.
-- **The skin's own search has one weakness.** It is off by default (*Home customisation → Search*). When it is on,
-  whatever you type goes straight into a Kodi library filter, and Kodi gives skins no way to encode it first. So a
-  search with `&` or `|` finds nothing, and a `+` turns into a space. *Law & Order* fans: Global Search is your friend.
-  This is also why the [KodiDevKit](https://forum.kodi.tv/showthread.php?tid=385216) checker still reports 15 errors:
-  all of them are that one filter. Everything else it reports is either fixed or marked in the XML with the reason
-  it is fine.
+- **The skin used to have its own search too.** It was retired in 7.1.0: Kodi gives skins no way to encode what you
+  type, so *Law & Order* found nothing and *Fast + Furious* turned into *Fast Furious*. Global Search does the job
+  properly, so there was no point in reinventing the wheel with a square one. The
+  [KodiDevKit](https://forum.kodi.tv/showthread.php?tid=385216) checker now reports no errors for Kodi 22. For Kodi 21
+  it lists the Kodi 22 extras as unknown, which they are: they live in a file Kodi 21 never loads.
 - **It has been tested against my own library, my own TV and my own very specific habits.** If you do things in a
   way I never thought of, you will probably find a bug I didn't. Congratulations, and sorry.
 
