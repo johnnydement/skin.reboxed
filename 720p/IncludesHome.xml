@@ -1033,8 +1033,8 @@
 	<include name="WeatherWidgetItem">
 		<item id="[DayNr]">
 			<label>$INFO[Window(Weather).Property(Day$PARAM[DayNr].Title)]</label>
-			<icon>$INFO[Window(Weather).Property(Day$PARAM[DayNr].FanartCode),extras/weather_icons/,.png]</icon>
-			<thumb>$INFO[Window(Weather).Property(Day$PARAM[DayNr].FanartCode),extras/weather_icons/,.png]</thumb>
+			<icon>$INFO[Window(Weather).Property(Day$PARAM[DayNr].FanartCode),resource://resource.images.weathericons.3d-coloured/,.png]</icon>
+			<thumb>$INFO[Window(Weather).Property(Day$PARAM[DayNr].FanartCode),resource://resource.images.weathericons.3d-coloured/,.png]</thumb>
 			<onclick></onclick>
 			<property name="HighTemp">$INFO[Window(Weather).Property(Day$PARAM[DayNr].HighTemp)]</property>
 			<property name="LowTemp">$INFO[Window(Weather).Property(Day$PARAM[DayNr].LowTemp)]</property>
@@ -1046,8 +1046,8 @@
 			<item id="0">
 				<label>$LOCALIZE[33006]</label>
 				<label2>$INFO[Window(Weather).Property(Current.Temperature)][LOWERCASE]$INFO[System.TemperatureUnits][/LOWERCASE]</label2>
-				<icon>$INFO[Window(Weather).Property(Day0.FanartCode),extras/weather_icons/,.png]</icon>
-				<thumb>$INFO[Window(Weather).Property(Day0.FanartCode),extras/weather_icons/,.png]</thumb>
+				<icon>$INFO[Window(Weather).Property(Day0.FanartCode),resource://resource.images.weathericons.3d-coloured/,.png]</icon>
+				<thumb>$INFO[Window(Weather).Property(Day0.FanartCode),resource://resource.images.weathericons.3d-coloured/,.png]</thumb>
 				<onclick></onclick>
 				<property name="HighTemp">$INFO[Window(Weather).Property(Day0.HighTemp)]</property>
 				<property name="LowTemp">$INFO[Window(Weather).Property(Day0.LowTemp)]</property>
@@ -1070,7 +1070,7 @@
 			<thumb>DefaultMovies.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RandomMovies)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="3">
 			<label2>$LOCALIZE[31300]</label2>
@@ -1079,7 +1079,7 @@
 			<thumb>DefaultMovies.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RecentMovies)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="4">
 			<label2>$LOCALIZE[31300]</label2>
@@ -1088,7 +1088,7 @@
 			<thumb>DefaultMovies.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,InProgressMovies)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="5">
 			<label2>$LOCALIZE[31300]</label2>
@@ -1097,7 +1097,7 @@
 			<thumb>DefaultMovies.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,UnwatchedMovies)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 
 		 <item id="6">
@@ -1107,7 +1107,7 @@
 			<thumb>DefaultMovies.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,TopRatedMovies)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="7">
 			<label2>$LOCALIZE[31300]</label2>
@@ -1116,7 +1116,7 @@
 			<thumb>DefaultSets.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,MovieSets)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 </include>
 <include name="TvShowWidgets">
@@ -1127,7 +1127,7 @@
 			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RandomTvShows)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		  <item id="3">
 			<label2>$LOCALIZE[31300]</label2>
@@ -1136,7 +1136,7 @@
 			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RecentTvShows)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="4">
 			<label2>$LOCALIZE[31300]</label2>
@@ -1145,7 +1145,7 @@
 			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,InProgressTvShows)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="5">
 			<label2>$LOCALIZE[31300]</label2>
@@ -1154,7 +1154,7 @@
 			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,TopRatedTvShows)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 </include>
 <include name="EpisodeWidgets">
@@ -1166,7 +1166,7 @@
 			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RandomEpisodes)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="10">
 			<label2>$LOCALIZE[31300]</label2>
@@ -1175,7 +1175,7 @@
 			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,InProgressEpisodes)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="11">
 			<label2>$LOCALIZE[31300]</label2>
@@ -1184,7 +1184,7 @@
 			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,UnwatchedEpisodes)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="12">
 			<label2>$LOCALIZE[31300]</label2>
@@ -1193,7 +1193,7 @@
 			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RecommendedEpisodes)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="13">
 			<label2>$LOCALIZE[31300]</label2>
@@ -1202,7 +1202,7 @@
 			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RecentEpisodes)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="14">
 			<label2>$LOCALIZE[31302]</label2>
@@ -1211,7 +1211,7 @@
 			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RandomEpisodesThumbs)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Thumb)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="15">
 			<label2>$LOCALIZE[31302]</label2>
@@ -1220,7 +1220,7 @@
 			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,InProgressEpisodesThumbs)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Thumb)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="16">
 			<label2>$LOCALIZE[31302]</label2>
@@ -1229,7 +1229,7 @@
 			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,UnwatchedEpisodesThumbs)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Thumb)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="17">
 			<label2>$LOCALIZE[31302]</label2>
@@ -1238,7 +1238,7 @@
 			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RecentEpisodesThumbs)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Thumb)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="18">
 			<label2>$LOCALIZE[31302]</label2>
@@ -1247,7 +1247,7 @@
 			<thumb>DefaultTVShows.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RecommendedEpisodesThumbs)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Thumb)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 </include>
 <include name="AlbumWidgets">
@@ -1259,7 +1259,7 @@
 			<thumb>DefaultMusicAlbums.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RandomAlbums)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Cover)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="21">
 			<label2>$LOCALIZE[31301]</label2>
@@ -1268,7 +1268,7 @@
 			<thumb>DefaultMusicAlbums.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RecentAlbums)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Cover)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="22">
 			<label2>$LOCALIZE[31301]</label2>
@@ -1277,7 +1277,7 @@
 			<thumb>DefaultMusicAlbums.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,MostPlayedAlbums)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Cover)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 </include>
 <include name="ArtistWidgets">
@@ -1288,7 +1288,7 @@
 		<thumb>DefaultArtist.png</thumb>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RandomArtists)</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Cover)</onclick>
-		<onclick>Dialog.Close(5555)</onclick>
+		<onclick>Dialog.Close(1162)</onclick>
 	 </item>
 </include>
 <include name="PVRWidgets">
@@ -1299,7 +1299,7 @@
 		<thumb>DefaultTvChannels.png</thumb>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,LastPlayedTv)</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Tile)</onclick>
-		<onclick>Dialog.Close(5555)</onclick>
+		<onclick>Dialog.Close(1162)</onclick>
 	 </item>
 </include>
 <include name="SongWidgets">
@@ -1311,7 +1311,7 @@
 			<thumb>DefaultMusicSongs.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RandomSongs)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Cover)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="25">
 			<label2>$LOCALIZE[31301]</label2>
@@ -1320,7 +1320,7 @@
 			<thumb>DefaultMusicSongs.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,MostPlayedSongs)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Cover)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 </include>
 <include name="MusicVideoWidgets">
@@ -1331,7 +1331,7 @@
 			<thumb>DefaultMusicVideos.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RandomMusicVideos)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Cover)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="27">
 			<label2>$LOCALIZE[31301]</label2>
@@ -1340,7 +1340,7 @@
 			<thumb>DefaultMusicVideos.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RecentMusicVideos)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Cover)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="28">
 			<label2>$LOCALIZE[31303]</label2>
@@ -1349,7 +1349,7 @@
 			<thumb>DefaultMusicVideos.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RandomMusicVideosThumbs)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,MusicVideoThumbs)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="29">
 			<label2>$LOCALIZE[31303]</label2>
@@ -1358,7 +1358,7 @@
 			<thumb>DefaultMusicVideos.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,RecentMusicVideosThumbs)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,MusicVideoThumbs)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 
 </include>
@@ -1370,7 +1370,7 @@
 			<thumb>DefaultAddonVideo.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,VideoAddons)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Cover)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="40">
 			<label2>$LOCALIZE[21371]</label2>
@@ -1379,7 +1379,7 @@
 			<thumb>DefaultAddonMusic.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,MusicAddons)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Cover)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="41">
 			<label2>$LOCALIZE[21371]</label2>
@@ -1388,7 +1388,7 @@
 			<thumb>DefaultAddonGame.png</thumb>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,GameAddons)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Cover)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 </include> 
 <include name="PlaylistWidgets">
@@ -1401,7 +1401,7 @@
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label)</onclick>
 			<onclick> Skin.SetFile($INFO[Skin.String(SelectedHomeWidget)].Custom.Path,.xsp,special://userdata/playlists/video/)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="1">
 			<label2>$LOCALIZE[31300]</label2>
@@ -1412,7 +1412,7 @@
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label)</onclick>
 			<onclick> Skin.SetFile($INFO[Skin.String(SelectedHomeWidget)].Custom.Path,.xsp,special://userdata/playlists/video/)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="35">
 			<label2>$LOCALIZE[31300]</label2>
@@ -1423,7 +1423,7 @@
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label)</onclick>
 			<onclick> Skin.SetFile($INFO[Skin.String(SelectedHomeWidget)].Custom.Path,.xsp,special://userdata/playlists/video/)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="36">
 			<label2>$LOCALIZE[31302]</label2>
@@ -1434,7 +1434,7 @@
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Thumb)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label)</onclick>
 			<onclick> Skin.SetFile($INFO[Skin.String(SelectedHomeWidget)].Custom.Path,.xsp,special://userdata/playlists/video/)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="32">
 			<label2>$LOCALIZE[31304]</label2>
@@ -1445,7 +1445,7 @@
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Cover)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label)</onclick>
 			<onclick> Skin.SetFile($INFO[Skin.String(SelectedHomeWidget)].Custom.Path,.xsp|.m3u,special://userdata/playlists/music/)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>		 
   		 <item id="31">
 			<label2>$LOCALIZE[31301]</label2>
@@ -1456,7 +1456,7 @@
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Cover)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label)</onclick>
 			<onclick> Skin.SetFile($INFO[Skin.String(SelectedHomeWidget)].Custom.Path,.xsp|.m3u,special://userdata/playlists/music/)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
   		 <item id="30">
 			<label2>$LOCALIZE[31301]</label2>
@@ -1467,7 +1467,7 @@
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Cover)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label)</onclick>
 			<onclick> Skin.SetFile($INFO[Skin.String(SelectedHomeWidget)].Custom.Path,.xsp|.m3u,special://userdata/playlists/music/)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
 		 <item id="37">
 			<label2>$LOCALIZE[31301]</label2>
@@ -1478,7 +1478,7 @@
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Cover)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label)</onclick>
 			<onclick> Skin.SetFile($INFO[Skin.String(SelectedHomeWidget)].Custom.Path,.xsp,special://userdata/playlists/video/)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>  
  		 <item id="38">
 			<label2>$LOCALIZE[31303]</label2>
@@ -1489,7 +1489,7 @@
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,MusicVideoThumbs)</onclick>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label)</onclick>
 			<onclick> Skin.SetFile($INFO[Skin.String(SelectedHomeWidget)].Custom.Path,.xsp,special://userdata/playlists/video/)</onclick>
-			<onclick>Dialog.Close(5555)</onclick>
+			<onclick>Dialog.Close(1162)</onclick>
 		 </item>
  </include> 
 <include name="AddonContentWidgets">
@@ -1501,7 +1501,7 @@
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Thumb)</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label,Youtube: $LOCALIZE[31052])</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Custom.Path,plugin://plugin.video.youtube/special/popular_right_now/)</onclick>
-		<onclick>Dialog.Close(5555)</onclick>
+		<onclick>Dialog.Close(1162)</onclick>
 	 </item>
 	<item id="2">
 			<visible>System.HasAddon(script.extendedinfo)</visible>
@@ -1511,7 +1511,7 @@
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label,TMDb: $LOCALIZE[31337])</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Custom.Path,plugin://script.extendedinfo?info=topratedmovies)</onclick>
-		<onclick>Dialog.Close(5555)</onclick>
+		<onclick>Dialog.Close(1162)</onclick>
 	 </item>
 	<item id="3">
 			<visible>System.HasAddon(script.extendedinfo)</visible>
@@ -1521,7 +1521,7 @@
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label,TMDb: $LOCALIZE[31055])</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Custom.Path,plugin://script.extendedinfo?info=incinemamovies)</onclick>
-		<onclick>Dialog.Close(5555)</onclick>
+		<onclick>Dialog.Close(1162)</onclick>
 	 </item>
 	<item id="4">
 			<visible>System.HasAddon(script.extendedinfo)</visible>
@@ -1531,7 +1531,7 @@
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label,TMDb: $LOCALIZE[31057])</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Custom.Path,plugin://script.extendedinfo?info=upcomingmovies)</onclick>
-		<onclick>Dialog.Close(5555)</onclick>
+		<onclick>Dialog.Close(1162)</onclick>
 	 </item>
 	<item id="5">
 			<visible>System.HasAddon(script.extendedinfo)</visible>
@@ -1541,7 +1541,7 @@
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label,TMDb: $LOCALIZE[31332])</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Custom.Path,plugin://script.extendedinfo?info=popularmovies)</onclick>
-		<onclick>Dialog.Close(5555)</onclick>
+		<onclick>Dialog.Close(1162)</onclick>
 	 </item>	 
 	<item id="6">
 			<visible>System.HasAddon(script.extendedinfo)</visible>
@@ -1551,7 +1551,7 @@
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label,TMDb: $LOCALIZE[31337])</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Custom.Path,plugin://script.extendedinfo?info=topratedtvshows)</onclick>
-		<onclick>Dialog.Close(5555)</onclick>
+		<onclick>Dialog.Close(1162)</onclick>
 	 </item>
 	<item id="7">
 			<visible>System.HasAddon(script.extendedinfo)</visible>
@@ -1561,7 +1561,7 @@
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label,TMDb: $LOCALIZE[31341])</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Custom.Path,plugin://script.extendedinfo?info=onairtvshows)</onclick>
-		<onclick>Dialog.Close(5555)</onclick>
+		<onclick>Dialog.Close(1162)</onclick>
 	 </item>
 	<item id="8">
 			<visible>System.HasAddon(script.extendedinfo)</visible>
@@ -1571,7 +1571,7 @@
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label,TMDb: $LOCALIZE[31332])</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Custom.Path,plugin://script.extendedinfo?info=populartvshows)</onclick>
-		<onclick>Dialog.Close(5555)</onclick>
+		<onclick>Dialog.Close(1162)</onclick>
 	 </item>
 	<item id="9">
 			<visible>System.HasAddon(script.extendedinfo)</visible>
@@ -1581,7 +1581,7 @@
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label,TMDb: $LOCALIZE[31339])</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Custom.Path,plugin://script.extendedinfo?info=airingtodaytvshows)</onclick>
-		<onclick>Dialog.Close(5555)</onclick>
+		<onclick>Dialog.Close(1162)</onclick>
 	 </item>
 	<!-- Renewed: game collections of Advanced Kodi Launcher; its games bring their own box art (boxfront) and fanart -->
 	<item id="10">
@@ -1593,7 +1593,7 @@
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label,AKL: $LOCALIZE[1036])</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Custom.Path,plugin://plugin.program.akl/collection/virtual/favourites)</onclick>
-		<onclick>Dialog.Close(5555)</onclick>
+		<onclick>Dialog.Close(1162)</onclick>
 	 </item>
 	<item id="11">
 			<visible>System.HasAddon(plugin.program.akl)</visible>
@@ -1604,7 +1604,7 @@
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label,AKL: $LOCALIZE[31803])</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Custom.Path,plugin://plugin.program.akl/collection/virtual/recently_played)</onclick>
-		<onclick>Dialog.Close(5555)</onclick>
+		<onclick>Dialog.Close(1162)</onclick>
 	 </item>
 	<item id="12">
 			<visible>System.HasAddon(plugin.program.akl)</visible>
@@ -1615,7 +1615,7 @@
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Label,AKL: $LOCALIZE[31804])</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Custom.Path,plugin://plugin.program.akl/collection/virtual/most_played)</onclick>
-		<onclick>Dialog.Close(5555)</onclick>
+		<onclick>Dialog.Close(1162)</onclick>
 	 </item>
 </include>
   
@@ -1626,31 +1626,31 @@
 		<label>$LOCALIZE[31226]</label>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,UserPathWidgetA)</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Poster)</onclick>
-		<onclick>Dialog.Close(5555)</onclick>
+		<onclick>Dialog.Close(1162)</onclick>
 	 </item>
 	 <item id="2">
 		<label>$LOCALIZE[31227]</label>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,UserPathWidgetA)</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Thumb)</onclick>
-		<onclick>Dialog.Close(5555)</onclick>
+		<onclick>Dialog.Close(1162)</onclick>
 	 </item>
 	 <item id="3">
 		<label>$LOCALIZE[31228]</label>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,UserPathWidgetB)</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Cover)</onclick>
-		<onclick>Dialog.Close(5555)</onclick>
+		<onclick>Dialog.Close(1162)</onclick>
 	 </item>
 	 <item id="4">
 		<label>$LOCALIZE[31229]</label>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,UserPathWidgetB)</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,MusicVideoThumbs)</onclick>
-		<onclick>Dialog.Close(5555)</onclick>
+		<onclick>Dialog.Close(1162)</onclick>
 	</item>
 	 <item id="5">
 		<label>$LOCALIZE[31230]</label>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,UserPathWidgetB)</onclick>
 		<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Tile)</onclick>
-		<onclick>Dialog.Close(5555)</onclick>
+		<onclick>Dialog.Close(1162)</onclick>
 	 </item>
 
 </include>  

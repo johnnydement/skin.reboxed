@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<addon id="skin.reboxed" name="ReBOXed" provider-name="Johnnydement" version="7.1.0">
+<addon id="skin.reboxed" name="ReBOXed" provider-name="Johnnydement" version="7.1.1">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0" />
 		<import addon="script.favourites" version="6.0.1" optional="true" />
+		<import addon="resource.images.weathericons.3d-coloured" version="0.0.6" />
+		<import addon="resource.images.weatherfanart.faded" version="0.0.4" />
 	</requires>
 	<extension debugging="false" effectslowdown="1.00" point="xbmc.gui.skin">
 		<res aspect="16:9" default="true" folder="720p" height="720" width="1280" />
@@ -19,7 +21,7 @@
 		<forum>https://forum.kodi.tv/showthread.php?tid=390313</forum>
 		<website>https://github.com/Johnnydement</website>
 		<source>https://github.com/Johnnydement/skin.reboxed</source>
-		<news>7.1.0: one search, the good one. The skin's own search window is retired (Kodi gives skins no way to encode what you type, so it never found Law &amp; Order); Search opens Global Search in ReBOXed clothes. 7.0.5: the original BOX look now uses Saira Semi Condensed instead of MC360 (the Xbox 360 font, not free to share). Geo Sans Light included with permission.</news>
+		<news>7.1.1: the customisation dialogs move to window ids 1160-1165, and the weather pictures now come from Kodi's own resource add-ons (the same pictures, 5.5 MB lighter). 7.1.0: one search, the good one. The skin's own search window is retired (Kodi gives skins no way to encode what you type, so it never found Law &amp; Order); Search opens Global Search in ReBOXed clothes. 7.0.5: the original BOX look now uses Saira Semi Condensed instead of MC360 (the Xbox 360 font, not free to share). Geo Sans Light included with permission.</news>
 		<assets>
 			<icon>resources/icon.png</icon>
 			<fanart>resources/fanart.jpg</fanart>

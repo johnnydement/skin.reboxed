@@ -1,3 +1,7 @@
+[B]7.1.1[/B]
+- The home customisation dialogs move to window ids 1160-1165, inside the range Kodi keeps for skins, so they can never clash with an add-on's own windows. They open and behave exactly as before. Thanks to ronie for the nudge
+- Weather icons and fanart now come from Kodi's own resource add-ons (Weather Icons - 3D Coloured and Weather Fanart - Faded), installed automatically with the skin. They are the very same pictures BOX always shipped, byte for byte, so nothing changes on screen; the skin just stops carrying 5.5 MB of them around
+
 [B]7.1.0[/B]
 - One search, the good one: the skin's own search window is gone. Kodi gives skins no way to encode what you type, so it could never find Law & Order, and Global Search already does the job in ReBOXed clothes. The Search buttons and the Search menu entry open Global Search (offered for install the first time, as before)
 - The option for it in Home customisation > Search, its strings and its leftovers are gone too. Less to load, less to maintain

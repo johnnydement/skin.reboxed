@@ -962,49 +962,49 @@
 			<width>805</width><align>left</align><font>List_Settings</font>
 			<label>     $LOCALIZE[31940] 1: $VAR[ExploraRowTitle$PARAM[k]1]</label>
 			<onclick>Skin.SetString(SelectedHomeWidget,HomeWidgetE$PARAM[k]1)</onclick>
-			<onclick>ActivateWindow(5555,return)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
+			<onclick>ActivateWindow(1162,return)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
 		</control>
 		<control type="button" id="$PARAM[id]2">
 			<width>805</width><align>left</align><font>List_Settings</font>
 			<label>     $LOCALIZE[31940] 2: $VAR[ExploraRowTitle$PARAM[k]2]</label>
 			<onclick>Skin.SetString(SelectedHomeWidget,HomeWidgetE$PARAM[k]2)</onclick>
-			<onclick>ActivateWindow(5555,return)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
+			<onclick>ActivateWindow(1162,return)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
 		</control>
 		<control type="button" id="$PARAM[id]3">
 			<width>805</width><align>left</align><font>List_Settings</font>
 			<label>     $LOCALIZE[31940] 3: $VAR[ExploraRowTitle$PARAM[k]3]</label>
 			<onclick>Skin.SetString(SelectedHomeWidget,HomeWidgetE$PARAM[k]3)</onclick>
-			<onclick>ActivateWindow(5555,return)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
+			<onclick>ActivateWindow(1162,return)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
 		</control>
 		<control type="button" id="$PARAM[id]4">
 			<width>805</width><align>left</align><font>List_Settings</font>
 			<label>     $LOCALIZE[31940] 4: $VAR[ExploraRowTitle$PARAM[k]4]</label>
 			<onclick>Skin.SetString(SelectedHomeWidget,HomeWidgetE$PARAM[k]4)</onclick>
-			<onclick>ActivateWindow(5555,return)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
+			<onclick>ActivateWindow(1162,return)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
 		</control>
 		<control type="button" id="$PARAM[id]5">
 			<width>805</width><align>left</align><font>List_Settings</font>
 			<label>     $LOCALIZE[31940] 5: $VAR[ExploraRowTitle$PARAM[k]5]</label>
 			<onclick>Skin.SetString(SelectedHomeWidget,HomeWidgetE$PARAM[k]5)</onclick>
-			<onclick>ActivateWindow(5555,return)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
+			<onclick>ActivateWindow(1162,return)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
 		</control>
 		<control type="button" id="$PARAM[id]6">
 			<width>805</width><align>left</align><font>List_Settings</font>
 			<label>     $LOCALIZE[31940] 6: $VAR[ExploraRowTitle$PARAM[k]6]</label>
 			<onclick>Skin.SetString(SelectedHomeWidget,HomeWidgetE$PARAM[k]6)</onclick>
-			<onclick>ActivateWindow(5555,return)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
+			<onclick>ActivateWindow(1162,return)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
 		</control>
 		<control type="button" id="$PARAM[id]7">
 			<width>805</width><align>left</align><font>List_Settings</font>
 			<label>     $LOCALIZE[31940] 7: $VAR[ExploraRowTitle$PARAM[k]7]</label>
 			<onclick>Skin.SetString(SelectedHomeWidget,HomeWidgetE$PARAM[k]7)</onclick>
-			<onclick>ActivateWindow(5555,return)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
+			<onclick>ActivateWindow(1162,return)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
 		</control>
 		<control type="button" id="$PARAM[id]8">
 			<width>805</width><align>left</align><font>List_Settings</font>
 			<label>     $LOCALIZE[31940] 8: $VAR[ExploraRowTitle$PARAM[k]8]</label>
 			<onclick>Skin.SetString(SelectedHomeWidget,HomeWidgetE$PARAM[k]8)</onclick>
-			<onclick>ActivateWindow(5555,return)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
+			<onclick>ActivateWindow(1162,return)</onclick><onclick>SetProperty(BoxTilesDirty,1,home)</onclick>
 		</control>
 	</include>
 </includes>

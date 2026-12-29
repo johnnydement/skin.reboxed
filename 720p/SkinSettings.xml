@@ -288,7 +288,7 @@
                         <align>left</align>
                         <label>$LOCALIZE[31008]</label>
 						<font>List_Settings</font>
-                        <onclick>ActivateWindow(3333)</onclick>
+                        <onclick>ActivateWindow(1160)</onclick>
 					 </control>
 					 <control type="button" id="107">
 						<description>Open Customization Window</description>

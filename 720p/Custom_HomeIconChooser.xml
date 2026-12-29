@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?> <!-- kdk-ignore: ids; window id inherited from BOX, kept so saved shortcuts and other add-ons that open it by number still work -->
-<window type="dialog" id="6666">
+<?xml version="1.0" encoding="UTF-8"?>
+<window type="dialog" id="1163">
 	  <defaultcontrol>1</defaultcontrol>
    
 	<controls>
@@ -1549,7 +1549,7 @@
 			<include>BtnFocus</include>
 			<include>BtnNoFocus</include>
 			<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeMenu)].Image,../extras/HomeMenuIcons/$INFO[Container(1).ListItem.Label])</onclick>
-			<onclick>Dialog.Close(6666)</onclick>
+			<onclick>Dialog.Close(1163)</onclick>
 		</control>
 	<control type="fixedlist" id="1">
 			<top>65</top>

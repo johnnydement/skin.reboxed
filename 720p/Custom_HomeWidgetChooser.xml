@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?> <!-- kdk-ignore: ids; window id inherited from BOX, kept so saved shortcuts and other add-ons that open it by number still work -->
-<window type="dialog" id="5555">
+<?xml version="1.0" encoding="UTF-8"?>
+<window type="dialog" id="1162">
 	<!-- Renewed: tile types are resolved at skin load; reload when leaving customization -->
 	<onunload>SetProperty(BoxTilesDirty,1,home)</onunload>
 	  <defaultcontrol>1</defaultcontrol>
@@ -99,7 +99,7 @@
 						<label>$LOCALIZE[231]</label>
 						<onclick>Skin.Reset($INFO[Skin.String(SelectedHomeWidget)].Type)</onclick>
 						<onclick>Skin.Reset($INFO[Skin.String(SelectedHomeWidget)].Layout)</onclick>
-						<onclick>Dialog.Close(5555)</onclick>
+						<onclick>Dialog.Close(1162)</onclick>
 					</item>
 					<!-- Renewed: the widget's name (show it above the row on home; its text everywhere) -->
 					<item id="16">
@@ -676,7 +676,7 @@
 						<font>List_Settings</font>
 						<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,Weather)</onclick>
 						<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,)</onclick>
-						<onclick>Dialog.Close(5555)</onclick>
+						<onclick>Dialog.Close(1162)</onclick>
 					</control>
 				</control>
 				<control type="grouplist" id="1300">
@@ -698,7 +698,7 @@
 						<font>List_Settings</font>
 						<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Type,CustomTiles)</onclick>
 						<onclick>Skin.SetString($INFO[Skin.String(SelectedHomeWidget)].Layout,Tile)</onclick>
-						<onclick>Dialog.Close(5555)</onclick>
+						<onclick>Dialog.Close(1162)</onclick>
 						<onclick>ActivateWindow(1199,return)</onclick>
 					</control>
 				</control>

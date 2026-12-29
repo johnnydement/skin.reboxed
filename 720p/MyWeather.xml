@@ -24,7 +24,7 @@
         <control type="image">
             <include>Dimensions_Fullscreen</include>
             <animation effect="fade" time="500">WindowOpen</animation>
-            <texture background="true">$INFO[Window.Property(Day0.FanartCode),extras/weather_fanart/,.jpg]</texture>
+            <texture background="true">$INFO[Window.Property(Day0.FanartCode),resource://resource.images.weatherfanart.faded/,.jpg]</texture>
         </control>
         <control type="image">
             <include>Dimensions_Fullscreen</include>
@@ -165,7 +165,7 @@
 					<top>50</top>
 					<width>125</width>
 					<height>125</height>
-					<texture>$INFO[Window.Property(Day0.FanartCode),extras/weather_icons/,.png]</texture>
+					<texture>$INFO[Window.Property(Day0.FanartCode),resource://resource.images.weathericons.3d-coloured/,.png]</texture>
 				</control>
 				<control type="label">
 					<description>Day 0 Label</description>
@@ -244,7 +244,7 @@
 						<top>50</top>
 						<width>125</width>
 						<height>125</height>
-                        <texture>$INFO[Window.Property(Day1.FanartCode),extras/weather_icons/,.png]</texture>
+                        <texture>$INFO[Window.Property(Day1.FanartCode),resource://resource.images.weathericons.3d-coloured/,.png]</texture>
                     </control>
                 </control>
                 <control type="group">
@@ -290,7 +290,7 @@
 						<top>50</top>
 						<width>125</width>
 						<height>125</height>
-                        <texture>$INFO[Window.Property(Day2.FanartCode),extras/weather_icons/,.png]</texture>
+                        <texture>$INFO[Window.Property(Day2.FanartCode),resource://resource.images.weathericons.3d-coloured/,.png]</texture>
                     </control>
                 </control>
                 <control type="group">
@@ -336,7 +336,7 @@
 						<top>50</top>
 						<width>125</width>
 						<height>125</height>
-                        <texture>$INFO[Window.Property(Day3.FanartCode),extras/weather_icons/,.png]</texture>
+                        <texture>$INFO[Window.Property(Day3.FanartCode),resource://resource.images.weathericons.3d-coloured/,.png]</texture>
                     </control>
                 </control>
                 <control type="group">
@@ -382,7 +382,7 @@
 						<top>50</top>
 						<width>125</width>
 						<height>125</height>
-                        <texture>$INFO[Window.Property(Day4.FanartCode),extras/weather_icons/,.png]</texture>
+                        <texture>$INFO[Window.Property(Day4.FanartCode),resource://resource.images.weathericons.3d-coloured/,.png]</texture>
                     </control>
                 </control>
 				<control type="group">
@@ -428,7 +428,7 @@
 						<top>50</top>
 						<width>125</width>
 						<height>125</height>
-                        <texture>$INFO[Window.Property(Day5.FanartCode),extras/weather_icons/,.png]</texture>
+                        <texture>$INFO[Window.Property(Day5.FanartCode),resource://resource.images.weathericons.3d-coloured/,.png]</texture>
                     </control>
                 </control>
 				<control type="group">
@@ -474,7 +474,7 @@
 						<top>50</top>
 						<width>125</width>
 						<height>125</height>
-                        <texture>$INFO[Window.Property(Day6.FanartCode),extras/weather_icons/,.png]</texture>
+                        <texture>$INFO[Window.Property(Day6.FanartCode),resource://resource.images.weathericons.3d-coloured/,.png]</texture>
                     </control>
                 </control>
             </control>

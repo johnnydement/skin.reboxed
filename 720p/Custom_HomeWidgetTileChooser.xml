@@ -12,7 +12,7 @@
 			<effect type="fade" time="300" />
 			<effect type="slide" start="+1500,0" time="300" />
 		</animation>
-		<animation type="Conditional" condition="Window.IsActive(4444) | Window.IsActive(5555) | Window.IsActive(6666) | Window.IsActive(7777) | Window.IsActive(8888)" reversible="true">
+		<animation type="Conditional" condition="Window.IsActive(1161) | Window.IsActive(1162) | Window.IsActive(1163) | Window.IsActive(1164) | Window.IsActive(1165)" reversible="true">
 				<effect type="slide" end="+2035" time="300" tween="cubic" easing="inout"/>
 			</animation>		
 		<control type="label">

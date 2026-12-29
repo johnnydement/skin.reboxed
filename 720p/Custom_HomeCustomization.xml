@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?> <!-- kdk-ignore: ids; window id inherited from BOX, kept so saved shortcuts and other add-ons that open it by number still work -->
-<window type="dialog" id="3333">
+<?xml version="1.0" encoding="UTF-8"?>
+<window type="dialog" id="1160">
 	<!-- Renewed: home menus are built at skin load; reload when leaving if menus were enabled/disabled -->
 	<onunload condition="!String.IsEmpty(Window(home).Property(BoxTilesDirty))">AlarmClock(boxtilesreload,ReloadSkin(),00:01,silent)</onunload>
 	<onunload condition="!String.IsEmpty(Window(home).Property(BoxTilesDirty))">ClearProperty(BoxTilesDirty,home)</onunload>
@@ -48,7 +48,7 @@
 			<animation type="Conditional" condition="Skin.HasSetting(showHomeCustomizationHiddenMenu)">
 				<effect type="slide" start="0,0" end="785,0" time="200" />
 			</animation>
-				<animation type="Conditional" condition="Window.IsActive(4444) | Window.IsActive(5555) | Window.IsActive(6666) | Window.IsActive(7777) | Window.IsActive(8888) | Window.IsActive(1199)" reversible="true">
+				<animation type="Conditional" condition="Window.IsActive(1161) | Window.IsActive(1162) | Window.IsActive(1163) | Window.IsActive(1164) | Window.IsActive(1165) | Window.IsActive(1199)" reversible="true">
 					<effect type="slide" end="+2035" time="300" tween="cubic" easing="inout" />
 				</animation>
 			<!-- BG Selection Buttons -->
@@ -331,49 +331,49 @@
 							<width>805</width><align>left</align><font>List_Settings</font>
 							<label>$LOCALIZE[31940] 1</label><label2>$VAR[PortadaRowTitle1]</label2>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidgetP1)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 						<control type="button" id="1112">
 							<width>805</width><align>left</align><font>List_Settings</font>
 							<label>$LOCALIZE[31940] 2</label><label2>$VAR[PortadaRowTitle2]</label2>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidgetP2)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 						<control type="button" id="1113">
 							<width>805</width><align>left</align><font>List_Settings</font>
 							<label>$LOCALIZE[31940] 3</label><label2>$VAR[PortadaRowTitle3]</label2>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidgetP3)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 						<control type="button" id="1114">
 							<width>805</width><align>left</align><font>List_Settings</font>
 							<label>$LOCALIZE[31940] 4</label><label2>$VAR[PortadaRowTitle4]</label2>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidgetP4)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 						<control type="button" id="1115">
 							<width>805</width><align>left</align><font>List_Settings</font>
 							<label>$LOCALIZE[31940] 5</label><label2>$VAR[PortadaRowTitle5]</label2>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidgetP5)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 						<control type="button" id="1116">
 							<width>805</width><align>left</align><font>List_Settings</font>
 							<label>$LOCALIZE[31940] 6</label><label2>$VAR[PortadaRowTitle6]</label2>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidgetP6)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 						<control type="button" id="1117">
 							<width>805</width><align>left</align><font>List_Settings</font>
 							<label>$LOCALIZE[31940] 7</label><label2>$VAR[PortadaRowTitle7]</label2>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidgetP7)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 						<control type="button" id="1118">
 							<width>805</width><align>left</align><font>List_Settings</font>
 							<label>$LOCALIZE[31940] 8</label><label2>$VAR[PortadaRowTitle8]</label2>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidgetP8)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 					</control>
 				<control type="grouplist" id="1">
@@ -402,7 +402,7 @@
 							<label>$LOCALIZE[31209]: $VAR[MainMenu1.Action]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedMainMenu,MainMenu1)</onclick>
-							<onclick>ActivateWindow(8888)</onclick>
+							<onclick>ActivateWindow(1165)</onclick>
 						</control>
 						<control type="button" id="103"><ondown>104</ondown>
 							<width>805</width>
@@ -420,7 +420,7 @@
 							<label>$LOCALIZE[31211]: $INFO[Skin.String(HomeWidget1.Type)]$VAR[HomeWidget1.Label, / ]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidget1)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 							<control type="button" id="106">
 								<left>405</left><width>400</width><onleft>104</onleft><onup>103</onup><ondown>105</ondown>
@@ -428,7 +428,7 @@
 							<label>$LOCALIZE[31933]: $INFO[Skin.String(HomeWidget1b.Type)]$VAR[HomeWidget1b.Label, / ]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidget1b)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 						</control>					
 						<control type="panel" id="105"><onup>104</onup>
@@ -528,7 +528,7 @@
 							<label>$LOCALIZE[31221]: $VAR[MainMenu2.Action]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedMainMenu,MainMenu2)</onclick>
-							<onclick>ActivateWindow(8888)</onclick>
+							<onclick>ActivateWindow(1165)</onclick>
 						</control>
 						<control type="button" id="203"><ondown>204</ondown>
 							<width>805</width>
@@ -546,7 +546,7 @@
 							<label>$LOCALIZE[31223]: $INFO[Skin.String(HomeWidget2.Type)]$VAR[HomeWidget2.Label, / ]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidget2)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 							<control type="button" id="206">
 								<left>405</left><width>400</width><onleft>204</onleft><onup>203</onup><ondown>205</ondown>
@@ -554,7 +554,7 @@
 							<label>$LOCALIZE[31223]: $INFO[Skin.String(HomeWidget2b.Type)]$VAR[HomeWidget2b.Label, / ]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidget2b)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 						</control>					
 						<control type="panel" id="205"><onup>204</onup>
@@ -654,7 +654,7 @@
 							<label>$LOCALIZE[31221]: $VAR[MainMenu3.Action]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedMainMenu,MainMenu3)</onclick>
-							<onclick>ActivateWindow(8888)</onclick>
+							<onclick>ActivateWindow(1165)</onclick>
 						</control>
 						<control type="button" id="303"><ondown>304</ondown>
 							<width>805</width>
@@ -672,7 +672,7 @@
 							<label>$LOCALIZE[31223]: $INFO[Skin.String(HomeWidget3.Type)]$VAR[HomeWidget3.Label, / ]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidget3)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 							<control type="button" id="306">
 								<left>405</left><width>400</width><onleft>304</onleft><onup>303</onup><ondown>305</ondown>
@@ -680,7 +680,7 @@
 							<label>$LOCALIZE[31223]: $INFO[Skin.String(HomeWidget3b.Type)]$VAR[HomeWidget3b.Label, / ]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidget3b)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 						</control>					
 						<control type="panel" id="305"><onup>304</onup>
@@ -780,7 +780,7 @@
 							<label>$LOCALIZE[31221]: $VAR[MainMenu4.Action]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedMainMenu,MainMenu4)</onclick>
-							<onclick>ActivateWindow(8888)</onclick>
+							<onclick>ActivateWindow(1165)</onclick>
 						</control>
 						<control type="button" id="403"><ondown>404</ondown>
 							<width>805</width>
@@ -798,7 +798,7 @@
 							<label>$LOCALIZE[31223]: $INFO[Skin.String(HomeWidget4.Type)]$VAR[HomeWidget4.Label, / ]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidget4)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 							<control type="button" id="406">
 								<left>405</left><width>400</width><onleft>404</onleft><onup>403</onup><ondown>405</ondown>
@@ -806,7 +806,7 @@
 							<label>$LOCALIZE[31223]: $INFO[Skin.String(HomeWidget4b.Type)]$VAR[HomeWidget4b.Label, / ]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidget4b)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 						</control>					
 						<control type="panel" id="405"><onup>404</onup>
@@ -907,7 +907,7 @@
 							<label>$LOCALIZE[31221]: $VAR[MainMenu5.Action]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedMainMenu,MainMenu5)</onclick>
-							<onclick>ActivateWindow(8888)</onclick>
+							<onclick>ActivateWindow(1165)</onclick>
 						</control>
 						<control type="button" id="503"><ondown>504</ondown>
 							<width>805</width>
@@ -925,7 +925,7 @@
 							<label>$LOCALIZE[31223]: $INFO[Skin.String(HomeWidget5.Type)]$VAR[HomeWidget5.Label, / ]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidget5)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 							<control type="button" id="506">
 								<left>405</left><width>400</width><onleft>504</onleft><onup>503</onup><ondown>505</ondown>
@@ -933,7 +933,7 @@
 							<label>$LOCALIZE[31223]: $INFO[Skin.String(HomeWidget5b.Type)]$VAR[HomeWidget5b.Label, / ]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidget5b)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 						</control>					
 						<control type="panel" id="505"><onup>504</onup>
@@ -1033,7 +1033,7 @@
 							<label>$LOCALIZE[31221]: $VAR[MainMenu6.Action]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedMainMenu,MainMenu6)</onclick>
-							<onclick>ActivateWindow(8888)</onclick>
+							<onclick>ActivateWindow(1165)</onclick>
 						</control>
 						<control type="button" id="603"><ondown>604</ondown>
 							<width>805</width>
@@ -1051,7 +1051,7 @@
 							<label>$LOCALIZE[31223]: $INFO[Skin.String(HomeWidget6.Type)]$VAR[HomeWidget6.Label, / ]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidget6)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 							<control type="button" id="606">
 								<left>405</left><width>400</width><onleft>604</onleft><onup>603</onup><ondown>605</ondown>
@@ -1059,7 +1059,7 @@
 							<label>$LOCALIZE[31223]: $INFO[Skin.String(HomeWidget6b.Type)]$VAR[HomeWidget6b.Label, / ]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidget6b)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 						</control>					
 						<control type="panel" id="605"><onup>604</onup>
@@ -1159,7 +1159,7 @@
 							<label>$LOCALIZE[31221]: $VAR[MainMenu7.Action]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedMainMenu,MainMenu7)</onclick>
-							<onclick>ActivateWindow(8888)</onclick>
+							<onclick>ActivateWindow(1165)</onclick>
 						</control>
 						<control type="button" id="703"><ondown>704</ondown>
 							<width>805</width>
@@ -1177,7 +1177,7 @@
 							<label>$LOCALIZE[31223]: $INFO[Skin.String(HomeWidget7.Type)]$VAR[HomeWidget7.Label, / ]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidget7)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 							<control type="button" id="706">
 								<left>405</left><width>400</width><onleft>704</onleft><onup>703</onup><ondown>705</ondown>
@@ -1185,7 +1185,7 @@
 							<label>$LOCALIZE[31223]: $INFO[Skin.String(HomeWidget7b.Type)]$VAR[HomeWidget7b.Label, / ]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidget7b)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 						</control>					
 						<control type="panel" id="705"><onup>704</onup>
@@ -1285,7 +1285,7 @@
 							<label>$LOCALIZE[31221]: $VAR[MainMenu8.Action]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedMainMenu,MainMenu8)</onclick>
-							<onclick>ActivateWindow(8888)</onclick>
+							<onclick>ActivateWindow(1165)</onclick>
 						</control>
 						<control type="button" id="803"><ondown>804</ondown>
 							<width>805</width>
@@ -1303,7 +1303,7 @@
 							<label>$LOCALIZE[31223]: $INFO[Skin.String(HomeWidget8.Type)]$VAR[HomeWidget8.Label, / ]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidget8)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 							<control type="button" id="806">
 								<left>405</left><width>400</width><onleft>804</onleft><onup>803</onup><ondown>805</ondown>
@@ -1311,7 +1311,7 @@
 							<label>$LOCALIZE[31223]: $INFO[Skin.String(HomeWidget8b.Type)]$VAR[HomeWidget8b.Label, / ]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidget8b)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 						</control>					
 						<control type="panel" id="805"><onup>804</onup>
@@ -1411,7 +1411,7 @@
 							<label>$LOCALIZE[31221]: $VAR[MainMenu9.Action]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedMainMenu,MainMenu9)</onclick>
-							<onclick>ActivateWindow(8888)</onclick>
+							<onclick>ActivateWindow(1165)</onclick>
 						</control>
 						<control type="button" id="903"><ondown>904</ondown>
 							<width>805</width>
@@ -1429,7 +1429,7 @@
 							<label>$LOCALIZE[31223]: $INFO[Skin.String(HomeWidget9.Type)]$VAR[HomeWidget9.Label, / ]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidget9)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 							<control type="button" id="906">
 								<left>405</left><width>400</width><onleft>904</onleft><onup>903</onup><ondown>905</ondown>
@@ -1437,7 +1437,7 @@
 							<label>$LOCALIZE[31223]: $INFO[Skin.String(HomeWidget9b.Type)]$VAR[HomeWidget9b.Label, / ]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidget9b)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 						</control>					
 						<control type="panel" id="905"><onup>904</onup>
@@ -1537,7 +1537,7 @@
 							<label>$LOCALIZE[31221]: $VAR[MainMenu10.Action]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedMainMenu,MainMenu10)</onclick>
-							<onclick>ActivateWindow(8888)</onclick>
+							<onclick>ActivateWindow(1165)</onclick>
 						</control>
 						<control type="button" id="1003"><ondown>1004</ondown>
 							<width>805</width>
@@ -1555,7 +1555,7 @@
 							<label>$LOCALIZE[31223]: $INFO[Skin.String(HomeWidget10.Type)]$VAR[HomeWidget10.Label, / ]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidget10)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 							<control type="button" id="1006">
 								<left>405</left><width>400</width><onleft>1004</onleft><onup>1003</onup><ondown>1005</ondown>
@@ -1563,7 +1563,7 @@
 							<label>$LOCALIZE[31223]: $INFO[Skin.String(HomeWidget10b.Type)]$VAR[HomeWidget10b.Label, / ]</label>
 							<font>List_Settings</font>
 							<onclick>Skin.SetString(SelectedHomeWidget,HomeWidget10b)</onclick>
-							<onclick>ActivateWindow(5555,return)</onclick>
+							<onclick>ActivateWindow(1162,return)</onclick>
 						</control>
 						</control>					
 						<control type="panel" id="1005"><onup>1004</onup>
@@ -1642,7 +1642,7 @@
 
 		</control>	
 		<control type="group">
-			<animation type="Conditional" condition="Window.IsActive(4444) | Window.IsActive(5555) | Window.IsActive(6666) | Window.IsActive(7777) | Window.IsActive(8888) | Window.IsActive(1199)" reversible="true">
+			<animation type="Conditional" condition="Window.IsActive(1161) | Window.IsActive(1162) | Window.IsActive(1163) | Window.IsActive(1164) | Window.IsActive(1165) | Window.IsActive(1199)" reversible="true">
 				<effect type="slide" end="+2035" time="300" tween="cubic" easing="inout" />
 			</animation>
 				<control type="panel" id="51">
